@@ -1,0 +1,15 @@
+# Comentarios respondidos (no repetir)
+
+Formato: plataforma | id | usuario | fecha | respuesta corta
+
+## Instagram
+(ninguno todavía)
+
+## YouTube
+(ninguno todavía)
+
+## Facebook (Windsor no permite responder: anotar para el informe)
+(ninguno todavía)
+
+## Registro de corridas
+- 2026-12-13 17:41 ARG: IG (últimos 7 días, caché de ~1,8 h), YouTube y Facebook sin comentarios. Nada para responder.
