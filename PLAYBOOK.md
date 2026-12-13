@@ -10,11 +10,12 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 - Los videos se suben primero a este repo (`videos/`) y se publican desde el link crudo:
   `https://raw.githubusercontent.com/geoquarkx-source/geoquark-videos/main/videos/<archivo>.mp4`
 
-## Calendario
-- Días alternos: **día de reel** (reel vertical en IG + FB + YouTube Shorts) y **día de video largo** (YouTube, 16:9, 3–6 min).
-- Como YouTube admite 1 subida diaria: el día de reel la subida de YouTube es el Short; el día de video largo, el video largo.
-- Hora de publicación: entre 18:00 y 21:00 (Argentina). No publicar varios reels en la misma hora: compiten entre sí.
-- Llevar `calendario.md` al día: qué se publicó, cuándo, dónde, y el próximo tipo de día.
+## Calendario (pedido de Baltasar, 13/12/2026)
+- **5 reels por día** en Instagram + Facebook, separados en el día (≈ 09:40, 15:40, 17:40, 19:40, 21:40 hora Argentina). Nunca dos juntos.
+- **1 video largo por día en YouTube, de ~23 minutos o más** (motor `tools/longform.py`, ejemplo `ejemplos/largo_luna_v2`). Pasar de 8 minutos habilita anuncios a mitad del video.
+- YouTube con el plan gratis de Windsor admite **1 subida por día** y la usa el video largo. Los Shorts solo se suben si Baltasar pasa a un plan pago (si `upload_video` da error de cupo, no insistir y dejarlo anotado).
+- Cada noche, mail a **Baltasarmcaspani@gmail.com** con estadísticas, resumen del día y el camino a la monetización.
+- Llevar `calendario.md` al día: qué se publicó, cuándo, dónde, estilo de música y semilla usada.
 
 ## Cómo hacer un video
 1. `bash tools/setup.sh`
@@ -32,10 +33,16 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 - Siempre marcar el contenido como hecho con IA donde la plataforma lo permita.
 - Variar formato y visuales entre videos (YouTube no monetiza contenido repetitivo o de plantilla).
 
+## Calidad (obligatorio en cada video)
+- **Voz**: la nueva, con más onda (`gq.tts` ya aplica velocidad 1.17 y el procesado `liven`). Escribir el guion con frases cortas, preguntas y exclamaciones.
+- **Música distinta en cada video**: `gq.mix_audio(..., seed=<nueva>, style=<estilo>)`. Mirar en `calendario.md` las últimas semillas y estilos y no repetir el estilo del video anterior. Estilos: electro, trap, cinematic, lofi, synthwave, afro.
+- **Animado**: activar siempre `gq.enable_fx(tl, W, H, caps, seed=...)` (punch-in, flashes, destellos, viñeta, grano, cámara en movimiento) y subtítulos con recuadro en la palabra actual (ya por defecto). Cada escena tiene que tener algo en movimiento.
+- Revisar la hoja de cuadros fijos antes del render y escuchar/medir el audio (volumedetect: media ~ -15 dB).
+
 ## Estilo que funciona
 - Gancho en el primer segundo: pregunta o dato fuerte en texto grande + movimiento.
 - Subtítulos grandes palabra por palabra, palabras clave en amarillo.
-- Voz: mezcla `em_alex`+`em_santa` (archivo `tools/assets/geoquark_voice.npy`), velocidad 1.1. "GeoQuark" se escribe "GeoCuark" en el guion hablado.
+- Voz: mezcla `em_alex`+`em_santa` (archivo `tools/assets/geoquark_voice.npy`), velocidad 1.17 + procesado `liven`. "GeoQuark" se escribe "GeoCuark" en el guion hablado.
 - Cierre con logo + "Seguí a GeoQuark".
 - Texto de la publicación: gancho + 1–2 líneas + pregunta + 3–5 hashtags (#geopolitica / #ciencia + tema + #geoquark).
 

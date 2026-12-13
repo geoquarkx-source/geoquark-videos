@@ -33,6 +33,7 @@ durs = gq.tts(SPOKEN, os.path.join(OUT, "aud"))
 tl = gq.Timeline(durs, gaps=[0.35, 0.35, 0.35, 0.4, 0.35, 0.4, 0.4])
 S = tl.starts; TOTAL = tl.total
 caps = gq.Captions(tl, CAPS, HL, y=1640, size=64)
+gq.enable_fx(tl, W, H, caps, seed=7)
 BG = gq.background(W, H, seed=31)
 G = gq.Globe(760, lat0=16, light=(-0.45, 0.45, 0.75), borders=0.6)
 G.add_overlay(gq.country_mask(isos=["SLV"]), (0.3, 0.6, 1.0), 0); G.add_overlay(gq.country_mask(isos=["HTI"]), (1.0, 0.75, 0.4), 0)
@@ -162,7 +163,7 @@ if __name__ == "__main__":
     bounds = [0] + S[1:] + [TOTAL]
     if mode == "stills":
         ts = [float(x) for x in sys.argv[2:]] or [1.5, S[1] + 5.5, S[2] + 4.5, S[3] + 2, S[3] + 7.5, S[4] + 5, S[5] + 7, S[6] + 6]
-        ims = [cv2.resize(frame(tt)[..., :3], (360, 640)) for tt in ts]
+        ims = [cv2.resize(gq._apply_fx(frame(tt), tt)[..., :3], (360, 640)) for tt in ts]
         cv2.imwrite(os.path.join(OUT, "sheet.jpg"), np.vstack([np.hstack(ims[i:i + 4]) for i in range(0, len(ims), 4)]))
         print([round(x, 2) for x in S], round(TOTAL, 2))
     elif mode == "render":
@@ -170,7 +171,7 @@ if __name__ == "__main__":
         gq.render(frame, W, H, TOTAL, bounds, OUT, "bukele", only=only)
     elif mode == "final":
         files = [os.path.join(OUT, "scenes", f"s{i:02d}.mp4") for i in range(len(bounds) - 1)]
-        gq.mix_audio(tl, os.path.join(OUT, "aud"), os.path.join(OUT, "mix.wav"), mood="epic", music_level=0.75,
+        gq.mix_audio(tl, os.path.join(OUT, "aud"), os.path.join(OUT, "mix.wav"), style="trap", music_level=0.55,
                      sfx=[("whoosh", 0.0, 0.2), ("whoosh", 1.2, 0.2), ("boom", S[1] + 1.5, 0.35), ("whoosh", S[2] + 0.6, 0.25), ("ding", S[3] + 4.0, 0.15),
                           ("pop", S[4] + 0.2, 0.4), ("pop", S[5] + 0.2, 0.4), ("ding", S[6] + 4.5, 0.2), ("ding", S[7], 0.2)], seed=13)
         gq.assemble(files, os.path.join(OUT, "mix.wav"), os.path.join(OUT, "GeoQuark - Bukele en Haiti.mp4"))

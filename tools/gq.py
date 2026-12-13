@@ -1,5 +1,5 @@
 """GeoQuark video toolkit: realistic Earth, captions, voice, music, rendering."""
-import math, os, json, subprocess, warnings
+import math, os, sys, json, subprocess, warnings
 import numpy as np, cv2, cairocffi as cairo
 warnings.filterwarnings("ignore")
 
@@ -282,7 +282,19 @@ YELLOW = (1, 0.82, 0.25); CYAN = (0.35, 0.9, 1.0); RED = (1, 0.38, 0.35); WHITE 
 
 # ---------------------------------------------------------------- voice
 VOICE = None
-def tts(lines, outdir, speed=1.1):
+def liven(a, sr, semis=1.0):
+    """voz con más energía: un poco más aguda, más presencia y compresión."""
+    import librosa
+    from scipy.signal import butter, lfilter
+    a = a.astype(np.float32)
+    if semis: a = librosa.effects.pitch_shift(a, sr=sr, n_steps=semis)
+    b, c = butter(2, [1800 / (sr / 2), 6000 / (sr / 2)], btype="band"); a = a + 0.45 * lfilter(b, c, a)  # presencia
+    b, c = butter(2, 90 / (sr / 2), btype="high"); a = lfilter(b, c, a)
+    env = np.sqrt(np.convolve(a * a, np.ones(int(sr * 0.02)) / int(sr * 0.02), "same")) + 1e-4
+    g = np.minimum(1.0, (0.08 / env) ** 0.45); a = a * g  # compresión suave
+    return (a / (np.abs(a).max() + 1e-6) * 0.95).astype(np.float32)
+
+def tts(lines, outdir, speed=1.17, lively=True):
     """lines: list of spoken strings. returns durations."""
     import soundfile as sf
     from kokoro_onnx import Kokoro
@@ -294,10 +306,13 @@ def tts(lines, outdir, speed=1.1):
     durs = []
     for i, t in enumerate(lines):
         f = os.path.join(outdir, f"l{i}.wav"); tf = f + ".txt"
-        if os.path.exists(f) and os.path.exists(tf) and open(tf).read() == t:
+        key = f"{t}|{speed}|{lively}"
+        if os.path.exists(f) and os.path.exists(tf) and open(tf).read() == key:
             a, sr = sf.read(f)
         else:
-            a, sr = k.create(t, voice=st, speed=speed, lang="es"); sf.write(f, a, sr); open(tf, "w").write(t)
+            a, sr = k.create(t, voice=st, speed=speed, lang="es")
+            if lively: a = liven(a, sr)
+            sf.write(f, a, sr); open(tf, "w").write(key)
         # trim silence
         durs.append(len(a) / sr)
     return durs
@@ -314,8 +329,8 @@ class Timeline:
 # ---------------------------------------------------------------- captions
 class Captions:
     """chunks: per line, list of (display_text, spoken_text_or_None)."""
-    def __init__(self, tl, chunks, highlight=(), size=70, y=1500, maxw=900):
-        self.size, self.y, self.maxw = size, y, maxw
+    def __init__(self, tl, chunks, highlight=(), size=70, y=1500, maxw=900, box=(1, 0.82, 0.25)):
+        self.size, self.y, self.maxw, self.box = size, y, maxw, box
         self.hl = set(highlight); self.items = []
         for i, ch in enumerate(chunks):
             parts = [(d.replace("...", "…").split(), len(s or d) + 1) for d, s in ch]
@@ -345,11 +360,17 @@ class Captions:
                     colr = YELLOW if (key and said) else WHITE
                     al = pop * (1.0 if said else 0.45)
                     ctx.save()
-                    if curw:
-                        ctx.translate(x + ww / 2, y - size * .35); ctx.scale(1.05, 1.05); ctx.translate(-(x + ww / 2), -(y - size * .35))
+                    if said and j < len(wt):
+                        bt = t - wt[j]; bnc = 1 + 0.18 * math.exp(-bt * 12) * math.cos(bt * 30) if bt < 0.4 else 1.0
+                        ctx.translate(x + ww / 2, y - size * .35); ctx.scale(bnc * (1.06 if curw else 1), bnc * (1.06 if curw else 1)); ctx.translate(-(x + ww / 2), -(y - size * .35))
+                    if curw and self.box:
+                        rrect(ctx, x - size * 0.16, y - size * 0.86, ww + size * 0.32, size * 1.08, size * 0.18)
+                        ctx.set_source_rgba(*self.box, 0.95 * pop); ctx.fill(); colr = (0.04, 0.04, 0.08)
                     ctx.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); ctx.set_font_size(size)
                     ctx.move_to(x, y); ctx.text_path(w); ctx.set_line_width(size * 0.17); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-                    ctx.set_source_rgba(0, 0, 0, 0.85 * pop); ctx.stroke_preserve(); ctx.set_source_rgba(*colr, al); ctx.fill(); ctx.restore()
+                    if not (curw and self.box):
+                        ctx.set_source_rgba(0, 0, 0, 0.85 * pop); ctx.stroke_preserve()
+                    ctx.set_source_rgba(*colr, al if not (curw and self.box) else pop); ctx.fill(); ctx.restore()
                     x += ww + sp
 
 # ---------------------------------------------------------------- end card
@@ -383,6 +404,60 @@ def end_card(ctx, t, t0, W, H, cy=None, ylogo_text=290, D=560):
     ctx.set_source_surface(logo_surface(D), -D / 2, -D / 2); ctx.paint_with_alpha(k); ctx.restore()
     wordmark(ctx, W / 2, ylogo_text + (1 - k) * 40, 120 if W < H else 110, k)
 
+# ---------------------------------------------------------------- FX (edición)
+FX = None
+def enable_fx(tl, W, H, caps=None, seed=0, punch=0.07, flash=0.35, grain=True, leaks=True):
+    """efectos globales de edición: punch-in en cada frase, flash, viñeta, grano, destellos de luz y movimiento de cámara."""
+    global FX
+    rng = np.random.default_rng(seed)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+    vig = np.clip(1.0 - 0.38 * np.clip(r - 0.55, 0, 1) ** 1.6, 0, 1)
+    vig3 = cv2.merge([(vig * 255).astype(np.uint8)] * 3)
+    grains = []
+    if grain:
+        for _ in range(4):
+            g = cv2.resize(rng.normal(0, 7, (H // 2, W // 2)).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)
+            gp = np.clip(g, 0, 255).astype(np.uint8); gn = np.clip(-g, 0, 255).astype(np.uint8)
+            grains.append((cv2.merge([gp] * 3), cv2.merge([gn] * 3)))
+    chunk_starts = [it[0] for it in caps.items] if caps is not None else []
+    FX = dict(starts=list(tl.starts), chunks=chunk_starts, W=W, H=H, punch=punch, flash=flash, vig=vig3, grains=grains, leaks=leaks, seed=seed)
+
+def _apply_fx(arr, t):
+    F = FX; W, H = F["W"], F["H"]
+    img = arr[..., :3]
+    # cámara: punch-in al empezar cada frase y un leve rebote en cada bloque de subtítulos
+    sc = 1.0; dx = 6 * math.sin(t * 0.9 + F["seed"]); dy = 5 * math.sin(t * 0.7 + 1.3)
+    for s0 in F["starts"][1:]:
+        if 0 <= t - s0 < 0.6: sc += F["punch"] * (1 - ease((t - s0) / 0.6))
+    for c0 in F["chunks"]:
+        if 0 <= t - c0 < 0.25: sc += 0.012 * (1 - (t - c0) / 0.25)
+    sc += 0.02 * (0.5 + 0.5 * math.sin(t * 0.35))
+    M = np.float32([[sc, 0, (1 - sc) * W / 2 + dx], [0, sc, (1 - sc) * H / 2 + dy]])
+    img = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    # flash blanco en cada cambio de frase
+    for s0 in F["starts"][1:]:
+        if 0 <= t - s0 < 0.18:
+            a = F["flash"] * (1 - (t - s0) / 0.18)
+            img = cv2.addWeighted(img, 1 - a, np.full_like(img, 255), a, 0)
+    # destello de luz (light leak) que cruza la pantalla cada tanto
+    if F["leaks"]:
+        for k, s0 in enumerate(F["starts"][1::2]):
+            u = (t - s0) / 1.2
+            if 0 <= u < 1:
+                w8, h8 = W // 8, H // 8; x = int((-0.4 + u * 1.8) * w8); band = np.zeros((h8, w8), np.float32)
+                cv2.ellipse(band, (x, int(h8 * (0.3 + 0.4 * ((k * 37) % 10) / 10))), (int(w8 * 0.35), int(h8 * 0.6)), 25, 0, 360, 1.0, -1)
+                band = cv2.GaussianBlur(band, (0, 0), 12) * math.sin(u * math.pi) * 0.35
+                col = np.array([60, 150, 255] if k % 2 else [255, 180, 80], np.float32)
+                small = np.clip(band[..., None] * col, 0, 255).astype(np.uint8)
+                img = cv2.add(img, cv2.resize(small, (W, H), interpolation=cv2.INTER_LINEAR))
+    img = cv2.multiply(img, F["vig"], scale=1 / 255)
+    if F["grains"]:
+        gp, gn = F["grains"][int(t * 30) % len(F["grains"])]
+        img = cv2.subtract(cv2.add(img, gp), gn)
+    out = np.empty_like(arr); out[..., :3] = img; out[..., 3] = 255
+    return out
+
 # ---------------------------------------------------------------- render
 def render(frame_fn, W, H, total, scenes, outdir, name, only=None, threads=2):
     """scenes: list of boundary times [0, t1, ..., total]. Writes outdir/scenes/sN.mp4 and returns list."""
@@ -395,45 +470,43 @@ def render(frame_fn, W, H, total, scenes, outdir, name, only=None, threads=2):
         tmp = f[:-4] + ".tmp.mp4"
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                               "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
-        for n in range(n0, n1): p.stdin.write(frame_fn(n / FPS).tobytes())
+        for n in range(n0, n1):
+            fr = frame_fn(n / FPS)
+            if FX is not None: fr = _apply_fx(fr, n / FPS)
+            p.stdin.write(fr.tobytes())
         p.stdin.close()
         if p.wait() == 0: os.replace(tmp, f)
         print("scene", i, n1 - n0, flush=True)
     return files
 
 def still(frame_fn, t, path):
-    a = frame_fn(t); cv2.imwrite(path, a[..., :3])
+    a = frame_fn(t)
+    if FX is not None: a = _apply_fx(a, t)
+    cv2.imwrite(path, a[..., :3])
 
 # ---------------------------------------------------------------- audio
-def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious"):
+def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious", style=None, auto_sfx=True):
     import soundfile as sf
     from scipy.signal import resample_poly, butter, lfilter
     SR = 44100; T = tl.total; N = int(T * SR) + SR; t = np.arange(N) / SR; rng = np.random.default_rng(seed)
-    def note(m): return 440 * 2 ** ((m - 69) / 12)
-    prog_ = {"curious": [[57, 60, 64, 69], [53, 57, 60, 65], [48, 55, 60, 64], [55, 59, 62, 67]],
-             "epic": [[50, 57, 62, 65], [46, 53, 58, 62], [43, 50, 55, 58], [45, 52, 57, 61]]}[mood]
-    mus = np.zeros(N); bar = 4.0
-    for k in range(int(T / bar) + 2):
-        ch = prog_[k % 4]; a = int(k * bar * SR); b = min(N, int((k * bar + bar + .6) * SR))
-        if a >= N: break
-        tt = np.arange(b - a) / SR; env = np.minimum(1, tt / 0.8) * np.clip((bar + .6 - tt) / 0.8, 0, 1)
-        for m in ch:
-            f = note(m)
-            for det in (-0.12, 0.12): mus[a:b] += 0.045 * env * (np.sin(2 * np.pi * f * (1 + det / 100) * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt))
-        mus[a:b] += 0.09 * env * np.sin(2 * np.pi * note(ch[0] - 12) * tt)
-        for j in range(8):
-            s0 = a + int(j * 0.5 * SR); s1 = min(N, s0 + int(0.5 * SR))
-            if s0 >= N: break
-            tp = np.arange(s1 - s0) / SR; mus[s0:s1] += 0.04 * np.exp(-tp * 6) * np.sin(2 * np.pi * note(ch[(j * 2) % 4] + 12) * tp)
-    for bt in np.arange(4.0, T - 2, 0.5):
-        s0 = int(bt * SR); n = int(0.22 * SR); tp = np.arange(n) / SR
-        if s0 + n < N: mus[s0:s0 + n] += 0.16 * np.exp(-tp * 18) * np.sin(2 * np.pi * (55 + 90 * np.exp(-tp * 30)) * tp)
-    b_, a_ = butter(2, 5000 / (SR / 2)); mus = lfilter(b_, a_, mus)
+    sys.path.insert(0, HERE); import music as _m
+    mus, info = _m.make_music(T + 1, seed, style=style)
+    mus = np.pad(mus, (0, max(0, N - len(mus))))[:N]
+    print("música:", info)
     fx = np.zeros(N)
     def add(s0, x):
         s0 = int(s0 * SR); n = min(len(x), N - s0)
         if n > 0: fx[s0:s0 + n] += x[:n]
+    sfx = list(sfx)
+    if auto_sfx:
+        sfx += [("whoosh", st0 - 0.25, 0.16 + 0.04 * (i % 3)) for i, st0 in enumerate(tl.starts[1:], 1)]
+        sfx += [("riser", tl.starts[-1] - 1.6, 0.18)]
     for kind, at, amp in sfx:
+        if kind == "riser":
+            n = int(1.6 * SR); tp = np.arange(n) / SR; nz = rng.standard_normal(n)
+            bb, aa = butter(2, 2500 / (SR / 2), btype="high"); o = lfilter(bb, aa, nz) * (tp / tp[-1]) ** 2
+            o += 0.4 * np.sin(2 * np.pi * (200 + 600 * (tp / tp[-1]) ** 2) * tp) * (tp / tp[-1]) ** 2
+            add(at, o * amp / np.abs(o).max()); continue
         if kind == "whoosh":
             n = int(0.9 * SR); nz = rng.standard_normal(n); tp = np.arange(n) / SR; o = np.zeros(n)
             for i, fc in enumerate(np.linspace(400, 3000, 6)):
