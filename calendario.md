@@ -23,6 +23,7 @@
 - 2026-12-13: 5 publicados en IG+FB (Túnel 14:35, Luna 14:49, Satélites 14:51, Ormuz 15:23, Tierra 17:29) + Bukele 19:00 (publicado) = 6 → completo (se pasó del tope por el programado).
 - Corrida 17:41 (13/12): tope alcanzado, no se hizo reel nuevo.
 - Baltasar pidió subir hoy todos los posibles: Cables 20:10, Taiwán 21:10 y Agujero negro 22:10 ya tienen su tarea programada → el 13/12 queda COMPLETO (9 reels). Las corridas de 19:41 y 21:41 no deben hacer ni publicar nada. El 14/12 se arranca de cero con temas nuevos.
+- Corrida 19:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
