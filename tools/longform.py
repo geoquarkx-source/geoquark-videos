@@ -33,6 +33,11 @@ class Long:
         self.bg = gq.background(W, H, seed=seed)
         self._globes = {}; self._moons = {}; self._maps = {}
         gq.enable_fx(self.tl, W, H, self.caps, seed=seed, punch=0.04, flash=0.22, grain=False)
+        self.groups = []; i = 0
+        while i < len(lines):
+            j = i
+            while j + 1 < len(lines) and lines[j + 1]["vis"] is lines[i]["vis"]: j += 1
+            self.groups.append((i, j)); i = j + 1
 
     # ---------- cached assets
     def globe(self, R, lat0, overlays, light=(-0.7, 0.35, 0.6)):
@@ -228,22 +233,15 @@ class Long:
     def frame(self, t):
         arr = self.bg.copy(); sf = gq.surface(arr); ctx = cairo.Context(sf)
         S = self.S
-        for i, l in enumerate(self.L):
-            a = S[i] - 0.35; b = (S[i + 1] if i + 1 < len(S) else self.total + 1) + 0.05
-            if not (a <= t < b + 0.35): continue
-            v = l["vis"]; same_next = i + 1 < len(self.L) and self.L[i + 1]["vis"] is v
-            same_prev = i > 0 and self.L[i - 1]["vis"] is v
-            if same_prev: continue  # drawn by the first line that owns it
-            # find extent of shared visual
-            j = i
-            while j + 1 < len(self.L) and self.L[j + 1]["vis"] is v: j += 1
+        for (i, j) in self.groups:
+            v = self.L[i]["vis"]
             end = (S[j + 1] if j + 1 < len(S) else self.total + 1)
+            if not (S[i] - 0.35 <= t < end + 0.35): continue
             k = ease(prog(t, S[i] - 0.35, S[i] + 0.25)) * (1 - ease(prog(t, end - 0.3, end + 0.2)))
             if k <= 0: continue
             u = t - S[i]; D = end - S[i]
             getattr(self, "sc_" + v["type"])(ctx, v, u, D, k)
             self.title(ctx, v.get("title"), eout(prog(u, 0.2, 0.6)) * (1 - ease(prog(t, end - 0.4, end))), v.get("tcol", WHITE), v.get("tsize", 60), sub=v.get("sub"))
-            if l.get("section"): pass
         # section chip
         sec = None
         for i, l in enumerate(self.L):
