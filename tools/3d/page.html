@@ -1,0 +1,30 @@
+<!doctype html><html><body style="margin:0;background:transparent"><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"http://g3d/node_modules/three/build/three.module.js","three/addons/":"http://g3d/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+let R, scene, cam, mod, gl;
+window.boot = async (name, S, params) => {
+  const c = document.getElementById('c');
+  R = new THREE.WebGLRenderer({ canvas: c, antialias: true, alpha: true, preserveDrawingBuffer: true });
+  R.setPixelRatio(1); R.setSize(S, S); R.setClearColor(0x000000, 0);
+  R.toneMapping = THREE.ACESFilmicToneMapping; R.outputColorSpace = THREE.SRGBColorSpace;
+  scene = new THREE.Scene(); const pm = new THREE.PMREMGenerator(R); scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+  cam = new THREE.PerspectiveCamera(35, 1, 0.1, 200); cam.position.set(0, 0.6, 6); cam.lookAt(0, 0, 0);
+  const key = new THREE.DirectionalLight(0xfff1dd, 2.6); key.position.set(-4, 5, 5); scene.add(key);
+  const rim = new THREE.DirectionalLight(0x66ccff, 2.0); rim.position.set(5, 2, -4); scene.add(rim);
+  scene.add(new THREE.AmbientLight(0x404060, 0.6));
+  const m = await import('http://g3d/models/' + name + '.js');
+  mod = await m.build(THREE, scene, cam, params);
+  gl = R.getContext(); window._buf = new Uint8Array(S * S * 4); window._S = S;
+};
+window.frame = (t) => {
+  mod.seek(t); R.render(scene, cam);
+  const S = window._S, buf = window._buf; gl.readPixels(0, 0, S, S, gl.RGBA, gl.UNSIGNED_BYTE, buf);
+  // flip vertical
+  const row = S * 4, out = new Uint8Array(buf.length);
+  for (let y = 0; y < S; y++) out.set(buf.subarray((S - 1 - y) * row, (S - y) * row), y * row);
+  let s = ''; const CH = 0x8000; for (let i = 0; i < out.length; i += CH) s += String.fromCharCode.apply(null, out.subarray(i, i + CH));
+  return btoa(s);
+};
+</script></body></html>

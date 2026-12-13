@@ -33,8 +33,18 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 - Siempre marcar el contenido como hecho con IA donde la plataforma lo permita.
 - Variar formato y visuales entre videos (YouTube no monetiza contenido repetitivo o de plantilla).
 
+## Pedidos de Baltasar del 13/12 (obligatorios desde el 14/12)
+1. **La voz siempre más alta que la música.** `gq.mix_audio` ya deja la música ~15 dB por debajo de la voz (`music_db=-15`); no subir `music_level`. Si una mezcla suena tapada, bajar a `music_db=-18`.
+2. **La música cambia a lo largo del video**: `gq.mix_audio` arma secciones nuevas cada 2 frases (otro estilo/patrón, con fundido). Se puede elegir el orden con `section_styles=[...]`. Para videos largos, una sección por capítulo.
+3. **Narración más lenta** (velocidad 1.04, frases cortas, pausas entre ideas).
+4. **3D en todos los videos**: al menos 1 objeto 3D animado por reel y varios en el largo, con `tools/gq3d.py` (three.js en Chrome, ~0,1 s por cuadro). Modelos en `tools/3d/models/` (satelite, cohete, chip). Para cada tema nuevo **crear un modelo nuevo** (barco petrolero, avión, central nuclear, astronauta, dron, tanque, estación espacial, etc.) copiando uno existente y armándolo con primitivas + texturas procedurales; revisarlo en una imagen antes de usarlo. Ejemplo: `clip = gq3d.Clip("satelite", secs=8, size=720)` y en `frame(t)`: `clip.draw(arr, t - t0, cx, cy, scale=1.1, alpha=k)` (después de pintar con cairo, antes de los subtítulos → hacer `sf.flush()` antes y `sf.mark_dirty()` después).
+5. **Imágenes reales**: solo de dominio público o con licencia libre (NASA, ESA con crédito, Wikimedia Commons con licencia CC/PD), siempre con el crédito en pantalla y en la descripción. Hoy el entorno NO puede descargar de esos sitios (bloqueado por la configuración de red); si `curl -sI https://images-assets.nasa.gov/` responde 200, usarlas; si no, seguir con 3D + mapas y avisarlo en el mail.
+6. **Más ilustrativos y divertidos**: algo nuevo en pantalla cada 2–4 s, cámaras que se mueven, objetos 3D que entran con dirección y peso, comparaciones visuales (escalas, “si X fuera del tamaño de…”), humor ligero en el guion.
+7. **Mail nocturno**: por cada video del día (Shorts y largo) mandar **título + descripción lista para copiar en YouTube** (descripción de 2–3 líneas con gancho, pregunta para comentarios, hashtags con #Shorts en los Shorts; el largo con capítulos y fuentes) y el link de descarga.
+8. **Mejorar algo cada día**: anotar en `aprendizajes.md` qué se cambió y por qué (según las estadísticas).
+
 ## Calidad (obligatorio en cada video)
-- **Voz**: la nueva, con más onda (`gq.tts` ya aplica velocidad 1.17 y el procesado `liven`, sin cambio de tono: el pitch-shift hace que suene a varias voces encimadas, NO usarlo). Escribir el guion con frases cortas, preguntas y exclamaciones.
+- **Voz**: la nueva, con más onda, **a ritmo tranquilo** (Baltasar pidió el 13/12 que no sea tan rápida: el de Bukele a 1.17 era demasiado; `gq.tts` ahora usa 1.04 por defecto, no subirlo y el procesado `liven`, sin cambio de tono: el pitch-shift hace que suene a varias voces encimadas, NO usarlo). Escribir el guion con frases cortas, preguntas y exclamaciones.
 - **Música distinta en cada video**: `gq.mix_audio(..., seed=<nueva>, style=<estilo>)`. Mirar en `calendario.md` las últimas semillas y estilos y no repetir el estilo del video anterior. Estilos: electro, trap, cinematic, lofi, synthwave, afro.
 - **Animado**: activar siempre `gq.enable_fx(tl, W, H, caps, seed=...)` (punch-in, flashes, destellos, viñeta, grano, cámara en movimiento) y subtítulos con recuadro en la palabra actual (ya por defecto). Cada escena tiene que tener algo en movimiento.
 - Revisar la hoja de cuadros fijos antes del render y escuchar/medir el audio (volumedetect: media ~ -15 dB).

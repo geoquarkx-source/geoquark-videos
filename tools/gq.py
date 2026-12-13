@@ -294,7 +294,7 @@ def liven(a, sr, semis=0.0):
     g = np.minimum(1.0, (0.08 / env) ** 0.45); a = a * g  # compresión suave
     return (a / (np.abs(a).max() + 1e-6) * 0.95).astype(np.float32)
 
-def tts(lines, outdir, speed=1.17, lively=True):
+def tts(lines, outdir, speed=1.04, lively=True):
     """lines: list of spoken strings. returns durations."""
     import soundfile as sf
     from kokoro_onnx import Kokoro
@@ -485,14 +485,31 @@ def still(frame_fn, t, path):
     cv2.imwrite(path, a[..., :3])
 
 # ---------------------------------------------------------------- audio
-def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious", style=None, auto_sfx=True):
+def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious", style=None, auto_sfx=True, section_styles=None, music_db=-15.0):
     import soundfile as sf
     from scipy.signal import resample_poly, butter, lfilter
     SR = 44100; T = tl.total; N = int(T * SR) + SR; t = np.arange(N) / SR; rng = np.random.default_rng(seed)
     sys.path.insert(0, HERE); import music as _m
-    mus, info = _m.make_music(T + 1, seed, style=style)
-    mus = np.pad(mus, (0, max(0, N - len(mus))))[:N]
-    print("música:", info)
+    # música por secciones: cambia de patrón/estilo cada ~2 frases, con fundido sobre el whoosh del corte
+    rng0 = np.random.default_rng(seed)
+    base = style or str(rng0.choice(list(_m.STYLES)))
+    others = [k for k in _m.STYLES if k != base]; rng0.shuffle(others)
+    cyc = [base, others[0], base, others[1], others[2]]
+    cuts = [0.0] + [tl.starts[i] for i in range(2, len(tl.starts), 2)] + [T + 1]
+    mus = np.zeros(N); XF = int(0.5 * SR); infos = []
+    for k in range(len(cuts) - 1):
+        a, b = cuts[k], cuts[k + 1]
+        seg, info = _m.make_music(b - a + 1.0, seed * 7 + k * 13, style=section_styles[k % len(section_styles)] if section_styles else cyc[k % len(cyc)])
+        seg = seg / (np.sqrt(np.mean(seg ** 2)) + 1e-9) * 0.1; infos.append(info["style"])
+        s0 = int(a * SR); n = min(len(seg), N - s0)
+        if n <= 0: continue
+        w = np.ones(n)
+        if k > 0: w[:XF] = np.linspace(0, 1, XF)
+        e0 = int((b - a) * SR)
+        if e0 < n: w[e0:] = 0; w[max(0, e0 - XF):e0] *= np.linspace(1, 0, min(XF, e0))
+        if k > 0: mus[max(0, s0 - XF):s0] *= 1  # el fade out del anterior ya cae dentro de su tramo
+        mus[s0:s0 + n] += seg[:n] * w[:n]
+    print("música por secciones:", infos)
     fx = np.zeros(N)
     def add(s0, x):
         s0 = int(s0 * SR); n = min(len(x), N - s0)
@@ -530,8 +547,13 @@ def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious"
         if v.ndim > 1: v = v.mean(1)
         v = resample_poly(v, SR, sr); s0 = int(st * SR); voice[s0:s0 + len(v)] += v[:N - s0]
     voice *= 0.9 / np.abs(voice).max()
-    env = np.convolve(np.abs(voice), np.ones(int(.15 * SR)) / int(.15 * SR), "same"); duck = 1 - 0.5 * np.clip(env * 12, 0, 1)
-    mix = voice + mus * duck * music_level + fx
+    env = np.convolve(np.abs(voice), np.ones(int(.2 * SR)) / int(.2 * SR), "same"); duck = 1 - 0.6 * np.clip(env * 14, 0, 1)
+    # la voz siempre manda: la música queda ~music_db por debajo de la voz mientras se habla
+    act = env > 0.02
+    v_rms = np.sqrt(np.mean(voice[act] ** 2)) if act.any() else 0.1
+    m_rms = np.sqrt(np.mean((mus * duck)[act] ** 2)) + 1e-9
+    gain = v_rms * 10 ** (music_db / 20) / m_rms * min(1.0, music_level / 0.55)
+    mix = voice + mus * duck * gain + fx * 0.8
     mix *= np.clip(np.minimum(t / 0.3, (T - t) / 0.8), 0, 1); mix = mix[:int(T * SR)]
     mix = np.tanh(mix * 1.1) / np.tanh(1.1) * 0.95
     sf.write(out, np.stack([mix, mix], 1), SR)

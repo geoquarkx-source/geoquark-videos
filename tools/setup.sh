@@ -8,4 +8,8 @@ mkdir -p "$VD"
 [ -s "$VD/voices.bin" ] || curl -sSL -o "$VD/voices.bin" https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 which ffmpeg >/dev/null || echo "FALTA ffmpeg"
 fc-list | grep -q "Inter Display" || echo "AVISO: falta la fuente Inter Display"
+# 3D (three.js en Chrome sin pantalla)
+HERE="$(cd "$(dirname "$0")" && pwd)"
+( cd "$HERE/3d" && [ -d node_modules/three ] || npm i --silent >/dev/null 2>&1 )
+[ -x /usr/bin/google-chrome ] || echo "AVISO: falta Chrome para el 3D"
 echo "listo"
