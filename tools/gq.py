@@ -417,7 +417,7 @@ def enable_fx(tl, W, H, caps=None, seed=0, punch=0.07, flash=0.35, grain=True, l
     grains = []
     if grain:
         for _ in range(4):
-            g = cv2.resize(rng.normal(0, 7, (H // 2, W // 2)).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)
+            g = cv2.resize(rng.normal(0, 3.5, (H // 2, W // 2)).astype(np.float32), (W, H), interpolation=cv2.INTER_NEAREST)
             gp = np.clip(g, 0, 255).astype(np.uint8); gn = np.clip(-g, 0, 255).astype(np.uint8)
             grains.append((cv2.merge([gp] * 3), cv2.merge([gn] * 3)))
     chunk_starts = [it[0] for it in caps.items] if caps is not None else []
@@ -453,13 +453,13 @@ def _apply_fx(arr, t):
                 img = cv2.add(img, cv2.resize(small, (W, H), interpolation=cv2.INTER_LINEAR))
     img = cv2.multiply(img, F["vig"], scale=1 / 255)
     if F["grains"]:
-        gp, gn = F["grains"][int(t * 30) % len(F["grains"])]
+        gp, gn = F["grains"][int(t * 10) % len(F["grains"])]
         img = cv2.subtract(cv2.add(img, gp), gn)
     out = np.empty_like(arr); out[..., :3] = img; out[..., 3] = 255
     return out
 
 # ---------------------------------------------------------------- render
-def render(frame_fn, W, H, total, scenes, outdir, name, only=None, threads=2):
+def render(frame_fn, W, H, total, scenes, outdir, name, only=None, threads=2, crf=21, maxrate="6M"):
     """scenes: list of boundary times [0, t1, ..., total]. Writes outdir/scenes/sN.mp4 and returns list."""
     sd = os.path.join(outdir, "scenes"); os.makedirs(sd, exist_ok=True)
     files = []
@@ -469,7 +469,7 @@ def render(frame_fn, W, H, total, scenes, outdir, name, only=None, threads=2):
         a, b = scenes[i], scenes[i + 1]; n0, n1 = round(a * FPS), round(b * FPS)
         tmp = f[:-4] + ".tmp.mp4"
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
+                              "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-maxrate", maxrate, "-bufsize", "12M", "-pix_fmt", "yuv420p", "-r", str(FPS), tmp], stdin=subprocess.PIPE)
         for n in range(n0, n1):
             fr = frame_fn(n / FPS)
             if FX is not None: fr = _apply_fx(fr, n / FPS)
@@ -557,3 +557,14 @@ def world_map(width, overlays=(), ocean=(0.10, 0.06, 0.03), land=(0.32, 0.26, 0.
     img = (col * 255).clip(0, 255).astype(np.uint8)
     h = int(width * (y1 - y0) / TW); img = cv2.resize(img, (width, h), interpolation=cv2.INTER_AREA)
     return np.ascontiguousarray(cv2.merge([img[..., 0], img[..., 1], img[..., 2], np.full(img.shape[:2], 255, np.uint8)])), (lat_top, lat_bot)
+
+def fit_size(path, max_mb=95):
+    """si el video pasa max_mb (límite de GitHub y de la subida a YouTube por Windsor), lo recomprime al bitrate justo."""
+    size = os.path.getsize(path) / 1e6
+    if size <= max_mb: return size
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], capture_output=True, text=True).stdout)
+    kbps = int(max_mb * 8000 / dur * 0.92) - 160
+    tmp = path[:-4] + ".fit.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "libx264", "-preset", "medium", "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps*1.5)}k", "-bufsize", f"{kbps*3}k",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, path); return os.path.getsize(path) / 1e6

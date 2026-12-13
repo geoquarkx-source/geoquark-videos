@@ -32,7 +32,7 @@ class Long:
         self.caps = gq.Captions(self.tl, [chunks_of(l.get("show", l["say"])) for l in lines], hl, size=50, y=1000, maxw=1600)
         self.bg = gq.background(W, H, seed=seed)
         self._globes = {}; self._moons = {}; self._maps = {}
-        gq.enable_fx(self.tl, W, H, self.caps, seed=seed, punch=0.04, flash=0.22)
+        gq.enable_fx(self.tl, W, H, self.caps, seed=seed, punch=0.04, flash=0.22, grain=False)
 
     # ---------- cached assets
     def globe(self, R, lat0, overlays, light=(-0.7, 0.35, 0.6)):

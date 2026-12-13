@@ -120,7 +120,7 @@ if __name__ == "__main__":
         print(round(T / 60, 2), "min")
     elif mode == "render":
         only = set(int(x) for x in sys.argv[2].split(",")) if len(sys.argv) > 2 else None
-        gq.render(V.frame, lf.W, lf.H, T, bounds, HERE, "long", only=only)
+        gq.render(V.frame, lf.W, lf.H, T, bounds, HERE, "long", only=only, crf=23, maxrate="3M")
     elif mode == "final":
         files = [os.path.join(HERE, "scenes", f"s{i:02d}.mp4") for i in range(len(bounds) - 1)]
         gq.mix_audio(V.tl, os.path.join(HERE, "aud"), os.path.join(HERE, "mix.wav"), music_level=0.45, seed=41, style="cinematic")
