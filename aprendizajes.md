@@ -1,0 +1,11 @@
+# Aprendizajes (actualizar en cada corrida con las estadísticas de Windsor)
+
+## 2026-12-13 — primeros datos (Instagram, cuenta nueva, 0 seguidores)
+- Túnel (40 s): alcance 80, 6 likes, tiempo medio de visualización ~9 s (≈23 % del video).
+- Luna y Satélites, publicados ~1 h después y uno detrás del otro: alcance casi 0. → **No publicar varios reels juntos**; espaciar al menos 3–4 h, idealmente uno por día.
+- La gente mira ~9–10 s: el gancho de los primeros 3 s es lo más importante. Probar reels más cortos (25–35 s) y poner el dato más fuerte al principio.
+
+## Para medir en cada corrida
+- Instagram: `media_reach`, `media_reel_avg_watch_time`, likes, comentarios, guardados, compartidos (`get_data` con `last_7dT`).
+- Facebook (`facebook_organic`) y YouTube: vistas y retención de cada video.
+- Anotar qué tema, duración y gancho tuvo cada video, y qué funcionó mejor.
