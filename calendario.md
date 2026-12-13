@@ -8,9 +8,12 @@
 | 2026-12-13 | reel | Estrecho de Ormuz | ✅ | ✅ | ⏳ pendiente (Short) |
 | 2026-12-13 | reel | Bukele en Haití (v2: voz corregida sin pitch-shift, música trap seed 7, efectos) | programado 19:00 | programado 19:00 | ⏳ pendiente (Short) |
 | 2026-12-13 | reel | Si la Tierra dejara de girar (publicado 17:29 ARG) | ✅ | ✅ | ⏳ pendiente (Short) |
-| 2026-12-14 | largo | La nueva carrera a la Luna, versión completa (~10 min / 598 s, voz corregida, música cinematic seed 41) | — | — | programado: sube 05:20 (tarea en la nube), público 19:00 |
+| 2026-12-13 | reel | Cables submarinos (electro seed 122) | programado 20:10 | programado 20:10 | ⏳ Short a mano |
+| 2026-12-13 | reel | Taiwán y los chips (trap seed 123) | programado 21:10 | programado 21:10 | ⏳ Short a mano |
+| 2026-12-13 | reel | Agujero negro (synthwave seed 124) | programado 22:10 | programado 22:10 | ⏳ Short a mano |
+| 2026-12-14 | largo | La nueva carrera a la Luna, versión completa (~10 min / 598 s, voz corregida, música cinematic seed 41) | — | — | SUBIDO A MANO POR BALTASAR el 13/12 (ya subido: la tarea de las 05:20 NO debe subirlo) |
 
-## Shorts pendientes (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano con los links del mail)
+## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
 1. Bukele en Haití (`videos/2026-12-13-bukele.mp4`) — el más actual, primero.
 2. Estrecho de Ormuz (`videos/2026-12-13-ormuz.mp4`)
 3. Si la Luna desapareciera (`videos/2026-12-13-luna.mp4`)
@@ -18,7 +21,8 @@
 
 ## Reels publicados hoy (contador para el tope de 5)
 - 2026-12-13: 5 publicados en IG+FB (Túnel 14:35, Luna 14:49, Satélites 14:51, Ormuz 15:23, Tierra 17:29) + Bukele programado 19:00 = 6 → completo (se pasó del tope por el programado).
-- Corrida 17:41 (13/12): tope alcanzado, no se hizo reel nuevo. `videos/2026-12-13-cables.mp4` (cables submarinos) está hecho pero NO publicado (no figura en IG ni FB a las 17:45) → usarlo como primer reel del 14/12 en vez de hacer otro.
+- Corrida 17:41 (13/12): tope alcanzado, no se hizo reel nuevo.
+- Baltasar pidió subir hoy todos los posibles: Cables 20:10, Taiwán 21:10 y Agujero negro 22:10 ya tienen su tarea programada → el 13/12 queda COMPLETO (9 reels). Las corridas de 19:41 y 21:41 no deben hacer ni publicar nada. El 14/12 se arranca de cero con temas nuevos.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
