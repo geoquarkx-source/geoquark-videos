@@ -34,7 +34,7 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 - Variar formato y visuales entre videos (YouTube no monetiza contenido repetitivo o de plantilla).
 
 ## Calidad (obligatorio en cada video)
-- **Voz**: la nueva, con más onda (`gq.tts` ya aplica velocidad 1.17 y el procesado `liven`). Escribir el guion con frases cortas, preguntas y exclamaciones.
+- **Voz**: la nueva, con más onda (`gq.tts` ya aplica velocidad 1.17 y el procesado `liven`, sin cambio de tono: el pitch-shift hace que suene a varias voces encimadas, NO usarlo). Escribir el guion con frases cortas, preguntas y exclamaciones.
 - **Música distinta en cada video**: `gq.mix_audio(..., seed=<nueva>, style=<estilo>)`. Mirar en `calendario.md` las últimas semillas y estilos y no repetir el estilo del video anterior. Estilos: electro, trap, cinematic, lofi, synthwave, afro.
 - **Animado**: activar siempre `gq.enable_fx(tl, W, H, caps, seed=...)` (punch-in, flashes, destellos, viñeta, grano, cámara en movimiento) y subtítulos con recuadro en la palabra actual (ya por defecto). Cada escena tiene que tener algo en movimiento.
 - Revisar la hoja de cuadros fijos antes del render y escuchar/medir el audio (volumedetect: media ~ -15 dB).

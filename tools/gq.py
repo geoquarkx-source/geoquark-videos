@@ -282,8 +282,8 @@ YELLOW = (1, 0.82, 0.25); CYAN = (0.35, 0.9, 1.0); RED = (1, 0.38, 0.35); WHITE 
 
 # ---------------------------------------------------------------- voice
 VOICE = None
-def liven(a, sr, semis=1.0):
-    """voz con más energía: un poco más aguda, más presencia y compresión."""
+def liven(a, sr, semis=0.0):
+    """voz con más energía: más presencia y compresión. NO cambiar el tono (semis): el pitch-shift suena a voces encimadas."""
     import librosa
     from scipy.signal import butter, lfilter
     a = a.astype(np.float32)
@@ -306,7 +306,7 @@ def tts(lines, outdir, speed=1.17, lively=True):
     durs = []
     for i, t in enumerate(lines):
         f = os.path.join(outdir, f"l{i}.wav"); tf = f + ".txt"
-        key = f"{t}|{speed}|{lively}"
+        key = f"{t}|{speed}|{lively}|v2"
         if os.path.exists(f) and os.path.exists(tf) and open(tf).read() == key:
             a, sr = sf.read(f)
         else:
