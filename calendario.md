@@ -57,6 +57,8 @@
   - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-14-deshielo/critica.md).
   - YouTube Short (lo sube Baltasar): título "Si se derrite todo el hielo, el mar sube 65 metros 🌊" · descripción: "Buenos Aires, Uruguay y casi todo Paraguay bajo el agua… y el hielo del Polo Norte casi no cuenta 🧊 ¿Tu ciudad quedaría arriba o abajo del agua? Te leo en los comentarios 👇 #Shorts #Ciencia #QuePasariaSi #Antartida" · copia: videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.mp4
 
+- 13:45 ARG — 🎬 EN PRODUCCIÓN: reel "Cumbre del G20 en Miami (Doral)" (geopolítica de actualidad). Carpeta produccion/2026-12-14-g20.
+
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
 
