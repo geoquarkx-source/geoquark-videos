@@ -27,7 +27,7 @@
 - Corrida 22:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
 ## 2026-12-14
-- Reels publicados hoy: 4/10 (Groenlandia, Submarino, Canal de Panamá, Deshielo).
+- Reels publicados hoy: 5/10 (Groenlandia, Submarino, Canal de Panamá, Deshielo, Asteroide).
 - 08:58 ARG — ✅ PUBLICADO reel "¿Por qué todos quieren Groenlandia?" (geopolítica de actualidad: misión OTAN pedida el 9/12, acuerdo del 22/9 con 2 bases nuevas, radar de Pituffik, tierras raras, rutas árticas). 54 s.
   - IG media 18233824345330896 · FB reel 4699958580241980 · archivo videos/2026-12-14-groenlandia.mp4
   - Paleta "hielo y aurora" (azul ártico, auroras verdes animadas, hielo celeste, ámbar, rojo, azul EE.UU.). Apertura: CONTADOR 57.000 sobre silueta (no globo). Títulos: etiqueta lateral numerada que entra desde la izquierda (nuevo). Mapa Mercator vs. tamaño real. 3D nuevo: tools/3d/models/radar.js (radar AN/FPS-132 con ondas).
@@ -58,7 +58,13 @@
   - YouTube Short (lo sube Baltasar): título "Si se derrite todo el hielo, el mar sube 65 metros 🌊" · descripción: "Buenos Aires, Uruguay y casi todo Paraguay bajo el agua… y el hielo del Polo Norte casi no cuenta 🧊 ¿Tu ciudad quedaría arriba o abajo del agua? Te leo en los comentarios 👇 #Shorts #Ciencia #QuePasariaSi #Antartida" · copia: videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.mp4
 
 - 13:45 ARG — 🎬 EN PRODUCCIÓN: reel "Cumbre del G20 en Miami (Doral)" (geopolítica de actualidad). Carpeta produccion/2026-12-14-g20.
-- 15:50 ARG — 🎬 EN PRODUCCIÓN: reel "¿Qué pasaría si cayera hoy el asteroide de los dinosaurios?" (ciencia, ¿qué pasaría si? + defensa planetaria: Chicxulub, DART, 2024 YR4). Carpeta produccion/2026-12-14-asteroide.
+- 16:20 ARG — ✅ PUBLICADO reel "¿Y si hoy cayera el asteroide de los dinosaurios?" (ciencia, ¿qué pasaría si? + defensa planetaria: 10 km a 20 km/s, cráter de Chicxulub de más de 180 km en Yucatán, ≈4.500 millones de Hiroshimas, meses de cielo oscuro, 70 % de especies; 2024 YR4: 60 m, 3,1 % máximo en feb. 2025, descartado; DART 2022: órbita −32 min; Hera llegó en oct. 2026 y fotografió el cráter). 46 s.
+  - IG media 17945609058401782 · FB reel 1892831598417738 (post 1528206300373932_122094452601591108) · archivo videos/2026-12-14-asteroide.mp4
+  - Paleta "magma y ceniza" (carbón, lava, amarillo magma, ceniza + turquesa para la defensa planetaria). Apertura: COLD OPEN 3D con cámara que sigue a la bola de fuego (dinosaurio mirando al cielo) + datos pegados a la roca + impacto con destello y temblor. Transición: ONDA DE CHOQUE (anillo de lava). Subtítulos abajo con recuadro amarillo magma.
+  - 3D nuevo: tools/3d/models/asteroide.js (Yucatán de juguete con palmeras, pirámide maya y dinosaurio; bola de fuego con estela, ondas, hongo de polvo, cielo que se oscurece; espacio con Didymos/Dimorphos, DART que choca, órbita roja→turquesa, sonda Hera con flash). 2D: globo → mapa con cráter y regla, Everest vs roca, velocímetro, contador de bombas, especies tachadas, órbitas de 2024 YR4 con medidor y sello DESCARTADO, polaroids del cráter.
+  - Música: base cinematic, seed 171 (cinematic→trap→cinematic→lofi). Voz 1.04. Audio mean -16,7 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-14-asteroide/critica.md).
+  - YouTube Short (lo sube Baltasar): título "¿Qué pasaría si hoy cayera el asteroide de los dinosaurios? ☄️" · descripción: "10 km de roca a 20 km por segundo, y cayó en México 🦕 El giro: ya sabemos desviarlos (DART lo probó y la sonda Hera fotografió el cráter). ¿Te preocupan los asteroides? Te leo en los comentarios 👇 #Shorts #Asteroide #Ciencia #QuePasariaSi" · copia: videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.mp4
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).

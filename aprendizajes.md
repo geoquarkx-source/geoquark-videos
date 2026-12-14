@@ -82,3 +82,12 @@ Datos de Windsor (IG desde caché, el plan no permite refrescar; YouTube Analyti
 - Mapa: una inundación "esquemática" se lee mejor como un TRAZO grueso a lo largo de un río (Río de la Plata → Paraná → Paraguay, Amazonas) que como círculos o manchas sueltas. Ojo con clip_preserve en un loop: intersecta los clips (Argentina ∩ Uruguay = vacío); armar un solo path y hacer clip una vez.
 - Etiquetas que siguen un anchor: limitar x a la pantalla y darlas vuelta del lado izquierdo si el punto está a la derecha.
 - Duración 47 s con 135 palabras (8 frases). Sigue un poco largo; probar 7 frases.
+
+## 2026-12-14 — reel Asteroide (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Túnel 1.051 alcance / 17,3 s; Ormuz 1.044 / 12,9 s; Bukele 783; Canal 15,2 s y Groenlandia 15,8 s de tiempo medio con poco alcance aún; Submarino 8 de alcance. YouTube sin filas por Windsor. → Después de Deshielo (ciencia) y con G20 (geopolítica) en producción en otra corrida, tocaba ciencia "¿qué pasaría si?" con número fuerte + un giro de actualidad (Hera llegó en oct. 2026).
+- Gancho distinto: la cámara SIGUE a la bola de fuego (param `track` del modelo) y los datos se pegan a la roca con anchor; comparación de escala Everest vs roca y velocímetro animado. Impacto con destello + temblor de pantalla (np.roll), un solo flash en todo el video.
+- Bug de herramientas encontrado: el OutlineEffect dibuja contorno oscuro en TODO, también en materiales aditivos (fuego, brillos) → se ven grises/sucios. `userData.noOutline` no lo lee nadie. Arreglo: `material.userData.outlineParameters = { visible: false }` (y DoubleSide en conos/esferas aditivas). Usarlo en cualquier modelo con fuego, luces o vidrio.
+- Cuerpos que orbitan + cámara cercana: usar un marco radial/tangencial del cuerpo (param `follow`) para que la cámara y la sonda queden siempre en cuadro.
+- Recurso nuevo barato y muy ilustrativo: "fotos" que salen como polaroids recortadas del propio cuadro 3D (SC.frame_bgra(t) de otro instante).
+- Para probar el 2D sin esperar el render 3D: variable de entorno NO3D=1 con un stub de SceneClip; el 3D se pre-renderiza en segundo plano (prerender.py) mientras tanto (~370 ms/cuadro, 46 s ≈ 9 min).
+- Duración 46 s con 133 palabras (7 frases): sigue algo largo; la próxima, ≤115 palabras.
