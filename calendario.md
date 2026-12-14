@@ -46,6 +46,8 @@
   - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-14-canal-panama/critica.md).
   - YouTube Short (lo sube Baltasar): título "Por qué el Canal de Panamá se está quedando sin agua 💧" · descripción: "Cada barco gasta unos 190 millones de litros de agua dulce 🚢💧 Sequía récord, menos carga desde el 27/12 y un lago nuevo que obligaría a reubicar a 550 familias. ¿Vale la pena? Te leo en los comentarios 👇 #Shorts #CanalDePanama #Panama #Geopolitica" · copia: videos/shorts/Por qué el Canal de Panamá se está quedando sin agua.mp4
 
+- 11:50 ARG — 🎬 REEL EN PRODUCCIÓN: "¿Qué pasaría si se derritiera todo el hielo del planeta?" (ciencia, ¿qué pasaría si?). Carpeta produccion/2026-12-14-deshielo.
+
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
 
