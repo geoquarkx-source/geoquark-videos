@@ -10,7 +10,7 @@
 | 2026-12-13 | reel | Si la Tierra dejara de girar (publicado 17:29 ARG) | ✅ | ✅ | ⏳ pendiente (Short) |
 | 2026-12-13 | reel | Cables submarinos (electro seed 122) | ✅ | ✅ | ⏳ Short a mano |
 | 2026-12-13 | reel | Taiwán y los chips (trap seed 123) | ✅ | ✅ | ⏳ Short a mano |
-| 2026-12-13 | reel | Agujero negro (synthwave seed 124) | programado 22:10 | programado 22:10 | ⏳ Short a mano |
+| 2026-12-13 | reel | Agujero negro (synthwave seed 124) | ✅ | ✅ | ⏳ Short a mano |
 | 2026-12-14 | largo | La nueva carrera a la Luna, versión completa (~10 min / 598 s, voz corregida, música cinematic seed 41) | — | — | SUBIDO A MANO POR BALTASAR el 13/12 (ya subido: la tarea de las 05:20 NO debe subirlo) |
 
 ## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
