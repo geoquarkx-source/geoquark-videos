@@ -16,3 +16,10 @@
 
 ## Ya publicados
 - Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo).
+
+## Ideas de Baltasar (14/12) — para reels y videos largos
+- **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...
+- **Aviones y aviación del futuro**: aviones supersónicos nuevos (Boom Overture), cazas de 6.ª generación, aviones eléctricos/hidrógeno, eVTOL (taxis voladores), drones militares.
+- **Colonizar Marte y la Luna**: planes reales (SpaceX, NASA Artemis, China/ILRS), cómo se viviría, energía, agua, viaje, plazos realistas.
+- **Megaproyectos y ciudades**: The Line / NEOM (Arabia Saudita, estado actual real), Nusantara (nueva capital de Indonesia), ciudades flotantes, megaobras chinas, Canal de Panamá vs. alternativas, puentes y túneles récord.
+- **Cómo funciona la tecnología**: autos autónomos (sensores, IA, Waymo/Tesla, dónde ya andan), chips, satélites Starlink, reactores nucleares pequeños, fusión nuclear, baterías.

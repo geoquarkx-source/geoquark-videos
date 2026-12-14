@@ -43,6 +43,11 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 7. **Mail nocturno**: por cada video del día (Shorts y largo) mandar **título + descripción lista para copiar en YouTube** (descripción de 2–3 líneas con gancho, pregunta para comentarios, hashtags con #Shorts en los Shorts; el largo con capítulos y fuentes) y el link de descarga.
 8. **Mejorar algo cada día**: anotar en `aprendizajes.md` qué se cambió y por qué (según las estadísticas).
 
+## Variedad de formato y estilo (pedido de Baltasar del 14/12)
+- Los videos largos NO son siempre de geopolítica: alternar geopolítica de actualidad, "¿qué pasaría si...?" en versión larga, tecnología explicada (cómo funciona X), aviación/espacio y megaproyectos (ver temas.md).
+- El estilo visual cambia de un video a otro: paleta de colores distinta (definirla al principio del make.py y anotarla en calendario.md; no repetir la de los últimos 3 videos), tipografía de títulos y diseño de tarjetas distintos, distintos tipos de apertura (cold open con 3D, contador, mapa que se arma, pregunta en pantalla) y distintas transiciones. Que se vea moderno: 3D, profundidad, luces, movimiento de cámara.
+- Meta: que sea un video que den ganas de ver, no un template repetido.
+
 ## Calidad antes de publicar (pedido de Baltasar del 14/12: "cantidad y calidad", la calidad manda)
 Antes de publicar cada reel o video largo, revisá la hoja de cuadros fijos (y un tramo de video si hay movimiento rápido) y poné nota del 1 al 10 en:
 1. Gancho (¿los primeros 3 s frenan el scroll?)  2. Se lee en el celular (textos y subtítulos)  3. Movimiento y efectos (cámara, 3D, transiciones con dirección, nada estático más de 3 s)
