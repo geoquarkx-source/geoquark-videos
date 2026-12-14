@@ -34,6 +34,7 @@
   - Música: base cinematic, seed 214 (secciones cinematic→synthwave→cinematic→electro→afro). Voz 1.04. Audio mean -16,6 dB / max -0,7 dB.
   - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (ver produccion/2026-12-14-groenlandia/critica.md).
   - YouTube Short (lo sube Baltasar): título "¿Por qué todos quieren Groenlandia? Radar, minerales y hielo" · descripción: "Una isla de 57.000 habitantes puso en crisis a la OTAN 🧊 Misiles, tierras raras y rutas por el Ártico… y el giro de Groenlandia. ¿Quién debería decidir su futuro? Te leo en los comentarios 👇 #Shorts #Groenlandia #Geopolitica #OTAN" · copia: videos/shorts/Por qué todos quieren Groenlandia, radar, minerales y hielo.mp4
+- 09:50 ARG — 📧 Mail de Shorts del 14/12 enviado a Baltasar (1 video): "¿Por qué todos quieren Groenlandia? 🧊 Radar, minerales y hielo #Shorts" → sugerido 19:00. Los 8 del 13/12 ya figuran en YouTube (Windsor), no se reenviaron. Los reels que se publiquen hoy después de las 09:50 van en el mail del 15/12.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
