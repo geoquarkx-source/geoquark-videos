@@ -31,3 +31,25 @@ Los 3 más bajos: 3D (5), movimiento (7) y legibilidad (8). Arreglos:
 2. Hidden Marina: cámara nueva que se acerca al tramo de 2,5 km mientras se levanta.
 3. Repliegue: cámara alta desde la costa; la línea se ve llegar al horizonte y se retrae hasta 2,4 km, con contador que baja de 170 a 2,4 y sello "PRIMERA FASE: 2,4 km".
 Re-render de las 13 tomas de The Line y de las 40 escenas que las tocan.
+
+## Vuelta 2: video re-renderizado (cuadros de las tomas corregidas + tiras de 8 cuadros en cada una de las 12 transiciones)
+- Corte interior: se ven las capas (viviendas, terrazas, escuelas) con etiquetas. OK.
+- Hidden Marina: el tramo de 2,5 km entra en cuadro y la cámara se acerca. OK.
+- Repliegue: la línea llega al horizonte y se retrae hacia la costa; contador 170 → 2,4 km + sello "PRIMERA FASE: 2,4 km". OK (la toma que mejor explica el capítulo).
+- "¿Ciudad para servidores?": ahora sobre el interior de la ciudad. OK.
+- Transiciones: espejo, persianas, iris, escaneo, cortes, glitch, arena, zoom… cada una dura ~0,9 s, sin cuadros negros ni saltos; el título de capítulo entra limpio después.
+- Codificación: con el tope de 95 MB para 20 min quedan ~500 kbps; a 1080p se veían bloques en el pasillo de servidores → entrega en 720p con dos pasadas (preset slow), mismo tamaño y mucha mejor imagen.
+
+| Criterio | V1 | V2 |
+|---|---|---|
+| Gancho | 8 | 8 |
+| Retención | 8 | 8 |
+| Legibilidad | 8 | 8 |
+| Movimiento / efectos | 7 | 8 |
+| 3D | 5 | 8 |
+| Variedad | 9 | 9 |
+| Ilustrativo | 8 | 9 |
+| Sonido | 8 | 8 |
+| Exactitud | 9 | 9 |
+| Originalidad del estilo | 8 | 8 |
+Todo en 8 o más → listo.

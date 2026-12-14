@@ -24,5 +24,6 @@
   "categoria": 28,
   "archivo": "videos/2026-12-15-the-line.mp4",
   "duracion": "20:24",
-  "hecho_con_ia": true
+  "hecho_con_ia": true,
+  "resolucion": "1280x720"
 }
