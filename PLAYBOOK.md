@@ -48,6 +48,14 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 - El estilo visual cambia de un video a otro: paleta de colores distinta (definirla al principio del make.py y anotarla en calendario.md; no repetir la de los últimos 3 videos), tipografía de títulos y diseño de tarjetas distintos, distintos tipos de apertura (cold open con 3D, contador, mapa que se arma, pregunta en pantalla) y distintas transiciones. Que se vea moderno: 3D, profundidad, luces, movimiento de cámara.
 - Meta: que sea un video que den ganas de ver, no un template repetido.
 
+## Comentarios y cierre de los videos (pedido de Baltasar del 14/12)
+- **Frase final en TODOS los videos (reels y largos)**, dicha y escrita: una invitación corta a comentar que deje claro que se leen y se responden. Variarla, por ejemplo: "Dejame en los comentarios qué pensás, que los leo y respondo", "¿Vos qué harías? Te leo en los comentarios", "Contame abajo, que respondo los comentarios". Después, "Seguí a GeoCuark" (en el texto hablado).
+- **Responder entre 5 y 10 comentarios por día en total** (sumando todas las corridas; contá en comentarios.md cuántos se respondieron hoy). Elegí los más interesantes: preguntas, ideas de temas, opiniones con algo para aportar. No respondas spam, insultos ni provocaciones.
+- **Tono humano y simple**, como una persona real del canal escribiendo rápido desde el celu: frases cortas, palabras comunes, nada de lenguaje formal ni de respuestas largas o "perfectas". Ejemplos: "uy qué buena idea, la anoto para un video 🙌", "sí! y otro dato: ...", "jaja tal cual", "qué buena pregunta, mirá: ...", "gracias por verlo ❤️". Variá las respuestas (no repetir la misma fórmula), y casi siempre con algún emoji (❤️🙌🔥😂👀). No inventar experiencias personales falsas. Si alguien pregunta si es IA o si lo hace un bot, se responde con honestidad (los videos están hechos con ayuda de IA).
+- Política: agradecer el aporte sin tomar partido. Datos: siempre correctos; si no estás seguro, "buena pregunta, lo investigo para otro video".
+- **Corazones**: las APIs de YouTube e Instagram no permiten dar corazón/me gusta a comentarios; el corazón va como emoji en la respuesta. (Baltasar puede dar corazones a mano desde la app.)
+- YouTube: reply_to_comment usa el parámetro "text"; Instagram usa "message".
+
 ## Calidad antes de publicar (pedido de Baltasar del 14/12: "cantidad y calidad", la calidad manda)
 Antes de publicar cada reel o video largo, revisá la hoja de cuadros fijos (y un tramo de video si hay movimiento rápido) y poné nota del 1 al 10 en:
 1. Gancho (¿los primeros 3 s frenan el scroll?)  2. Se lee en el celular (textos y subtítulos)  3. Movimiento y efectos (cámara, 3D, transiciones con dirección, nada estático más de 3 s)
