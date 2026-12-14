@@ -40,3 +40,5 @@
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
+
+| 2026-12-14 | reel | Cómo funciona un submarino (formato "construido desde cero", escena 3D estilo dibujo con SceneClip, lofi seed 131) — hecho en el chat con Baltasar | publicado ~10:40 | publicado ~10:40 | Short a mano: "Un submarino es básicamente una botella que se llena de agua 🫧 #Shorts" — descripción: "Tanques de lastre, aire comprimido y aletas: así sube y baja un submarino. ¿Te animarías a vivir meses ahí adentro? 👇 #Shorts #submarino #ciencia #tecnologia #geoquark" — archivo: videos/shorts/Un submarino es básicamente una botella que se llena de agua.mp4 |
