@@ -15,4 +15,4 @@
 Arreglos: etiqueta de la roca abajo a la izquierda y velocímetro más abajo; BOOM antes y más arriba; callouts de DART y Didymos reubicados (DART solo cuando está en cuadro); diagrama YR4 más chico y etiquetas separadas.
 
 ## Vuelta 2
-- Gancho 8 · Legibilidad 8 · Movimiento 8 · Variedad 9 · Ilustrativo 9 · Exactitud 9. Sonido: se mide después del render.
+- Gancho 8 · Legibilidad 8 · Movimiento 8 · Variedad 9 · Ilustrativo 9 · Exactitud 9. Sonido 8: voz arriba, música cinematic→trap→cinematic→lofi (seed 171), riser/boom/pops/dings en cada golpe; mean -16,7 dB, max -0,5 dB.
