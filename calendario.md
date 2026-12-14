@@ -26,5 +26,8 @@
 - Corrida 19:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 - Corrida 22:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
+## 2026-12-14
+- 08:45 ARG — EN PRODUCCIÓN: reel "Groenlandia: por qué todos la quieren" (geopolítica de actualidad, misión OTAN / bases EE.UU.).
+
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
