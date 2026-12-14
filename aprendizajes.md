@@ -56,3 +56,11 @@ Datos de Windsor (IG desde caché, el plan no permite refrescar; YouTube Analyti
 - En Instagram la tasa de salteo en los primeros 3 s ronda el **43 %** en casi todos: el gancho del segundo 0 sigue siendo lo que más hay que mejorar.
 - Los 3 reels de la noche (Cables, Taiwán, Agujero negro), seguidos y tarde, rindieron poco y con tiempo medio ~8 s. → Respetar el calendario de 5 reels separados.
 - Cambio para el 14/12: gancho con número/polémica en pantalla desde el cuadro 1 (sin logo ni intro), reels de 30–45 s, títulos de YouTube con pregunta + emoji + #Shorts.
+
+## 2026-12-14 — reel Groenlandia (qué mejoró respecto del anterior)
+- Primer reel con objeto 3D animado (radar nuevo, reusable en tools/3d/models/radar.js), como pidió Baltasar; se reusa también como "base actual" en la línea de tiempo.
+- Bug corregido: rk.bands() dibujado al final oscurecía los títulos de arriba (se veían grises). Ahora: bandas de fondo justo después del fondo y solo la banda inferior al final, debajo de los subtítulos. Usar este orden en los próximos reels.
+- Comparación de escala real (Mercator vs. tamaño real con siluetas a la misma escala, ×14): recurso muy ilustrativo y barato, reusar.
+- Estructura "Uno/Dos/Tres" con etiqueta numerada: deja claro el avance y da intriga para seguir mirando.
+- Pendiente: el guion quedó en 54 s pese a recortarlo; para la próxima apuntar a ~120 palabras para quedar en 45 s.
+- Windsor: comentarios y vistas de YouTube vinieron vacíos esta corrida (YouTube sin filas; IG caché de 16,8 h).

@@ -27,7 +27,13 @@
 - Corrida 22:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
 ## 2026-12-14
-- 08:45 ARG — EN PRODUCCIÓN: reel "Groenlandia: por qué todos la quieren" (geopolítica de actualidad, misión OTAN / bases EE.UU.).
+- Reels publicados hoy: 1/10.
+- 08:58 ARG — ✅ PUBLICADO reel "¿Por qué todos quieren Groenlandia?" (geopolítica de actualidad: misión OTAN pedida el 9/12, acuerdo del 22/9 con 2 bases nuevas, radar de Pituffik, tierras raras, rutas árticas). 54 s.
+  - IG media 18233824345330896 · FB reel 4699958580241980 · archivo videos/2026-12-14-groenlandia.mp4
+  - Paleta "hielo y aurora" (azul ártico, auroras verdes animadas, hielo celeste, ámbar, rojo, azul EE.UU.). Apertura: CONTADOR 57.000 sobre silueta (no globo). Títulos: etiqueta lateral numerada que entra desde la izquierda (nuevo). Mapa Mercator vs. tamaño real. 3D nuevo: tools/3d/models/radar.js (radar AN/FPS-132 con ondas).
+  - Música: base cinematic, seed 214 (secciones cinematic→synthwave→cinematic→electro→afro). Voz 1.04. Audio mean -16,6 dB / max -0,7 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (ver produccion/2026-12-14-groenlandia/critica.md).
+  - YouTube Short (lo sube Baltasar): título "¿Por qué todos quieren Groenlandia? Radar, minerales y hielo" · descripción: "Una isla de 57.000 habitantes puso en crisis a la OTAN 🧊 Misiles, tierras raras y rutas por el Ártico… y el giro de Groenlandia. ¿Quién debería decidir su futuro? Te leo en los comentarios 👇 #Shorts #Groenlandia #Geopolitica #OTAN" · copia: videos/shorts/Por qué todos quieren Groenlandia, radar, minerales y hielo.mp4
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
