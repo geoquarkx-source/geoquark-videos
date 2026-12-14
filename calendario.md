@@ -37,6 +37,9 @@
 - 09:50 ARG — 📧 Mail de Shorts del 14/12 enviado a Baltasar (1 video): "¿Por qué todos quieren Groenlandia? 🧊 Radar, minerales y hielo #Shorts" → sugerido 19:00. Los 8 del 13/12 ya figuran en YouTube (Windsor), no se reenviaron. Los reels que se publiquen hoy después de las 09:50 van en el mail del 15/12.
 
 - 10:20 ARG — 🎬 VIDEO LARGO EN PRODUCCIÓN (para subir el 15/12): "The Line / NEOM: qué pasó con la ciudad espejo de 170 km" (megaproyecto + geopolítica). Carpeta produccion/2026-12-15-the-line.
+  - Tipo: MEGAPROYECTO + geopolítica (el largo anterior fue ESPACIO: Luna).
+  - Identidad visual "Espejo y arena": tinta azul-negra + verde mar profundo, arena dorada, plata espejo, coral, oro (distinta de Luna = azul espacio/amarillo y Groenlandia = hielo y aurora). Títulos de capítulo: número gigante en contorno dorado sobre una LÍNEA que se dibuja con destello + nombre en Anton. Tarjetas de vidrio oscuro con borde espejo y franja de color. Apertura: cold open 3D (vuelo rasante junto al muro espejado). Transición distinta en cada capítulo.
+  - Música: base synthwave, seed 515, una sección por capítulo (synthwave/cinematic/electro/lofi/afro/trap).
 
 - 11:36 ARG — ✅ PUBLICADO reel "El Canal de Panamá se queda sin agua" (geopolítica + cómo funciona: 190 M de litros por cruce, escalera de esclusas, noviembre 2026 el mes más seco, sequía 2023 36→24 cruces, calado 49 pies desde el 27/12, embalse de Río Indio US$ 1.500 M y ~550 familias, dos posturas). 55 s.
   - IG media 18222603937359996 · FB reel 1104994465928370 · archivo videos/2026-12-14-canal-panama.mp4

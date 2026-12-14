@@ -307,12 +307,19 @@ def tts(lines, outdir, speed=1.04, lively=True):
     for i, t in enumerate(lines):
         f = os.path.join(outdir, f"l{i}.wav"); tf = f + ".txt"
         key = f"{t}|{speed}|{lively}|v2"
+        # caché por contenido: insertar o mover frases no obliga a regenerar las demás
+        import hashlib, shutil
+        hd = os.path.join(outdir, "bytext"); os.makedirs(hd, exist_ok=True)
+        hf = os.path.join(hd, hashlib.md5(key.encode()).hexdigest()[:16] + ".wav")
         if os.path.exists(f) and os.path.exists(tf) and open(tf).read() == key:
             a, sr = sf.read(f)
+            if not os.path.exists(hf): shutil.copy(f, hf)
+        elif os.path.exists(hf):
+            shutil.copy(hf, f); open(tf, "w").write(key); a, sr = sf.read(f)
         else:
             a, sr = k.create(t, voice=st, speed=speed, lang="es")
             if lively: a = liven(a, sr)
-            sf.write(f, a, sr); open(tf, "w").write(key)
+            sf.write(f, a, sr); open(tf, "w").write(key); shutil.copy(f, hf)
         # trim silence
         durs.append(len(a) / sr)
     return durs
@@ -487,7 +494,7 @@ def still(frame_fn, t, path):
     cv2.imwrite(path, a[..., :3])
 
 # ---------------------------------------------------------------- audio
-def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious", style=None, auto_sfx=True, section_styles=None, music_db=-15.0):
+def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious", style=None, auto_sfx=True, section_styles=None, music_db=-15.0, chapter_starts=None):
     import soundfile as sf
     from scipy.signal import resample_poly, butter, lfilter
     SR = 44100; T = tl.total; N = int(T * SR) + SR; t = np.arange(N) / SR; rng = np.random.default_rng(seed)
@@ -497,7 +504,8 @@ def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious"
     base = style or str(rng0.choice(list(_m.STYLES)))
     others = [k for k in _m.STYLES if k != base]; rng0.shuffle(others)
     cyc = [base, others[0], base, others[1], others[2]]
-    cuts = [0.0] + [tl.starts[i] for i in range(2, len(tl.starts), 2)] + [T + 1]
+    # chapter_starts: una sección de música por capítulo (videos largos); si no, cambia cada 2 frases
+    cuts = ([0.0] + [c for c in chapter_starts if c > 1] if chapter_starts else [0.0] + [tl.starts[i] for i in range(2, len(tl.starts), 2)]) + [T + 1]
     mus = np.zeros(N); XF = int(0.5 * SR); infos = []
     for k in range(len(cuts) - 1):
         a, b = cuts[k], cuts[k + 1]

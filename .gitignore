@@ -8,3 +8,4 @@ produccion/*/*.log
 produccion/*/list.txt
 produccion/*/sheet.jpg
 tools/cache/
+.claude/
