@@ -14,3 +14,4 @@ Formato: plataforma | id | usuario | fecha | respuesta corta
 ## Registro de corridas
 - 2026-12-13 17:41 ARG: IG (últimos 7 días, caché de ~1,8 h), YouTube y Facebook sin comentarios. Nada para responder.
 - 2026-12-13 19:41 ARG: IG (últimos 7 días, caché de ~3,8 h; el plan no permite refrescar) y YouTube sin comentarios. Nada para responder.
+- 2026-12-13 22:41 ARG: IG (últimos 7 días, caché de ~6,8 h) y YouTube sin comentarios. Nada para responder.
