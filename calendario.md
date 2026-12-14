@@ -66,6 +66,8 @@
   - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-14-asteroide/critica.md).
   - YouTube Short (lo sube Baltasar): título "¿Qué pasaría si hoy cayera el asteroide de los dinosaurios? ☄️" · descripción: "10 km de roca a 20 km por segundo, y cayó en México 🦕 El giro: ya sabemos desviarlos (DART lo probó y la sonda Hera fotografió el cráter). ¿Te preocupan los asteroides? Te leo en los comentarios 👇 #Shorts #Asteroide #Ciencia #QuePasariaSi" · copia: videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.mp4
 
+- 18:55 ARG — 🎬 EN PRODUCCIÓN: reel "G20 en Miami sin Sudáfrica" (geopolítica de actualidad; retoma el G20 que quedó sin terminar a las 13:45). Carpeta produccion/2026-12-14-g20.
+
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
 
