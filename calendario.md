@@ -58,6 +58,7 @@
   - YouTube Short (lo sube Baltasar): título "Si se derrite todo el hielo, el mar sube 65 metros 🌊" · descripción: "Buenos Aires, Uruguay y casi todo Paraguay bajo el agua… y el hielo del Polo Norte casi no cuenta 🧊 ¿Tu ciudad quedaría arriba o abajo del agua? Te leo en los comentarios 👇 #Shorts #Ciencia #QuePasariaSi #Antartida" · copia: videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.mp4
 
 - 13:45 ARG — 🎬 EN PRODUCCIÓN: reel "Cumbre del G20 en Miami (Doral)" (geopolítica de actualidad). Carpeta produccion/2026-12-14-g20.
+- 15:50 ARG — 🎬 EN PRODUCCIÓN: reel "¿Qué pasaría si cayera hoy el asteroide de los dinosaurios?" (ciencia, ¿qué pasaría si? + defensa planetaria: Chicxulub, DART, 2024 YR4). Carpeta produccion/2026-12-14-asteroide.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
