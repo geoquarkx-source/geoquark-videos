@@ -28,3 +28,31 @@
 - La **geopolítica retiene muy bien** (Ormuz igual que Túnel en tiempo medio).
 - Luna retuvo poco: el gancho tardó en llegar al dato fuerte. → poner el número fuerte en los primeros 3 s, en pantalla y en la voz.
 - Aplicado en los reels nuevos (Tierra, Cables, Taiwán, Agujero negro): título-pregunta desde el segundo 0, número grande animado en la primera frase, pregunta al final para comentarios, mezcla de "¿qué pasaría si?" con geopolítica/tecnología.
+
+## 2026-12-13 23:00 — TOTALES DEL DÍA (informe nocturno n.º 1, base para comparar)
+Datos de Windsor (IG desde caché, el plan no permite refrescar; YouTube Analytics todavía sin datos: minutos vistos no disponibles).
+
+**Totales por red**
+- Instagram: seguidores 2 · reels 9 · alcance (suma) 1.861 · vistas 2.160 · likes 41 · comentarios 0 · guardados 3 · compartidos 1.
+- Facebook: seguidores 0 (según Windsor) · reproducciones de reels 1.587 (Cables, Taiwán y Agujero negro todavía en 0) · reacciones 19.
+- YouTube: suscriptores 5 · videos 10 (Satélites en PRIVADO) · vistas totales 1.633 · likes 61 · comentarios 0 · horas de reproducción: sin dato (Analytics tarda 2–3 días).
+
+**Por video (IG alcance/vistas/likes/tiempo medio · FB reproducciones/reacciones · YT vistas/likes)**
+| Video | IG alc. | IG vistas | IG likes | IG t. medio | FB repr. | FB reac. | YT vistas | YT likes |
+|---|---|---|---|---|---|---|---|---|
+| Túnel | 1019 | 1194 | 21 | 17,5 s | 300 | 6 | 4 | 1 |
+| Ormuz | 186 | 209 | 5 | 15,4 s | 195 | 4 | 648 | 30 |
+| Luna | 143 | 158 | 4 | 10,7 s | 238 | 1 | 0 | 0 |
+| Bukele | 133 | 148 | 4 | 10,5 s | 231 | 4 | 977 | 29 |
+| Satélites | 118 | 142 | 1 | 14,3 s | 220 | 3 | 0 (privado) | 0 |
+| Tierra | 110 | 123 | 4 | 14,5 s | 203 | 1 | 2 | 0 |
+| Taiwán | 106 | 115 | 0 | 8,5 s | 0 | 0 | 0 | 0 |
+| Cables | 45 | 51 | 0 | 8,3 s | 0 | 0 | 1 | 0 |
+| Agujero negro | 1 | 20 | 2 | — | 0 | 0 | 0 | 0 |
+| Largo Luna (YT) | — | — | — | — | — | — | 1 | 1 |
+
+**Aprendizajes del día**
+- En YouTube la **geopolítica de actualidad arrasa**: Bukele 977 y Ormuz 648 vistas (≈3–4,6 % de likes) contra 0–4 de los de ciencia. → Priorizar 2–3 reels de geopolítica por día.
+- En Instagram la tasa de salteo en los primeros 3 s ronda el **43 %** en casi todos: el gancho del segundo 0 sigue siendo lo que más hay que mejorar.
+- Los 3 reels de la noche (Cables, Taiwán, Agujero negro), seguidos y tarde, rindieron poco y con tiempo medio ~8 s. → Respetar el calendario de 5 reels separados.
+- Cambio para el 14/12: gancho con número/polémica en pantalla desde el cuadro 1 (sin logo ni intro), reels de 30–45 s, títulos de YouTube con pregunta + emoji + #Shorts.
