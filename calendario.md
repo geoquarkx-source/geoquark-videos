@@ -38,6 +38,8 @@
 
 - 10:20 ARG — 🎬 VIDEO LARGO EN PRODUCCIÓN (para subir el 15/12): "The Line / NEOM: qué pasó con la ciudad espejo de 170 km" (megaproyecto + geopolítica). Carpeta produccion/2026-12-15-the-line.
 
+- 10:55 ARG — 🎬 EN PRODUCCIÓN reel "Canal de Panamá: se queda sin agua" (geopolítica + cómo funciona; esclusas, El Niño, calado 49 pies desde el 27/12, Río Indio). Carpeta produccion/2026-12-14-canal-panama.
+
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
 
