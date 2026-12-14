@@ -63,6 +63,15 @@ Referencia: canal "Nunca Cuestionaste" (ej. Short "Un montacargas es un sube y b
 - Fondo limpio, pocos colores, el objeto 3D es el protagonista todo el tiempo; al final se ve funcionando.
 - Temas que encajan con GeoQuark: Cúpula de Hierro y defensa antimisiles, submarino nuclear, motor a reacción, portaaviones, reactor nuclear, misil hipersónico, satélite espía, auto autónomo, chip, cohete reutilizable, dron, tren de levitación magnética, turbina eólica, ascensor espacial.
 - Usarlo seguido (2–3 reels por día) y medir contra los otros formatos.
+- **Ejemplo hecho y publicado: produccion/2026-12-14-submarino/make.py** (modelo tools/3d/models/submarino.js). Herramientas:
+  - `gq3d.SceneClip(modelo, secs, 1080, 1920, params)`: escena 3D COMPLETA (cielo, piso, árboles, sombras, estilo dibujo con contorno), ~0,3–0,45 s por cuadro. El modelo usa `K` = tools/3d/models/_kit.js (toon, sky, lights, world('parking'|'desert'|'ocean'|'base'), tree, orbit, reveal, ease) y devuelve `{seek(t), anchors:{nombre: Object3D}}`. Pasale los tiempos de la narración en params (cuándo arma cada pieza, cuándo pasa cada cosa) y una lista de posiciones de cámara `cam: [[t, radio, altura, ángulo, mirarY], ...]`. En vertical usá fov ~60.
+  - `reelkit.top_captions(...)`: subtítulos grandes arriba, en minúscula, con contorno, palabras clave en naranja/celeste, apareciendo palabra por palabra (no dibujarlos cuando aparece la tarjeta final).
+  - `reelkit.callout(ctx, x, y, "nombre", k)`: etiqueta "• nombre" con línea a un punto de la escena (x, y de `SceneClip.anchor(t, nombre)`).
+  - `reelkit.watermark(ctx)`.
+- Para que se vea como la referencia: objetos de juguete con piezas reconocibles (madera, metal, colores vivos), escenario simple y luminoso, cámara cerca del objeto y girando, etiquetas en cada pieza nueva.
+
+## Publicar desde GitHub: usar el link con el hash del commit
+Después de un push, el link `.../main/videos/archivo.mp4` puede tardar varios minutos en funcionar (caché de GitHub). Para publicar enseguida usá el link con el hash: `https://raw.githubusercontent.com/geoquarkx-source/geoquark-videos/<git rev-parse HEAD>/videos/archivo.mp4` y verificá con curl -sI que dé 200.
 
 ## Calidad antes de publicar (pedido de Baltasar del 14/12: "cantidad y calidad", la calidad manda)
 Antes de publicar cada reel o video largo, revisá la hoja de cuadros fijos (y un tramo de video si hay movimiento rápido) y poné nota del 1 al 10 en:
