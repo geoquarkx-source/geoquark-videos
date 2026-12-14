@@ -27,7 +27,7 @@
 - Corrida 22:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
 ## 2026-12-14
-- Reels publicados hoy: 1/10.
+- Reels publicados hoy: 3/10 (Groenlandia, Submarino, Canal de Panamá).
 - 08:58 ARG — ✅ PUBLICADO reel "¿Por qué todos quieren Groenlandia?" (geopolítica de actualidad: misión OTAN pedida el 9/12, acuerdo del 22/9 con 2 bases nuevas, radar de Pituffik, tierras raras, rutas árticas). 54 s.
   - IG media 18233824345330896 · FB reel 4699958580241980 · archivo videos/2026-12-14-groenlandia.mp4
   - Paleta "hielo y aurora" (azul ártico, auroras verdes animadas, hielo celeste, ámbar, rojo, azul EE.UU.). Apertura: CONTADOR 57.000 sobre silueta (no globo). Títulos: etiqueta lateral numerada que entra desde la izquierda (nuevo). Mapa Mercator vs. tamaño real. 3D nuevo: tools/3d/models/radar.js (radar AN/FPS-132 con ondas).
@@ -38,7 +38,13 @@
 
 - 10:20 ARG — 🎬 VIDEO LARGO EN PRODUCCIÓN (para subir el 15/12): "The Line / NEOM: qué pasó con la ciudad espejo de 170 km" (megaproyecto + geopolítica). Carpeta produccion/2026-12-15-the-line.
 
-- 10:55 ARG — 🎬 EN PRODUCCIÓN reel "Canal de Panamá: se queda sin agua" (geopolítica + cómo funciona; esclusas, El Niño, calado 49 pies desde el 27/12, Río Indio). Carpeta produccion/2026-12-14-canal-panama.
+- 11:36 ARG — ✅ PUBLICADO reel "El Canal de Panamá se queda sin agua" (geopolítica + cómo funciona: 190 M de litros por cruce, escalera de esclusas, noviembre 2026 el mes más seco, sequía 2023 36→24 cruces, calado 49 pies desde el 27/12, embalse de Río Indio US$ 1.500 M y ~550 familias, dos posturas). 55 s.
+  - IG media 18222603937359996 · FB reel 1104994465928370 · archivo videos/2026-12-14-canal-panama.mp4
+  - Paleta "selva y sequía" (verde selva, turquesa agua, amarillo sol, terracota; fondo verde petróleo con curvas de nivel). Apertura: PREGUNTA EN PANTALLA sobre 3D (esclusa que se vacía al mar). Transiciones: barrido diagonal turquesa/amarillo. Subtítulos abajo con recuadro amarillo.
+  - 3D nuevo: tools/3d/models/canal.js (vista en corte: esclusas como escalones, barco portacontenedores, compuertas, chorro al mar, contenedores que se van, valle del río Indio con presa y casas que se mudan). 2D: globo, mapa de Panamá con lagos, grilla de 36 barcos, pantalla dividida.
+  - Música: base afro, seed 152 (afro→trap→afro→lofi→electro). Voz 1.04. Audio mean -17,1 dB / max -0,7 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-14-canal-panama/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Por qué el Canal de Panamá se está quedando sin agua 💧" · descripción: "Cada barco gasta unos 190 millones de litros de agua dulce 🚢💧 Sequía récord, menos carga desde el 27/12 y un lago nuevo que obligaría a reubicar a 550 familias. ¿Vale la pena? Te leo en los comentarios 👇 #Shorts #CanalDePanama #Panama #Geopolitica" · copia: videos/shorts/Por qué el Canal de Panamá se está quedando sin agua.mp4
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).

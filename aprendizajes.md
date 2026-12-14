@@ -64,3 +64,12 @@ Datos de Windsor (IG desde caché, el plan no permite refrescar; YouTube Analyti
 - Estructura "Uno/Dos/Tres" con etiqueta numerada: deja claro el avance y da intriga para seguir mirando.
 - Pendiente: el guion quedó en 54 s pese a recortarlo; para la próxima apuntar a ~120 palabras para quedar en 45 s.
 - Windsor: comentarios y vistas de YouTube vinieron vacíos esta corrida (YouTube sin filas; IG caché de 16,8 h).
+
+## 2026-12-14 — reel Canal de Panamá (qué mejoró respecto del anterior)
+- Estadísticas al momento: YouTube sigue premiando geopolítica de actualidad (Bukele 1.320, Ormuz 858, Satélites 113; el resto ≤12). IG: Túnel 1.051 de alcance y 17,4 s; Ormuz 553 / 16,4 s; Groenlandia 22,9 s de tiempo medio con poco alcance aún. → Tema elegido: geopolítica latinoamericana de actualidad CON "cómo funciona" (lo que retiene en IG).
+- Primera vez que se mezcla escena 3D completa (SceneClip) con segmentos 2D en el mismo reel: el 3D explica el mecanismo (esclusas), el 2D los datos (globo, mapa, grilla). Más variedad que el submarino (todo 3D) y que Groenlandia (todo 2D + un objeto).
+- Vista "en corte" (cutaway) en 3D: el lado de la cámara se corta para ver los niveles de agua como escalones. Muy clara para explicar cosas con agua/fluidos; reusable.
+- Nueva herramienta tools/3d/preview_scene.js: renderiza 4–6 cuadros sueltos de un modelo en segundos para encuadrar cámaras ANTES del render completo (ahorra 10+ min por vuelta).
+- Cámaras con cortes duros: en P["cam"] cada clave es [t, px,py,pz, tx,ty,tz] y un "cut" al final congela el tramo anterior y salta.
+- Errores evitados: no borrar la caché de la escena mientras renderiza (perdí una vuelta); bounce() nunca debe devolver 0 (cairo falla con escala 0).
+- Pendiente: el guion quedó en 55 s; para el próximo, 6–7 frases y ≤110 palabras.
