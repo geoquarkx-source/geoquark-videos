@@ -14,11 +14,16 @@
 - ¿Por qué el cielo es azul? / ¿Qué pasaría si...? (formato de curiosidad que ya funciona).
 
 ## Ya publicados
-- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal).
+- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), The Line / NEOM (largo, 15/12).
 
 ## Ideas de Baltasar (14/12) — para reels y videos largos
 - **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...
 - **Aviones y aviación del futuro**: aviones supersónicos nuevos (Boom Overture), cazas de 6.ª generación, aviones eléctricos/hidrógeno, eVTOL (taxis voladores), drones militares.
 - **Colonizar Marte y la Luna**: planes reales (SpaceX, NASA Artemis, China/ILRS), cómo se viviría, energía, agua, viaje, plazos realistas.
-- **Megaproyectos y ciudades**: The Line / NEOM (Arabia Saudita, estado actual real), Nusantara (nueva capital de Indonesia), ciudades flotantes, megaobras chinas, Canal de Panamá vs. alternativas, puentes y túneles récord.
+- **Megaproyectos y ciudades**: ~~The Line / NEOM~~ (hecho como largo el 15/12), Nusantara (nueva capital de Indonesia), ciudades flotantes, megaobras chinas, Canal de Panamá vs. alternativas, puentes y túneles récord.
 - **Cómo funciona la tecnología**: autos autónomos (sensores, IA, Waymo/Tesla, dónde ya andan), chips, satélites Starlink, reactores nucleares pequeños, fusión nuclear, baterías.
+
+## Ideas para próximos largos (anotadas el 14/12)
+- Ormuz y la guerra de 2026: cómo un estrecho de 33 km cambió el comercio mundial (geopolítica de actualidad; mucho material ya investigado en fuentes/the-line.md).
+- Centros de datos de IA: por qué consumen tanta energía y agua, y dónde se construyen (tecnología explicada; modelo 3D datacenter.js ya existe).
+- Hidrógeno verde: promesa vs. realidad (modelo hidrogeno.js ya existe).

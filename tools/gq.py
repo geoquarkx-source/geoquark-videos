@@ -590,13 +590,21 @@ def world_map(width, overlays=(), ocean=(0.10, 0.06, 0.03), land=(0.32, 0.26, 0.
     h = int(width * (y1 - y0) / TW); img = cv2.resize(img, (width, h), interpolation=cv2.INTER_AREA)
     return np.ascontiguousarray(cv2.merge([img[..., 0], img[..., 1], img[..., 2], np.full(img.shape[:2], 255, np.uint8)])), (lat_top, lat_bot)
 
-def fit_size(path, max_mb=95):
-    """si el video pasa max_mb (límite de GitHub y de la subida a YouTube por Windsor), lo recomprime al bitrate justo."""
+def fit_size(path, max_mb=95, height=None, two_pass=False, preset="medium", abr=128):
+    """si el video pasa max_mb (límite de GitHub y de la subida a YouTube por Windsor), lo recomprime al bitrate justo.
+    Videos largos (20+ min): con 95 MB quedan ~500 kbps; conviene height=720 y two_pass=True (se ve mucho mejor que 1080p a ese bitrate)."""
     size = os.path.getsize(path) / 1e6
     if size <= max_mb: return size
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], capture_output=True, text=True).stdout)
-    kbps = int(max_mb * 8000 / dur * 0.92) - 160
-    tmp = path[:-4] + ".fit.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "libx264", "-preset", "medium", "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps*1.5)}k", "-bufsize", f"{kbps*3}k",
-                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", tmp], check=True)
+    kbps = int(max_mb * 8000 / dur * 0.94) - abr - 8
+    tmp = path[:-4] + ".fit.mp4"; vf = ["-vf", f"scale=-2:{height}:flags=lanczos"] if height else []
+    base = ["ffmpeg", "-y", "-loglevel", "error", "-i", path] + vf + ["-c:v", "libx264", "-preset", preset, "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps*1.6)}k", "-bufsize", f"{kbps*3}k", "-pix_fmt", "yuv420p"]
+    if two_pass:
+        plog = path[:-4] + ".2pass"
+        subprocess.run(base + ["-pass", "1", "-passlogfile", plog, "-an", "-f", "mp4", "/dev/null"], check=True)
+        subprocess.run(base + ["-pass", "2", "-passlogfile", plog, "-c:a", "aac", "-b:a", f"{abr}k", "-movflags", "+faststart", tmp], check=True)
+        for f in os.listdir(os.path.dirname(os.path.abspath(path))):
+            if f.startswith(os.path.basename(plog)): os.remove(os.path.join(os.path.dirname(os.path.abspath(path)), f))
+    else:
+        subprocess.run(base + ["-c:a", "aac", "-b:a", f"{abr}k", "-movflags", "+faststart", tmp], check=True)
     os.replace(tmp, path); return os.path.getsize(path) / 1e6

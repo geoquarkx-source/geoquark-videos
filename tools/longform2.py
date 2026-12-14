@@ -144,6 +144,7 @@ class Long2(lf.Long):
     def labels(self, ctx, v, u, k):
         for lb in v.get("labels", []):
             x, y, s_, at = lb[:4]; col = lb[4] if len(lb) > 4 else self.P["gold"]; until = lb[5] if len(lb) > 5 else 1e9
+            if isinstance(at, tuple): at, col = col, at   # acepta (x, y, texto, color, t) además de (x, y, texto, t, color)
             kk = eout(prog(u, at, at + 0.4)) * (1 - ease(prog(u, until, until + 0.4))) * k
             if kk <= 0: continue
             ctx.set_source_rgba(*col, kk); ctx.new_path(); ctx.arc(x, y, 7, 0, 2 * math.pi); ctx.fill()
@@ -304,6 +305,8 @@ class Long2(lf.Long):
         kc = eout(prog(u, at, at + 0.4)) * k
         if kc <= 0: return
         f = eout(prog(u, at, at + dur)); vv = val * f
+        if len(ct) > 11 and ct[11]:  # (valor final, t0, t1): el número baja/sube después de aparecer
+            to, a0, a1 = ct[11]; vv = val + (to - val) * ease(prog(u, a0, a1))
         s_ = (f"{vv:,.{dec}f}").replace(",", "X").replace(".", ",").replace("X", ".")
         s_ = pre + s_ + suf
         glow(ctx, x, y - size * 0.35, 0, size * 2.2, col, 0.18 * kc)

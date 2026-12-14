@@ -132,7 +132,7 @@ export async function build(T, scene, cam, p) {
   // corte: sacamos un tramo del muro frontal para ver el interior (se arma con dos muros + hueco)
   let cutL = null, cutR = null;
   if (shot === 'cut') {
-    walls[1].visible = false; if (refl[1]) refl[1].visible = false;
+    walls[1].visible = false; refl.forEach(r => { if (r.position.z > 0) r.visible = false; });
     const gap = [-15, 15];
     for (const [a, b] of [[x0, gap[0]], [gap[1], x0 + L]]) {
       const w = new T.Mesh(new T.BoxGeometry(1, 5, 0.25), [mirror, mirror, mirror, mirror, mirror, inner]);
@@ -185,9 +185,9 @@ export async function build(T, scene, cam, p) {
     } else if (shot === 'cut') {
       const u = t; cam.position.set(-8 + u * 0.9, 2.6 + Math.sin(u * 0.4) * 0.3, 9.5 - u * 0.12); cam.lookAt(-2 + u * 0.9, 1.9, 0);
     } else if (shot === 'build') {
-      cam.position.set(-660 + t * 1.2, 4 + t * 0.6, 26 - t * 0.6); cam.lookAt(-640 + t * 2, 2, 0);
+      cam.position.set(-712 + t * 1.4, 3.5 + t * 0.35, 24 - t * 0.6); cam.lookAt(-677, 2.2, 0);
     } else if (shot === 'shrink') {
-      cam.position.set(-520 - t * 4, 170 + t * 2, 260); cam.lookAt(-380 - t * 6, 0, 0);
+      cam.position.set(-790 - t * 1.5, 45 + t * 1.2, 55); cam.lookAt(-620 - t * 3, 0, 0);
     } else if (shot === 'sunset') {
       const x = -700 + t * 2.5; cam.position.set(x, 1.2, -18 + t * 0.2); cam.lookAt(x + 30, 3.5, 0.5);
     } else if (shot === 'abandon') {

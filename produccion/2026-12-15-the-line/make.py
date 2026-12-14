@@ -87,7 +87,7 @@ v_sindalah = dict(type="map", view=[((35.8, 27.9), 6.0), ((35.4, 27.7), 3.6)], m
                   cards=[("APERTURA", "27/10/2024", "fiesta de inauguración", GOLD, 2.5)], cards_x=1380, cards_y=560, note="Ubicación aproximada")
 v_sindalah2 = dict(type="counter", items=[[600, 470, 130, 4000, "US$ ", " M", "costo de la isla (≈ 3 veces lo previsto)", 0.5, 2.0, GOLD], [1350, 470, 130, 45, "US$ ", " M", "o más, solo la fiesta", 4.5, 1.5, COR]], title="LA ISLA DE LUJO")
 v_shrink = dict(type="td", clip=("theline", {"shot": "shrink", "shrink": [2.0, 6.0, 24]}), dim=0.35,
-                counters=[[960, 250, 120, 170, "", " km", "", 0.5, 0.6, GOLD]], stamp=("2,4 km", 6.5, COR), stamp_y=520)
+                counters=[[960, 220, 120, 170, "", " km", "largo de The Line", 0.5, 0.6, GOLD, 1, (2.4, 2.0, 6.0)]], stamp=("PRIMERA FASE: 2,4 km", 6.5, COR), stamp_y=560)
 v_pizza = dict(type="pizza", at=2.0, counters=[[1350, 480, 130, 1.4, "", " %", "de lo prometido", 3.0, 2.5, COR, 1]], title="EN PIZZA SE ENTIENDE MEJOR")
 v_tl = dict(type="tl", events=[("ABR 2024", "Bloomberg/WSJ: primera fase de 2,4 km para 2030", SAND, 0.3), ("NOV 2024", "Se va el director ejecutivo de NEOM", MIR, 1.5), ("JUL 2025", "El fondo soberano ordena una revisión", GOLD, 4.0), ("SEP 2025", "Según la prensa, se suspenden las obras", COR, 7.5), ("ENE 2026", "FT: el plan será «mucho más chico»", COR, 11.0)], title="EL REPLIEGUE EN CÁMARA LENTA")
 v_games = dict(type="map", view=[((50, 35), 55), ((55, 35), 50)], move=(0.5, 6), overlays=[(["SAU"], SAND), (["KAZ"], MIR)],
@@ -417,6 +417,6 @@ if __name__ == "__main__":
         gq.mix_audio(V.tl, os.path.join(HERE, "aud"), os.path.join(HERE, "mix.wav"), sfx=sfx, seed=SEED, style=MUSIC_BASE, section_styles=SECTION_STYLES, chapter_starts=[S[i] for i in sec_starts])
         out = os.path.join(HERE, OUTNAME)
         gq.assemble(files, os.path.join(HERE, "mix.wav"), out)
-        print("MB", gq.fit_size(out, 95))
+        print("MB", gq.fit_size(out, 95, height=720, two_pass=True, preset="slow", abr=112))
         json.dump(V.chapters(), open(os.path.join(HERE, "chapters.json"), "w"), ensure_ascii=False)
         print("done", T)
