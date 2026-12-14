@@ -73,3 +73,12 @@ Datos de Windsor (IG desde caché, el plan no permite refrescar; YouTube Analyti
 - Cámaras con cortes duros: en P["cam"] cada clave es [t, px,py,pz, tx,ty,tz] y un "cut" al final congela el tramo anterior y salta.
 - Errores evitados: no borrar la caché de la escena mientras renderiza (perdí una vuelta); bounce() nunca debe devolver 0 (cairo falla con escala 0).
 - Pendiente: el guion quedó en 55 s; para el próximo, 6–7 frases y ≤110 palabras.
+
+## 2026-12-14 — reel Deshielo (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, caché ~20 h; YT sin cambios): Túnel 1.051 alcance / 17,4 s; Ormuz 704 / 15,5 s; Bukele 417; Groenlandia 18,3 s de tiempo medio (el más alto) con poco alcance todavía. YouTube: Bukele 1.320, Ormuz 858. → Tocaba ciencia "¿qué pasaría si?" con número fuerte (lo que más alcance trae en IG), después de dos de geopolítica.
+- Primer cold open donde el NÚMERO vive dentro del 3D: una etiqueta pegada al nivel del agua (anchor de SceneClip) cuenta +0 → +65 m mientras el mar sube por una regla gigante. Más claro y con más movimiento que un contador sobre fondo.
+- Bookend: la misma ciudad abre (inundada) y cierra ("ya empezó", el agua en la costanera) → da sensación de historia cerrada.
+- Recurso nuevo muy ilustrativo y barato: comparación con algo cotidiano en 3D (vaso con cubitos que se derriten y la línea roja del nivel que no se mueve).
+- Mapa: una inundación "esquemática" se lee mejor como un TRAZO grueso a lo largo de un río (Río de la Plata → Paraná → Paraguay, Amazonas) que como círculos o manchas sueltas. Ojo con clip_preserve en un loop: intersecta los clips (Argentina ∩ Uruguay = vacío); armar un solo path y hacer clip una vez.
+- Etiquetas que siguen un anchor: limitar x a la pantalla y darlas vuelta del lado izquierdo si el punto está a la derecha.
+- Duración 47 s con 135 palabras (8 frases). Sigue un poco largo; probar 7 frases.

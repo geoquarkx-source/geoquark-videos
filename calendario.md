@@ -27,7 +27,7 @@
 - Corrida 22:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
 ## 2026-12-14
-- Reels publicados hoy: 3/10 (Groenlandia, Submarino, Canal de Panamá).
+- Reels publicados hoy: 4/10 (Groenlandia, Submarino, Canal de Panamá, Deshielo).
 - 08:58 ARG — ✅ PUBLICADO reel "¿Por qué todos quieren Groenlandia?" (geopolítica de actualidad: misión OTAN pedida el 9/12, acuerdo del 22/9 con 2 bases nuevas, radar de Pituffik, tierras raras, rutas árticas). 54 s.
   - IG media 18233824345330896 · FB reel 4699958580241980 · archivo videos/2026-12-14-groenlandia.mp4
   - Paleta "hielo y aurora" (azul ártico, auroras verdes animadas, hielo celeste, ámbar, rojo, azul EE.UU.). Apertura: CONTADOR 57.000 sobre silueta (no globo). Títulos: etiqueta lateral numerada que entra desde la izquierda (nuevo). Mapa Mercator vs. tamaño real. 3D nuevo: tools/3d/models/radar.js (radar AN/FPS-132 con ondas).
@@ -46,7 +46,13 @@
   - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-14-canal-panama/critica.md).
   - YouTube Short (lo sube Baltasar): título "Por qué el Canal de Panamá se está quedando sin agua 💧" · descripción: "Cada barco gasta unos 190 millones de litros de agua dulce 🚢💧 Sequía récord, menos carga desde el 27/12 y un lago nuevo que obligaría a reubicar a 550 familias. ¿Vale la pena? Te leo en los comentarios 👇 #Shorts #CanalDePanama #Panama #Geopolitica" · copia: videos/shorts/Por qué el Canal de Panamá se está quedando sin agua.mp4
 
-- 11:50 ARG — 🎬 REEL EN PRODUCCIÓN: "¿Qué pasaría si se derritiera todo el hielo del planeta?" (ciencia, ¿qué pasaría si?). Carpeta produccion/2026-12-14-deshielo.
+- 12:27 ARG — ✅ PUBLICADO reel "¿Qué pasaría si se derritiera todo el hielo?" (ciencia, ¿qué pasaría si?: +65 m de mar = edificio de 20 pisos; Buenos Aires, costa de Uruguay y casi todo Paraguay bajo el mar y el Amazonas brazo del Atlántico (mapa NatGeo); Antártida 58 m + Groenlandia 7 m (NSIDC); el hielo que flota casi no cuenta (NASA, ≈3 %); +10 cm desde 1993 y ritmo ×2 (NASA/JPL 2026); +5.000 años para derretirlo todo). 47 s.
+  - IG media 17886889050535032 · FB reel 1720882203100961 (post 1528206300373932_122094296475591108) · archivo videos/2026-12-14-deshielo.mp4
+  - Paleta "atardecer de deshielo" (índigo, coral, dorado, celeste hielo, lila). Apertura: COLD OPEN 3D con medidor (el mar sube por una regla gigante y la etiqueta del nivel cuenta +0 → +65 m). Transición: ola que sube. Subtítulos abajo con recuadro celeste.
+  - 3D nuevo: tools/3d/models/deshielo.js (ciudad costera de juguete al atardecer, torre de 20 pisos, regla de nivel, barquito, mar que sube; cocina con vaso y cubitos que se derriten sin subir el nivel). 2D: mapa de Sudamérica que se inunda, globo desde el sur + medidor apilado, gráfico 1993–2025, reloj de arena.
+  - Música: base electro, seed 161 (electro→synthwave→electro→cinematic). Voz 1.04. Audio mean -16,7 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-14-deshielo/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Si se derrite todo el hielo, el mar sube 65 metros 🌊" · descripción: "Buenos Aires, Uruguay y casi todo Paraguay bajo el agua… y el hielo del Polo Norte casi no cuenta 🧊 ¿Tu ciudad quedaría arriba o abajo del agua? Te leo en los comentarios 👇 #Shorts #Ciencia #QuePasariaSi #Antartida" · copia: videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.mp4
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
