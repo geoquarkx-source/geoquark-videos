@@ -43,6 +43,12 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 7. **Mail nocturno**: por cada video del día (Shorts y largo) mandar **título + descripción lista para copiar en YouTube** (descripción de 2–3 líneas con gancho, pregunta para comentarios, hashtags con #Shorts en los Shorts; el largo con capítulos y fuentes) y el link de descarga.
 8. **Mejorar algo cada día**: anotar en `aprendizajes.md` qué se cambió y por qué (según las estadísticas).
 
+## Calidad antes de publicar (pedido de Baltasar del 14/12: "cantidad y calidad", la calidad manda)
+Antes de publicar cada reel o video largo, revisá la hoja de cuadros fijos (y un tramo de video si hay movimiento rápido) y poné nota del 1 al 10 en:
+1. Gancho (¿los primeros 3 s frenan el scroll?)  2. Se lee en el celular (textos y subtítulos)  3. Movimiento y efectos (cámara, 3D, transiciones con dirección, nada estático más de 3 s)
+4. Variedad (algo nuevo cada 2–4 s, distintos tipos de escena)  5. Ilustrativo (cada dato tiene su imagen: mapa, 3D, gráfico, comparación)  6. Sonido (voz clara por encima de la música, efectos en los cortes, música que cambia)
+Arreglá los 3 puntos más flojos y volvé a revisar. Solo se publica con todo en 8 o más (máximo 2 vueltas extra para no perder el horario; si no llega, anotá qué faltó en aprendizajes.md). Sin errores de datos, de ortografía ni textos cortados.
+
 ## Calidad (obligatorio en cada video)
 - **Voz**: la nueva, con más onda, **a ritmo tranquilo** (Baltasar pidió el 13/12 que no sea tan rápida: el de Bukele a 1.17 era demasiado; `gq.tts` ahora usa 1.04 por defecto, no subirlo y el procesado `liven`, sin cambio de tono: el pitch-shift hace que suene a varias voces encimadas, NO usarlo). Escribir el guion con frases cortas, preguntas y exclamaciones.
 - **Música distinta en cada video**: `gq.mix_audio(..., seed=<nueva>, style=<estilo>)`. Mirar en `calendario.md` las últimas semillas y estilos y no repetir el estilo del video anterior. Estilos: electro, trap, cinematic, lofi, synthwave, afro.
