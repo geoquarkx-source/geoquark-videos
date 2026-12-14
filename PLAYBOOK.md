@@ -56,6 +56,14 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 - **Corazones**: las APIs de YouTube e Instagram no permiten dar corazón/me gusta a comentarios; el corazón va como emoji en la respuesta. (Baltasar puede dar corazones a mano desde la app.)
 - YouTube: reply_to_comment usa el parámetro "text"; Instagram usa "message".
 
+## Formato "Cómo funciona, construido desde cero" (referencia que mandó Baltasar el 14/12)
+Referencia: canal "Nunca Cuestionaste" (ej. Short "Un montacargas es un sube y baja con ruedas", 1,4 mil likes; otro: "Esa Cúpula de Hierro NO dispara a todos los cohetes"). Tomar la idea, no copiar.
+- Gancho con una comparación simple y sorprendente ("X es básicamente un Y") o una creencia que se desmiente ("NO hace lo que pensás").
+- El objeto se ARMA en 3D pieza por pieza mientras la voz explica cada parte (tools/3d/models/_util.js → reveal(parts, t)): primero lo más simple, después se agregan las piezas hasta llegar a la máquina real. Cámara que gira alrededor y se acerca a cada pieza nueva, etiqueta corta con el nombre.
+- Fondo limpio, pocos colores, el objeto 3D es el protagonista todo el tiempo; al final se ve funcionando.
+- Temas que encajan con GeoQuark: Cúpula de Hierro y defensa antimisiles, submarino nuclear, motor a reacción, portaaviones, reactor nuclear, misil hipersónico, satélite espía, auto autónomo, chip, cohete reutilizable, dron, tren de levitación magnética, turbina eólica, ascensor espacial.
+- Usarlo seguido (2–3 reels por día) y medir contra los otros formatos.
+
 ## Calidad antes de publicar (pedido de Baltasar del 14/12: "cantidad y calidad", la calidad manda)
 Antes de publicar cada reel o video largo, revisá la hoja de cuadros fijos (y un tramo de video si hay movimiento rápido) y poné nota del 1 al 10 en:
 1. Gancho (¿los primeros 3 s frenan el scroll?)  2. Se lee en el celular (textos y subtítulos)  3. Movimiento y efectos (cámara, 3D, transiciones con dirección, nada estático más de 3 s)

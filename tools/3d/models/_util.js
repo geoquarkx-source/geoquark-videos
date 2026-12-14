@@ -13,3 +13,17 @@ export function gridTex(T, size = 256, n = 8, bg = '#0d2a6e', line = '#9fb8e8') 
   for (let i = 0; i <= n; i++) { const p = i * size / n; x.beginPath(); x.moveTo(p, 0); x.lineTo(p, size); x.stroke(); x.beginPath(); x.moveTo(0, p); x.lineTo(size, p); x.stroke(); }
   const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t;
 }
+
+// "Construido desde cero": cada pieza entra en su momento (cae desde arriba con rebote y escala).
+// parts: [{obj, t: segundo de entrada, from: [dx,dy,dz] opcional}]. Llamar reveal(parts, t) dentro de seek(t).
+export function reveal(parts, t, dur = 0.6) {
+  for (const p of parts) {
+    if (!p.home) p.home = p.obj.position.clone();
+    const u = Math.min(1, Math.max(0, (t - p.t) / dur));
+    p.obj.visible = u > 0;
+    const e = 1 - Math.pow(1 - u, 3), b = u < 1 ? Math.sin(u * Math.PI) * 0.08 : 0;
+    const f = p.from || [0, 1.5, 0];
+    p.obj.position.set(p.home.x + f[0] * (1 - e), p.home.y + f[1] * (1 - e), p.home.z + f[2] * (1 - e));
+    p.obj.scale.setScalar(Math.max(0.001, e + b));
+  }
+}
