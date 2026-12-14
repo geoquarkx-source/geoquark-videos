@@ -329,8 +329,9 @@ class Timeline:
 # ---------------------------------------------------------------- captions
 class Captions:
     """chunks: per line, list of (display_text, spoken_text_or_None)."""
-    def __init__(self, tl, chunks, highlight=(), size=70, y=1500, maxw=900, box=(1, 0.82, 0.25)):
+    def __init__(self, tl, chunks, highlight=(), size=70, y=1500, maxw=900, box=(1, 0.82, 0.25), upper=True, hlcols=None, dim=0.45):
         self.size, self.y, self.maxw, self.box = size, y, maxw, box
+        self.upper, self.hlcols, self.dim = upper, hlcols, dim
         self.hl = set(highlight); self.items = []
         for i, ch in enumerate(chunks):
             parts = [(d.replace("...", "…").split(), len(s or d) + 1) for d, s in ch]
@@ -347,9 +348,10 @@ class Captions:
             if not (a <= t < nb): continue
             lines, cur, cw = [], [], 0
             for j, w in enumerate(ws):
-                ww = text_w(ctx, w.upper(), size)
+                wd = w.upper() if self.upper else w
+                ww = text_w(ctx, wd, size)
                 if cur and cw + sp + ww > self.maxw: lines.append(cur); cur, cw = [], 0
-                cur.append((j, w.upper(), ww)); cw += (sp if len(cur) > 1 else 0) + ww
+                cur.append((j, wd, ww)); cw += (sp if len(cur) > 1 else 0) + ww
             lines.append(cur)
             pop = eout(prog(t, a, a + 0.15)); y0 = self.y - (len(lines) - 1) * size * 0.63
             for li_, ln in enumerate(lines):
@@ -357,8 +359,8 @@ class Captions:
                 for j, w, ww in ln:
                     said = t >= wt[j]; curw = said and (j + 1 >= len(wt) or t < wt[j + 1])
                     key = ws[j] in self.hl or ws[j].strip("¿?¡!.,…:") in self.hl
-                    colr = YELLOW if (key and said) else WHITE
-                    al = pop * (1.0 if said else 0.45)
+                    colr = ((self.hlcols[sum(1 for q in ws[:j] if q in self.hl or q.strip('¿?¡!.,…:') in self.hl) % len(self.hlcols)] if self.hlcols else YELLOW) if (key and said) else WHITE)
+                    al = pop * (1.0 if said else self.dim)
                     ctx.save()
                     if said and j < len(wt):
                         bt = t - wt[j]; bnc = 1 + 0.18 * math.exp(-bt * 12) * math.cos(bt * 30) if bt < 0.4 else 1.0
@@ -369,7 +371,7 @@ class Captions:
                     ctx.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); ctx.set_font_size(size)
                     ctx.move_to(x, y); ctx.text_path(w); ctx.set_line_width(size * 0.17); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
                     if not (curw and self.box):
-                        ctx.set_source_rgba(0, 0, 0, 0.85 * pop); ctx.stroke_preserve()
+                        ctx.set_source_rgba(0, 0, 0, 0.85 * pop * (1.0 if said else self.dim)); ctx.stroke_preserve()
                     ctx.set_source_rgba(*colr, al if not (curw and self.box) else pop); ctx.fill(); ctx.restore()
                     x += ww + sp
 

@@ -1,0 +1,29 @@
+<!doctype html><html><body style="margin:0;background:#000"><canvas id="c"></canvas>
+<script type="importmap">{"imports":{"three":"http://g3d/node_modules/three/build/three.module.js","three/addons/":"http://g3d/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { OutlineEffect } from 'three/addons/effects/OutlineEffect.js';
+let R, FX, scene, cam, mod, W, H;
+window.boot = async (name, w, h, params) => {
+  W = w; H = h;
+  const c = document.getElementById('c');
+  R = new THREE.WebGLRenderer({ canvas: c, antialias: true, preserveDrawingBuffer: true });
+  R.setPixelRatio(1); R.setSize(W, H); R.outputColorSpace = THREE.SRGBColorSpace;
+  R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+  scene = new THREE.Scene();
+  cam = new THREE.PerspectiveCamera(40, W / H, 0.1, 500);
+  const kit = await import('http://g3d/models/_kit.js');
+  const m = await import('http://g3d/models/' + name + '.js');
+  mod = await m.build(THREE, scene, cam, params, kit);
+  FX = new OutlineEffect(R, { defaultThickness: mod.outline ?? 0.0045, defaultColor: [0.08, 0.06, 0.05] });
+};
+window.frame = (t) => {
+  mod.seek(t); FX.render(scene, cam);
+  const a = {}; const v = new THREE.Vector3();
+  for (const [k, o] of Object.entries(mod.anchors || {})) {
+    o.getWorldPosition(v); const z = v.clone().applyMatrix4(cam.matrixWorldInverse).z; v.project(cam);
+    a[k] = [ (v.x + 1) / 2 * W, (1 - v.y) / 2 * H, z < 0 ? 1 : 0 ];
+  }
+  return { img: R.domElement.toDataURL('image/jpeg', 0.92), anchors: a };
+};
+</script></body></html>

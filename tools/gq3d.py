@@ -34,3 +34,36 @@ class Clip:
         dst = arr[ay0:ay1, ax0:ax1, :3].astype(np.float32)
         rgb = sub[..., 2::-1].astype(np.float32)   # RGBA -> BGR
         arr[ay0:ay1, ax0:ax1, :3] = (rgb * a + dst * (1 - a)).astype(np.uint8)
+
+
+class SceneClip:
+    """Escena 3D COMPLETA (fondo incluido, estilo dibujo animado con contorno) renderizada con three.js.
+       sc = gq3d.SceneClip("submarino", secs=40, W=1080, H=1920, params={...})
+       arr = sc.frame_bgra(t)          # cuadro BGRA uint8 listo para cairo (gq.surface(arr))
+       x, y, visible = sc.anchor(t, "lastre")   # posición en pantalla de un punto con nombre (para etiquetas)
+    Modelos de escena: tools/3d/models/<nombre>.js con build(T, scene, cam, params, K) que usa K (models/_kit.js:
+    toon, sky, lights, world, tree, orbit, reveal) y devuelve {seek(t), anchors:{nombre: Object3D}, outline?}."""
+    def __init__(self, model, secs, W=1080, H=1920, params=None):
+        os.makedirs(CACHE, exist_ok=True)
+        src = open(os.path.join(D3, "models", model + ".js")).read() + open(os.path.join(D3, "models", "_kit.js")).read()
+        key = hashlib.md5(json.dumps([model, secs, W, H, params, src]).encode()).hexdigest()[:12]
+        self.dir = os.path.join(CACHE, f"scene_{model}_{key}"); n = round(secs * FPS)
+        ok = os.path.exists(os.path.join(self.dir, "anchors.json"))
+        if not ok:
+            subprocess.run(["node", os.path.join(D3, "render_scene.js"), model, str(secs), str(W), str(H), self.dir, json.dumps(params or {})],
+                           check=True, cwd=D3)
+        self.anchors = json.load(open(os.path.join(self.dir, "anchors.json"))); self.n = len(self.anchors); self.W, self.H = W, H
+        self._last = (None, None)
+
+    def _i(self, t): return int(np.clip(round(t * FPS), 0, self.n - 1))
+
+    def frame_bgra(self, t):
+        i = self._i(t)
+        if self._last[0] != i:
+            img = cv2.imread(os.path.join(self.dir, f"f{i:05d}.jpg"))
+            self._last = (i, cv2.cvtColor(img, cv2.COLOR_BGR2BGRA))
+        return self._last[1].copy()
+
+    def anchor(self, t, name):
+        a = self.anchors[self._i(t)].get(name)
+        return (a[0], a[1], bool(a[2])) if a else (0, 0, False)
