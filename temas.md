@@ -6,6 +6,7 @@
 - Canal de Panamá, parte 2: puertos de Balboa/Cristóbal, EE.UU. y China (ya se hizo la parte del agua, 14/12).
 - El modelo Bukele en El Salvador: cifras y críticas.
 - Venezuela, Esequibo y el petróleo.
+- Hidrovía parte 2 (si rinde): Canal Magdalena y la salida argentina al mar sin pasar por Uruguay; o el hierro del Mutún (Bolivia).
 
 ## Ciencia y tecnología (alto potencial de vistas)
 - Starship: cómo funciona la recarga en órbita y por qué es clave para la Luna.
@@ -14,7 +15,7 @@
 - ¿Por qué el cielo es azul? / ¿Qué pasaría si...? (formato de curiosidad que ya funciona).
 
 ## Ya publicados
-- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), The Line / NEOM (largo, 15/12).
+- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión).
 
 ## Ideas de Baltasar (14/12) — para reels y videos largos
 - **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...

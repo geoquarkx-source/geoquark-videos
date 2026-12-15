@@ -27,7 +27,7 @@
 - Corrida 22:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
 ## 2026-12-14
-- Reels publicados hoy: 5/10 (Groenlandia, Submarino, Canal de Panamá, Deshielo, Asteroide).
+- Reels publicados hoy: 6/10 (Groenlandia, Submarino, Canal de Panamá, Deshielo, Asteroide, Hidrovía).
 - 08:58 ARG — ✅ PUBLICADO reel "¿Por qué todos quieren Groenlandia?" (geopolítica de actualidad: misión OTAN pedida el 9/12, acuerdo del 22/9 con 2 bases nuevas, radar de Pituffik, tierras raras, rutas árticas). 54 s.
   - IG media 18233824345330896 · FB reel 4699958580241980 · archivo videos/2026-12-14-groenlandia.mp4
   - Paleta "hielo y aurora" (azul ártico, auroras verdes animadas, hielo celeste, ámbar, rojo, azul EE.UU.). Apertura: CONTADOR 57.000 sobre silueta (no globo). Títulos: etiqueta lateral numerada que entra desde la izquierda (nuevo). Mapa Mercator vs. tamaño real. 3D nuevo: tools/3d/models/radar.js (radar AN/FPS-132 con ondas).
@@ -67,7 +67,14 @@
   - YouTube Short (lo sube Baltasar): título "¿Qué pasaría si hoy cayera el asteroide de los dinosaurios? ☄️" · descripción: "10 km de roca a 20 km por segundo, y cayó en México 🦕 El giro: ya sabemos desviarlos (DART lo probó y la sonda Hera fotografió el cráter). ¿Te preocupan los asteroides? Te leo en los comentarios 👇 #Shorts #Asteroide #Ciencia #QuePasariaSi" · copia: videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.mp4
 
 - 18:55 ARG — 🎬 EN PRODUCCIÓN: reel "G20 en Miami sin Sudáfrica" (geopolítica de actualidad; retoma el G20 que quedó sin terminar a las 13:45). Carpeta produccion/2026-12-14-g20.
-- 21:55 ARG — 🎬 EN PRODUCCIÓN: reel "Hidrovía Paraguay-Paraná: la autopista de agua de Sudamérica" (geopolítica de actualidad: cumbre Urupabol en Tarija hoy 14/12 + concesión a Jan De Nul + cómo funciona un convoy de barcazas). Carpeta produccion/2026-12-14-hidrovia.
+- 22:32 ARG — ✅ PUBLICADO reel "Hidrovía Paraguay-Paraná: la autopista de agua de Sudamérica" (geopolítica de actualidad + cómo funciona: 1 convoy de 20 barcazas ≈ 1.200 camiones (BCR), ~3.400 km y 5 países, ~80 % de las exportaciones argentinas, Paraguay y Bolivia sin mar, cumbre Urupabol en Tarija el lunes 14/12, Bolivia quiere exportar hierro por el río desde 2027, dragado permanente, concesión de 25 años a Jan De Nul + Servimagnus (junio 2026), dos posturas: peaje −13,5 % vs. ceder un río clave). 47 s.
+  - IG media 18229096849341529 · FB reel 2714366282335233 (post 1528206300373932_122094627381591108) · archivo videos/2026-12-14-hidrovia.mp4
+  - Paleta "barro y soja" (café oscuro, caramelo, verde y amarillo soja, crema, azul acero). Apertura: ECUACIÓN VISUAL 3D "1 CONVOY = 1.200 camiones" (barcazas que caen + camiones que aparecen en la ruta). Transición: BARRIDO DE BARCAZA (franja barro con proa amarilla y estela). Subtítulos abajo con recuadro caramelo.
+  - 3D nuevo: tools/3d/models/hidrovia.js (convoy 4×5 con soja + remolcador de empuje, ruta con 44 camiones, silos; corte bajo el agua con sedimento que sube, barcaza que se encalla y draga azul con brazo de succión que baja el fondo; cielo que pasa a atardecer). 2D: mapa del río que se dibuja con contador de km, dona del 80 %, sellos SIN MAR, zoom a Tarija, tarjetas A FAVOR / EN CONTRA.
+  - Música: base trap, seed 181 (trap→afro→trap→lofi). Voz 1.04. Audio mean -17,0 dB / max -0,7 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 8, sonido 8, exactitud 9 (produccion/2026-12-14-hidrovia/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Por qué el río Paraná es tan importante para Sudamérica 🚢" · descripción: "Un convoy de barcazas lleva lo mismo que 1.200 camiones 🌾 Por este río sale el 80 % de lo que exporta Argentina y es la salida al mar de Paraguay y Bolivia. ¿Quién debería manejarlo? Te leo en los comentarios 👇 #Shorts #Hidrovia #RioParana #Geopolitica" · copia: videos/shorts/Por qué el río Paraná es tan importante para Sudamérica.mp4
+  - Nota: el G20 "en producción" de las 18:55 no se publicó ni dejó carpeta en el repo (a las 21:42 llevaba 2 h 47 min); por eso esta corrida eligió otro tema.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).

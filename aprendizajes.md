@@ -99,3 +99,11 @@ Datos de Windsor (IG desde caché, el plan no permite refrescar; YouTube Analyti
 - gq.tts ahora cachea por TEXTO (aud/bytext): insertar frases ya no obliga a regenerar toda la voz (antes costó ~30 min).
 - Errores a evitar: (1) revisar CADA toma 3D en cuadros antes del render final: 3 tomas salieron vacías (reflejo tapando el corte, cámaras mirando a otro lado); (2) cambiar un .js de modelo invalida TODOS sus clips (la clave incluye el código) — agrupar las correcciones del modelo en una sola vuelta; (3) los comandos de más de 10 min van con nohup en segundo plano (fit_size/ffmpeg se cortan si no).
 - Control de calidad: crítica en produccion/2026-12-15-the-line/critica.md (vuelta 1: 3D 5 → arreglado).
+
+## 2026-12-14 — reel Hidrovía Paraguay-Paraná (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, caché ~13 h): Túnel 1.051 alcance / 17,3 s; Ormuz 1.046 / 12,9 s; Bukele 795 / 12,5 s; Canal de Panamá 16,2 s y Groenlandia 15,8 s de tiempo medio (los más altos después de Túnel) con poco alcance todavía; Submarino 12 de alcance / 6,6 s. YouTube y comentarios sin filas por Windsor. → Después de Asteroide (ciencia) tocaba geopolítica latinoamericana de actualidad CON "cómo funciona" (la fórmula de Canal y Groenlandia, que retienen ~16 s): cumbre de Tarija del mismo día + mecanismo del convoy y del dragado.
+- Gancho nuevo tipo ECUACIÓN VISUAL ("1 CONVOY = 1.200 camiones") con las dos cosas comparadas en el MISMO plano 3D (el río y la ruta en paralelo): la comparación se ve, no solo se lee.
+- Vista en corte BAJO EL AGUA (cámara a nivel del fondo, caja de agua translúcida adelante): explica sedimento → encallar → dragar mejor que una vista desde arriba. Aprendido: un bloque de "tierra" grande delante de la cámara tapa todo; poner el corte lejos del resto de la escena (x=1000) y la tierra solo DETRÁS.
+- Si dos objetos se mueven en el corte (barcaza y draga) en la misma franja de x se tapan: hacer entrar la draga desde el otro lado y con otro color (azul vs rojo).
+- Tiempo: modelo nuevo + 3 vueltas de 3D ≈ 7 min por render completo de la escena (290 ms/cuadro). Usar preview_scene.js para cada ajuste y renderizar completo solo con las cámaras cerradas.
+- Duración 47 s con 123 palabras (7 frases). Sigue un poco largo; la próxima apuntar a ≤110 palabras.
