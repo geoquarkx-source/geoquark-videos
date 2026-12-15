@@ -107,3 +107,39 @@ Datos de Windsor (IG desde caché, el plan no permite refrescar; YouTube Analyti
 - Si dos objetos se mueven en el corte (barcaza y draga) en la misma franja de x se tapan: hacer entrar la draga desde el otro lado y con otro color (azul vs rojo).
 - Tiempo: modelo nuevo + 3 vueltas de 3D ≈ 7 min por render completo de la escena (290 ms/cuadro). Usar preview_scene.js para cada ajuste y renderizar completo solo con las cámaras cerradas.
 - Duración 47 s con 123 palabras (7 frases). Sigue un poco largo; la próxima apuntar a ≤110 palabras.
+
+## 2026-12-14 23:00 — TOTALES DEL DÍA (informe nocturno n.º 2; comparar con el n.º 1 del 13/12)
+Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el 12/12 → minutos vistos y horas de reproducción NO disponibles todavía; vistas/likes por video salen de la Data API).
+
+**Totales por red (entre paréntesis, variación vs. 13/12)**
+- Instagram: seguidores 2 (=) · reels 15 (+6) · alcance (suma) 4.536 (+2.675) · vistas 5.145 (+2.985) · likes 85 (+44) · comentarios 0 (=) · guardados 4 (+1) · compartidos 1 (=).
+- Facebook: seguidores 1 (+1) · reproducciones de reels 3.135 (+1.548) · reacciones 22 (+3). Cables, Taiwán y Agujero negro siguen en 0 reproducciones (>24 h); Hidrovía recién publicado.
+- YouTube: suscriptores 5 (=) · videos públicos 10 (Satélites ya público) · vistas totales 2.311 (+678) · likes 73 (+12) · comentarios 0 · horas: sin dato. Los 6 Shorts del 14/12 todavía no están subidos (los sube Baltasar).
+- Comentarios respondidos hoy: 0 (no hubo comentarios en ninguna red).
+
+**Por video (IG alcance/vistas/likes/t. medio/salteo 3 s · FB repr./reac./t. medio · YT vistas/likes)**
+| Video | IG alc. | IG vistas | IG likes | IG t. medio | IG salteo | FB repr. | FB reac. | FB t. medio | YT vistas | YT likes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Túnel | 1051 | 1227 | 23 | 17,3 s | 38 % | 348 | 6 | 10,5 s | 2 | 1 |
+| Ormuz | 1046 | 1171 | 12 | 12,9 s | 58 % | 218 | 4 | 8,2 s | 891 | 35 |
+| Bukele | 797 | 914 | 21 | 12,4 s | 47 % | 264 | 4 | 15,0 s | 1365 | 32 |
+| Luna | 362 | 402 | 5 | 10,4 s | 50 % | 257 | 1 | 6,7 s | 2 | 0 |
+| Satélites | 272 | 314 | 2 | 14,4 s | 36 % | 268 | 3 | 10,0 s | 115 | 2 |
+| Cables | 230 | 253 | 6 | 10,8 s | 48 % | 0 | 0 | — | 1 | 0 |
+| Taiwán | 221 | 241 | 1 | 10,4 s | 43 % | 0 | 0 | — | 3 | 1 |
+| Tierra | 188 | 204 | 5 | 12,7 s | 49 % | 226 | 1 | 11,1 s | 2 | 0 |
+| Canal de Panamá (14/12) | 126 | 139 | 4 | 16,2 s | 37 % | 295 | 0 | 13,8 s | — | — |
+| Groenlandia (14/12) | 105 | 119 | 2 | 15,5 s | 50 % | 257 | 1 | 13,4 s | — | — |
+| Agujero negro | 104 | 117 | 4 | 9,2 s | 57 % | 0 | 0 | — | 0 | 1 |
+| Submarino (14/12) | 23 | 26 | 0 | 7,4 s | 35 % | 284 | 0 | 6,8 s | — | — |
+| Deshielo (14/12) | 9 | 9 | 0 | 13,2 s | 44 % | 285 | 1 | 10,3 s | — | — |
+| Asteroide (14/12) | 2 | 4 | 0 | 3,2 s | 25 % | 433 | 1 | 6,8 s | — | — |
+| Hidrovía (14/12, 22:29) | 0 | 5 | 0 | — | — | 0 | 0 | — | — | — |
+| Largo Luna (YT) | — | — | — | — | — | — | — | — | 26 | 1 |
+
+**Aprendizajes del día**
+- Los reels de "cómo funciona + actualidad" (Canal 16,2 s y Groenlandia 15,5 s) son los que más retienen después de Túnel, en IG y en FB (13–14 s). La fórmula sirve: seguir.
+- Instagram casi no repartió los reels del 14/12 (Deshielo 9, Asteroide 2 de alcance): publicar 6 en un día con una cuenta de 2 seguidores parece saturar la distribución. Facebook, en cambio, les dio 250–430 reproducciones a cada uno.
+- Submarino (todo 3D, sin datos de actualidad) retiene poco: 7,4 s IG / 6,8 s FB. El formato "construido desde cero" necesita un gancho más fuerte en el segundo 1.
+- 0 seguidores nuevos en IG con 4.500 de alcance: falta llamado a seguir en pantalla (no solo hablado) y una serie reconocible.
+- YouTube sigue siendo geopolítica: Bukele 1.365 y Ormuz 891 vistas, el resto ≤115.
