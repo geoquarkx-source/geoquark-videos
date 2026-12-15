@@ -81,6 +81,7 @@
 ## 2026-12-15
 - Reels publicados hoy: 0/10.
 - 09:50 ARG — 🎬 EN PRODUCCIÓN: reel "El sol artificial de China: 5 horas y media de plasma (fusión nuclear, tokamak)" (ciencia/tecnología de actualidad). Carpeta produccion/2026-12-15-fusion.
+- 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
