@@ -20,3 +20,4 @@ Formato: plataforma | id | usuario | fecha | respuesta corta
 - 2026-12-14 10:45 ARG: IG (caché ~18,8 h) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
 - 2026-12-14 11:45 ARG: IG (caché ~19,8 h; el plan no permite refrescar) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
 - 2026-12-14 15:45 ARG: IG (caché ~7 h; el plan no permite refrescar) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
+- 2026-12-14 21:45 ARG: IG (caché ~13 h; el plan no permite refrescar) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
