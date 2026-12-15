@@ -12,6 +12,7 @@
 | 2026-12-13 | reel | Taiwán y los chips (trap seed 123) | ✅ | ✅ | ⏳ Short a mano |
 | 2026-12-13 | reel | Agujero negro (synthwave seed 124) | ✅ | ✅ | ⏳ Short a mano |
 | 2026-12-14 | largo | La nueva carrera a la Luna, versión completa (~10 min / 598 s, voz corregida, música cinematic seed 41) | — | — | SUBIDO A MANO POR BALTASAR el 13/12 (ya subido: la tarea de las 05:20 NO debe subirlo) |
+| 2026-12-15 | largo | The Line: qué pasó con la ciudad espejo de 170 km en el desierto (20:24) | — | — | ✅ subido (9MdP29IM_6o), programado 15/12 18:00 ARG |
 
 ## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
 1. Bukele en Haití (`videos/2026-12-13-bukele.mp4`) — el más actual, primero.
@@ -37,7 +38,7 @@
 - 09:50 ARG — 📧 Mail de Shorts del 14/12 enviado a Baltasar (1 video): "¿Por qué todos quieren Groenlandia? 🧊 Radar, minerales y hielo #Shorts" → sugerido 19:00. Los 8 del 13/12 ya figuran en YouTube (Windsor), no se reenviaron. Los reels que se publiquen hoy después de las 09:50 van en el mail del 15/12.
 
 - 23:00 ARG — 📧 Informe nocturno n.º 2 enviado a Baltasar (estadísticas, monetización, pendientes: FB Cables/Taiwán/Agujero negro en 0 reproducciones).
-- 10:20 ARG — ✅ VIDEO LARGO LISTO PARA SUBIR (15/12, tarea de las 05:20) — youtube.json: produccion/2026-12-15-the-line/youtube.json · archivo: videos/2026-12-15-the-line.mp4 (20:24, 720p, 89 MB, audio media −17,4 dB / pico −0,5 dB) · título: "The Line: qué pasó con la ciudad espejo de 170 km en el desierto" · calidad vuelta 2: todo ≥ 8 (ver critica.md). Antes:: "The Line / NEOM: qué pasó con la ciudad espejo de 170 km" (megaproyecto + geopolítica). Carpeta produccion/2026-12-15-the-line.
+- 10:20 ARG — ✅ VIDEO LARGO SUBIDO A YOUTUBE el 15/12 (tarea de las 05:20) — id 9MdP29IM_6o · https://www.youtube.com/watch?v=9MdP29IM_6o · privado, se publica solo el 15/12 a las 18:00 ARG — youtube.json: produccion/2026-12-15-the-line/youtube.json · archivo: videos/2026-12-15-the-line.mp4 (20:24, 720p, 89 MB, audio media −17,4 dB / pico −0,5 dB) · título: "The Line: qué pasó con la ciudad espejo de 170 km en el desierto" · calidad vuelta 2: todo ≥ 8 (ver critica.md). Antes:: "The Line / NEOM: qué pasó con la ciudad espejo de 170 km" (megaproyecto + geopolítica). Carpeta produccion/2026-12-15-the-line.
   - Tipo: MEGAPROYECTO + geopolítica (el largo anterior fue ESPACIO: Luna).
   - Identidad visual "Espejo y arena": tinta azul-negra + verde mar profundo, arena dorada, plata espejo, coral, oro (distinta de Luna = azul espacio/amarillo y Groenlandia = hielo y aurora). Títulos de capítulo: número gigante en contorno dorado sobre una LÍNEA que se dibuja con destello + nombre en Anton. Tarjetas de vidrio oscuro con borde espejo y franja de color. Apertura: cold open 3D (vuelo rasante junto al muro espejado). Transición distinta en cada capítulo.
   - Música: base synthwave, seed 515, una sección por capítulo (synthwave/cinematic/electro/lofi/afro/trap).
