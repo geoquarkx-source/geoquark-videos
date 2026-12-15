@@ -143,3 +143,14 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Submarino (todo 3D, sin datos de actualidad) retiene poco: 7,4 s IG / 6,8 s FB. El formato "construido desde cero" necesita un gancho más fuerte en el segundo 1.
 - 0 seguidores nuevos en IG con 4.500 de alcance: falta llamado a seguir en pantalla (no solo hablado) y una serie reconocible.
 - YouTube sigue siendo geopolítica: Bukele 1.365 y Ormuz 891 vistas, el resto ≤115.
+
+## 2026-12-15 — reel Sol artificial / fusión (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Túnel 1.053 de alcance / 17,3 s; Ormuz 1.049 / 12,8 s; Bukele 797 / 12,4 s; del 14/12, Canal 214 / 14,9 s, Submarino 126, Hidrovía 124 / 12,0 s, Groenlandia 110 / 16,0 s, Deshielo 54, Asteroide 14. → Después de Hidrovía (geopolítica) tocaba ciencia, pero con noticia de esta semana + número fuerte + "cómo funciona" + carrera EE.UU.–China.
+- Gancho nuevo: cámara subjetiva DENTRO del objeto (movimiento desde el cuadro 1) con un reloj que corre: el número fuerte es el propio movimiento.
+- Número abstracto → objeto contable: "4 millones de veces más energía" se convirtió en 1 kilo frente a un tren de 40 vagones en serpentina (entra entero en vertical). Reusar la serpentina para cualquier "equivale a N camiones/barcos/vagones".
+- Con una cifra dada por una empresa: "lo anunció una empresa" en la voz y "según la empresa" en pantalla; aclarar cuando un dato es de otra prueba.
+- Herramienta nueva: RANGE=a,b en tools/3d/render_scene.js + patch3d.py: si cambia solo una cámara, se vuelve a renderizar ese tramo (2 min) en vez de toda la escena (17 min a ~700 ms/cuadro).
+- Etiquetas: limitar la altura a y<1365 (debajo van fuente y subtítulos) y poner fondo oscuro a la línea de fuentes (sobre fondos claros no se leía). La banda inferior se dibuja ANTES de las tarjetas.
+- Portada de Instagram: thumb_offset en el momento del número completo (antes quedaba el primer cuadro, medio vacío).
+- Plasma/fuego: cuerpo opaco + capas aditivas con textura de hilos; translúcido puro se ve confuso.
+- Duración 48 s con ~120 palabras: sigue algo larga; la próxima, ≤105 palabras.

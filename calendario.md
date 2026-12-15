@@ -79,8 +79,14 @@
   - Nota: el G20 "en producción" de las 18:55 no se publicó ni dejó carpeta en el repo (a las 21:42 llevaba 2 h 47 min); por eso esta corrida eligió otro tema.
 
 ## 2026-12-15
-- Reels publicados hoy: 0/10.
-- 09:50 ARG — 🎬 EN PRODUCCIÓN: reel "El sol artificial de China: 5 horas y media de plasma (fusión nuclear, tokamak)" (ciencia/tecnología de actualidad). Carpeta produccion/2026-12-15-fusion.
+- Reels publicados hoy: 1/10 (Sol artificial).
+- 10:15 ARG — ✅ PUBLICADO reel "China encendió un sol artificial por 5 horas y media" (ciencia/tecnología de actualidad + cómo funciona: HH70 de Energy Singularity, 19.835 s el 11/12, récord anterior 5 h 16 min de Japón 2003; 1 kg ≈ casi 4.000 t de carbón = 40 vagones; rosquilla + imanes; 10 M °C en la prueba anterior; todavía sin electricidad, hacen falta ~150 M °C; SPARC y BEST apuntan a 2027). 48 s.
+  - IG media 17898298791436335 · FB reel 1886937509218826 (post 1528206300373932_122094998277591108) · archivo videos/2026-12-15-fusion.mp4
+  - Paleta "plasma y cobre" (berenjena/violeta, magenta plasma, cobre, cian helio, amarillo casco). Apertura: VUELO 3D POR DENTRO de la rosquilla con reloj digital 00:00:00 → 05:30:35. Transición: IRIS DE IMANES (anillo azul/cobre que se cierra y se abre). Tarjetas berenjena con barra de color a la izquierda. Subtítulos abajo con recuadro amarillo.
+  - 3D nuevo: tools/3d/models/tokamak.js (laboratorio con tokamak cortado que se arma, plasma, líneas de campo, foco que no prende, personas; tren de 40 vagones en serpentina; interior de la cámara). 2D: globo a Shanghái + barras de récord, columnas 10/15/150 M °C, mapa + pista de carrera 2027.
+  - Música: base synthwave, seed 191 (synthwave→electro→synthwave→cinematic). Voz 1.04. Audio mean -17,4 dB / max -0,4 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 8, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-15-fusion/critica.md).
+  - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## Próximo
