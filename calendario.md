@@ -67,6 +67,7 @@
   - YouTube Short (lo sube Baltasar): título "¿Qué pasaría si hoy cayera el asteroide de los dinosaurios? ☄️" · descripción: "10 km de roca a 20 km por segundo, y cayó en México 🦕 El giro: ya sabemos desviarlos (DART lo probó y la sonda Hera fotografió el cráter). ¿Te preocupan los asteroides? Te leo en los comentarios 👇 #Shorts #Asteroide #Ciencia #QuePasariaSi" · copia: videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.mp4
 
 - 18:55 ARG — 🎬 EN PRODUCCIÓN: reel "G20 en Miami sin Sudáfrica" (geopolítica de actualidad; retoma el G20 que quedó sin terminar a las 13:45). Carpeta produccion/2026-12-14-g20.
+- 21:55 ARG — 🎬 EN PRODUCCIÓN: reel "Hidrovía Paraguay-Paraná: la autopista de agua de Sudamérica" (geopolítica de actualidad: cumbre Urupabol en Tarija hoy 14/12 + concesión a Jan De Nul + cómo funciona un convoy de barcazas). Carpeta produccion/2026-12-14-hidrovia.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
