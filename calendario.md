@@ -78,6 +78,10 @@
   - YouTube Short (lo sube Baltasar): título "Por qué el río Paraná es tan importante para Sudamérica 🚢" · descripción: "Un convoy de barcazas lleva lo mismo que 1.200 camiones 🌾 Por este río sale el 80 % de lo que exporta Argentina y es la salida al mar de Paraguay y Bolivia. ¿Quién debería manejarlo? Te leo en los comentarios 👇 #Shorts #Hidrovia #RioParana #Geopolitica" · copia: videos/shorts/Por qué el río Paraná es tan importante para Sudamérica.mp4
   - Nota: el G20 "en producción" de las 18:55 no se publicó ni dejó carpeta en el repo (a las 21:42 llevaba 2 h 47 min); por eso esta corrida eligió otro tema.
 
+## 2026-12-15
+- Reels publicados hoy: 0/10.
+- 09:50 ARG — 🎬 EN PRODUCCIÓN: reel "El sol artificial de China: 5 horas y media de plasma (fusión nuclear, tokamak)" (ciencia/tecnología de actualidad). Carpeta produccion/2026-12-15-fusion.
+
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
 

@@ -7,6 +7,10 @@
 - El modelo Bukele en El Salvador: cifras y críticas.
 - Venezuela, Esequibo y el petróleo.
 - Hidrovía parte 2 (si rinde): Canal Magdalena y la salida argentina al mar sin pasar por Uruguay; o el hierro del Mutún (Bolivia).
+- (15/12, MUY actual) Argentina–Chile y el barco Danstar a Malvinas: el 11/12 Argentina llamó a su embajador (verificar y contar las tres posturas).
+- (15/12) Haití parte 2: evacuación por mar de Carrefour durante la ofensiva salvadoreña (Bukele fue lo más visto en YouTube).
+- (15/12) Cumbre Trump–Xi y G20 de Doral: resultados finales.
+- (15/12) Interceptores en órbita: prueba de la Cúpula Dorada en 2027.
 
 ## Ciencia y tecnología (alto potencial de vistas)
 - Starship: cómo funciona la recarga en órbita y por qué es clave para la Luna.
