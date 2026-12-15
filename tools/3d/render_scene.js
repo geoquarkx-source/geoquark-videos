@@ -11,12 +11,14 @@ const ROOT = __dirname; fs.mkdirSync(out, { recursive: true });
   p.on('pageerror', e => console.log('[err]', e.message)); p.on('console', m => { if (m.type() === 'error') console.log('[page]', m.text()); });
   await p.goto('http://g3d/scene.html');
   await p.evaluate(async ([m, W, H, pj]) => await window.boot(m, W, H, pj ? JSON.parse(pj) : {}), [model, W, H, pj || '']);
-  const anchors = []; const t0 = Date.now();
-  for (let i = 0; i < N; i++) {
+  // RANGE=a,b (cuadros): vuelve a renderizar solo ese tramo en una carpeta ya completa (copiar la caché anterior a la carpeta nueva)
+  const [fa, fb] = (process.env.RANGE || `0,${N}`).split(',').map(Number); const af = path.join(out, 'anchors.json');
+  const anchors = process.env.RANGE ? JSON.parse(fs.readFileSync(af)) : []; const t0 = Date.now();
+  for (let i = fa; i < fb; i++) {
     const r = await p.evaluate(t => window.frame(t), i / FPS);
     fs.writeFileSync(path.join(out, `f${String(i).padStart(5, '0')}.jpg`), Buffer.from(r.img.split(',')[1], 'base64'));
-    anchors.push(r.anchors);
+    anchors[i] = r.anchors;
   }
   fs.writeFileSync(path.join(out, 'anchors.json'), JSON.stringify(anchors));
-  console.log('frames', N, 'ms/frame', ((Date.now() - t0) / N).toFixed(0)); await b.close();
+  console.log('frames', N, 'ms/frame', ((Date.now() - t0) / (fb - fa)).toFixed(0)); await b.close();
 })();
