@@ -11,8 +11,8 @@ G = [
 ("orbits","La ventana","Primera pregunta: ¿*cuándo* sale el vuelo? Porque a Marte no se va cualquier día."),
 ("orbits",None,"La Tierra y Marte giran alrededor del Sol como dos autos en una pista. La Tierra va por el carril de adentro y tarda {365|trescientos sesenta y cinco} días. Marte va por afuera, y tarda {687|seiscientos ochenta y siete}."),
 ("orbits",None,"Solo cada {26|veintiséis} meses quedan bien acomodados para un viaje corto. Si perdés *esa* fecha, no esperás el próximo vuelo. Esperás más de *dos años*."),
-("ventana",None,"La ventana de esta vez se abrió en noviembre de {2026|dos mil veintiséis}. ¿Y quién la aprovechó? *Japón*. En octubre lanzó la sonda {MMX|eme eme equis}, que va a intentar traer a la Tierra un pedacito de *Fobos*, una de las dos lunas de Marte."),
-("ventana",None,"También la *NASA*: sus dos sondas gemelas ESCAPADE pasaron cerca de la Tierra en noviembre, tomaron impulso, y deberían llegar a Marte en septiembre de {2027|dos mil veintisiete}."),
+("fobos",None,"La ventana de esta vez se abrió en noviembre de {2026|dos mil veintiséis}. ¿Y quién la aprovechó? *Japón*. En octubre lanzó la sonda {MMX|eme eme equis}, que va a intentar traer a la Tierra un pedacito de *Fobos*, una de las dos lunas de Marte."),
+("gemelas",None,"También la *NASA*: sus dos sondas gemelas ESCAPADE pasaron cerca de la Tierra en noviembre, tomaron impulso, y deberían llegar a Marte en septiembre de {2027|dos mil veintisiete}."),
 ("ventana",None,"¿Y la nave gigante de SpaceX, la *Starship*? En {2025|dos mil veinticinco}, Elon Musk le daba un {50 %|cincuenta por ciento} de chances de salir, sin gente, en esta misma ventana. Pero esta vez no hay *ninguna* en camino."),
 ("ventana",None,"Así que anotá: la próxima buena fecha es entre fines de {2028|dos mil veintiocho} y principios de {2029|dos mil veintinueve}. Imaginemos que todo sale bien… y que ese día, tu asiento está *confirmado*."),
 
@@ -69,6 +69,13 @@ G = [
 ("chapea",None,"{158|Ciento cincuenta y ocho} metros cuadrados para cuatro. Comida y agua racionadas. Mensajes que tardaban hasta {22|veintidós} minutos en llegar. Y ni una sola *ventana*."),
 ("chapea",None,"Ahora imaginate la discusión por quién lava los *platos*… en el día trescientos."),
 
+("dia","Un martes cualquiera","¿Cómo sería un día *normal*? Imaginemos un martes. Suena la alarma. Café. Y acá va un dato que conviene tomar *después* del café."),
+("dia",None,"En la Estación Espacial ya se recupera el {98 %|noventa y ocho por ciento} del agua: la del aire, la del sudor… y la de la *orina*. En Marte harías lo mismo. El café de mañana es, en parte, el de *ayer*."),
+("dia",None,"A la mañana, *reparaciones*. Filtros, bombas, juntas, cables. No hay ferretería, así que las piezas se imprimen en *{3D|tres de}*."),
+("dia2",None,"Después, *afuera*. Pero salir no es abrir y listo. Hay que ponerse el traje, entrar en la esclusa, sacar el aire y recién ahí abrir la puerta. Salir a caminar es como salir a *bucear*."),
+("dia2",None,"Y al volver, a *limpiarse*. El polvo de Marte es finísimo, raspa como una lija, y es *tóxico*. Es el peor enemigo de los pulmones, y se mete en *todo*."),
+("dia",None,"A la noche, dos horas de *gimnasio*, la cena, y un mail de tu familia que salió de la Tierra hace un rato *largo*. Después, a dormir. Mañana es miércoles. Y el miércoles… se rompe *otra* cosa."),
+
 ("huerta","Comer","Y hablando de platos: ¿qué hay de *cenar*? Al principio, comida de sobre. Pero en algún momento vas a querer algo *fresco*, y para eso hace falta un invernadero."),
 ("huerta",None,"¿Se puede plantar en Marte? En la Universidad de Wageningen, en Países Bajos, probaron *diez* cultivos en una tierra que imita a la marciana. Crecieron tomates, quinoa, rúcula y berro."),
 ("papa",None,"¿Y las *papas*, como en la película? En una universidad de Estados Unidos lo intentaron… y *fracasaron*. Al mojarla, la tierra se volvía tan compacta que no las dejaba crecer. Perdón, Hollywood."),
@@ -114,6 +121,7 @@ G = [
 ("miradas",None,"Hay dos maneras de mirar todo esto. Unos dicen que *vale la pena*: que una segunda casa protege a la humanidad, y que en el camino se inventan cosas útiles para la Tierra."),
 ("miradas",None,"Otros dicen que es demasiado caro y *peligroso*, que los robots pueden investigar sin arriesgar vidas, y que esa plata hace más falta *acá*."),
 ("robot",None,"Los robots, por cierto, están en su mejor momento. En octubre, el Perseverance se convirtió en el vehículo que *más* anduvo en otro mundo. ¿Su récord, después de cinco años y medio? {45|Cuarenta y cinco} *kilómetros*."),
+("robot",None,"Y hace unos días, la NASA despidió a Mars Odyssey, una sonda que pasó {25|veinticinco} *años* dando vueltas a Marte. Casi todo lo que sabemos de tu casa nueva, te lo contaron *ellos*."),
 ("robot",None,"Así de *grande* es Marte. Y así de al *principio* estamos."),
 
 ("recap","Cierre","Resumiendo, en tres puntos. *Uno*: en el papel, vivir en Marte es *posible*. Sabemos de dónde sacar aire, agua y energía. Pero casi todo se probó en *chiquito*."),
