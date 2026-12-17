@@ -92,6 +92,7 @@
 
 ## 2026-12-17
 - Reels publicados hoy: 3/10 (Danstar, Starship vuelo 16, Sea Lion).
+- 18:55 ARG — 🎬 EN PRODUCCIÓN: reel "La IA y el problema de 167 años (hipótesis de Riemann), US$ 1 millón" (ciencia/tecnología de actualidad). Carpeta produccion/2026-12-17-riemann.
 - 16:16 ARG — ✅ PUBLICADO reel "¿Hasta 20 años de cárcel por el petróleo de Malvinas?" (geopolítica del día + cómo funciona: ley votada en Diputados el 16/12 (138–110, falta el Senado); Sea Lion, +300 millones de barriles a 220 km al norte de las islas y 2.700 m de profundidad = 40 Obeliscos; barco fábrica + 11 pozos, 50.000 barriles/día = 3 piscinas olímpicas; las dos posturas; Tribunal del Mar 18–3 sin definir soberanía; ~US$ 100.000 por habitante en el mejor año según la empresa; perforación no antes del 21/3/2027). 52 s.
   - IG media 18117336437620054 · FB reel 1041063198333260 (post 1528206300373932_122096948979591108) · archivo videos/2026-12-17-sealion.mp4
   - Paleta "estratos" (crema arena, terracota, mostaza, ciruela, turquesa, petróleo negro con borde dorado). Apertura: barco en corte + REJAS de cárcel que caen y caída de cámara hasta el yacimiento. Transición: PETRÓLEO que chorrea desde arriba. Tarjetas ciruela con tres capas onduladas abajo. Subtítulos abajo con recuadro mostaza.
