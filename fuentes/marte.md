@@ -53,3 +53,6 @@
 - Mars Odyssey: NASA anunció el fin de la misión el 8/12/2026, tras más de 25 años en órbita: https://earthsky.org/space/mars-odyssey-mission-ends/
 - Starship vuelo 16 todavía no voló (previsto 20/12/2026) y la transferencia de combustible entre naves sigue sin demostrarse: https://marsprogress.com/starship/flight-16/
 - Wageningen, diez cultivos en suelo simulado (tomate, quinoa, rúcula, berro...): https://www.smithsonianmag.com/smart-news/move-over-matt-damon-scientists-grow-ten-crops-faux-martian-soil-180958366/
+- Olympus Mons: ~25 km sobre las llanuras que lo rodean, ~600 km de diámetro, pendiente media ~5 %: https://space.com/20133-olympus-mons-giant-mountain-of-mars.html (NASA da 40 km de base a cumbre; usamos el valor más citado)
+- Valles Marineris: 3.870 km de largo, hasta 9,3 km de profundidad: https://science.nasa.gov/mars/facts/ · La Quiaca–Ushuaia ≈ 3.643 km en línea recta (cálculo propio)
+- Mars-500 (Moscú, 2010–2011, 520 días, 6 tripulantes; 4 de 6 con problemas de sueño o rendimiento; uno con ciclo de ~25 h; movimiento en baja hasta los últimos 20 días): https://pmc.ncbi.nlm.nih.gov/articles/PMC3574912

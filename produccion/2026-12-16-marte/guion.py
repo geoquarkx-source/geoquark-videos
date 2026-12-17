@@ -76,7 +76,12 @@ G = [
 ("dia2",None,"Y al volver, a *limpiarse*. El polvo de Marte es finísimo, raspa como una lija, y es *tóxico*. Es el peor enemigo de los pulmones, y se mete en *todo*."),
 ("dia",None,"A la noche, dos horas de *gimnasio*, la cena, y un mail de tu familia que salió de la Tierra hace un rato *largo*. Después, a dormir. Mañana es miércoles. Y el miércoles… se rompe *otra* cosa."),
 
-("huerta","Comer","Y hablando de platos: ¿qué hay de *cenar*? Al principio, comida de sobre. Pero en algún momento vas a querer algo *fresco*, y para eso hace falta un invernadero."),
+("nuevo",None,"Pero no todo es reparar. Llega el domingo… y hay *turismo*. ¿El paseo obligado? El monte *Olimpo*: el volcán más alto que se conoce en todo el sistema solar."),
+("nuevo",None,"Se levanta unos {25|veinticinco} kilómetros sobre las llanuras que lo rodean: casi *tres veces* el Everest. Y es tan *ancho*, unos {600|seiscientos} kilómetros, que parado arriba ni te darías cuenta. Verías una llanura apenas *inclinada*."),
+("nuevo",None,"¿Preferís los cañones? Valles *Marineris* mide casi {4.000|cuatro mil} kilómetros de largo. Es más que toda la *Argentina*, de La Quiaca a Ushuaia. Y en su parte más profunda, baja más de *nueve* kilómetros."),
+("nuevo",None,"Eso sí: sin hotel, sin baño, y con el aire *contado*. La foto sale increíble. La reseña… *dos* estrellas."),
+
+("huerta","Comer","Y hablando de reseñas: ¿qué hay de *cenar*? Al principio, comida de sobre. Pero en algún momento vas a querer algo *fresco*, y para eso hace falta un invernadero."),
 ("huerta",None,"¿Se puede plantar en Marte? En la Universidad de Wageningen, en Países Bajos, probaron *diez* cultivos en una tierra que imita a la marciana. Crecieron tomates, quinoa, rúcula y berro."),
 ("papa",None,"¿Y las *papas*, como en la película? En una universidad de Estados Unidos lo intentaron… y *fracasaron*. Al mojarla, la tierra se volvía tan compacta que no las dejaba crecer. Perdón, Hollywood."),
 ("papa",None,"Además, hay un *veneno* escondido. El suelo de Marte tiene percloratos: unas sales tóxicas que pueden dañar la tiroides. Antes de plantar hay que *lavar* la tierra. O directamente cultivar en *agua*, sin tierra, como se hizo durante el encierro de Houston."),
@@ -98,6 +103,10 @@ G = [
 ("llamada",None,"Y está la *cabeza*. Querés hablar con tu mamá. Decís: hola. La señal puede tardar hasta {22|veintidós} minutos en llegar. Y otros {22|veintidós} en volver. Un “¿todo bien?” dura tres cuartos de *hora*."),
 ("llamada",None,"Y más o menos cada dos años, el Sol se mete justo *en el medio*, y durante muchos días casi no hay comunicación. Estás, literalmente, *solo*."),
 ("llamada",None,"¿Y si te duele una muela? Tu dentista más cercano está a varios *meses* de viaje. Y solo si la ventana está *abierta*."),
+
+("nuevo",None,"Todo esto también se *ensayó*. Entre {2010|dos mil diez} y {2011|dos mil once}, seis voluntarios pasaron {520|quinientos veinte} días encerrados en *Moscú*, simulando un viaje a Marte completo, de ida y vuelta."),
+("nuevo",None,"A *cuatro* de los seis se les alteró el sueño o les bajó el rendimiento. Uno terminó viviendo en días de {25|veinticinco} horas. Y la tripulación se movía cada vez *menos*… hasta las últimas semanas, cuando ya faltaba poco para *salir*."),
+("nuevo",None,"Y eso que la nave nunca *despegó*. Imaginate la de verdad."),
 
 ("ley","¿De quién es Marte?","Ahora, la pregunta *incómoda*. Si ya vivís ahí… ¿de qué país sos? ¿Quién *manda*?"),
 ("ley",None,"El Tratado del Espacio, de {1967|mil novecientos sesenta y siete}, dice que *ningún país* puede apropiarse de un planeta. Podés ir, investigar, instalarte. Pero no podés clavar una bandera y decir: esto es *mío*."),

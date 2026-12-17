@@ -1,1 +1,1 @@
-[{"name": "76 marte_base reactor", "dir": "/tmp/gq3d_cache/v3_076_marte_base_45afde1af5a7", "model": "marte_base", "params": {"shot": "reactor", "noche": 9.287, "tormenta": 10.985, "off": 0}, "W": 1280, "H": 720, "frames": [156, 364, 573, 781]}]
+[{"name": "90 marte_casa cabina", "dir": "/tmp/gq3d_cache/v3_090_marte_casa_44f042303174", "model": "marte_casa", "params": {"shot": "cabina", "cam": [[0, [4.6, 0.6, 8.2], [2.6, 0.0, 0], 46], [12, [0.4, 0.9, 9.6], [0.8, -0.2, 0], 48]], "off": 20}, "W": 1280, "H": 720, "frames": [63, 147, 231, 315]}]

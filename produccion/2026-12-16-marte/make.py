@@ -85,7 +85,7 @@ class Marte(l3.Video):
             sz = 112
             while tw_(c, name, sz, FT) > w_ * .74 - 80: sz -= 3
             txt(c, name, 40, 236, sz, INK, 1, font=FT, shadow=False); txt(c, "DE", 42, 312, 20, RUST2, 1, shadow=False); txt(c, "TIERRA", 42, 352, 36, INK, 1, font=FT, shadow=False); txt(c, "A", 420, 312, 20, RUST2, 1, shadow=False); txt(c, "MARTE", 420, 352, 36, RUST, 1, font=FT, shadow=False)
-            line(c, [(220, 340), (395, 340)], RUST2, 4, .7, [2, 12]); ship(c, 220 + 175 * ease(prog(u, .1, 1.9)), 340, 70, math.pi / 2); txt(c, "PASAJERO: VOS   ·   EQUIPAJE: 1 VALIJA", 42, 402, 20, h(0x7a5a58), 1, shadow=False); c.restore()
+            line(c, [(262, 340), (400, 340)], RUST2, 4, .7, [2, 12]); ship(c, 268 + 116 * ease(prog(u, .1, 1.9)), 340, 70, math.pi / 2); txt(c, "PASAJERO: VOS   ·   EQUIPAJE: 1 VALIJA", 42, 402, 20, h(0x7a5a58), 1, shadow=False); c.restore()
             c.save(); c.translate(520 * ko, 900 * ko * ko); c.translate(x + w_ / 2, y + hh / 2); c.rotate(rot + .5 * ko); c.translate(-w_ / 2, -hh / 2); sx = w_ * .74; rr(c, sx, 0, w_ - sx, hh, 14, CREAM); c.rectangle(sx, 0, w_ - sx, 74); c.set_source_rgb(*INK); c.fill(); line(c, [(sx, 12), (sx, hh - 10)], h(0xb59b90), 4, 1, [2, 14])
             txt(c, f"{n:02d}", sx + (w_ - sx) / 2, 205, 130, RUST, 1, anchor="c", font=FT, shadow=False); s_ = DIAS[G[i][1]]; q = 30
             while tw_(c, s_, q, MONO) > w_ - sx - 30: q -= 1
@@ -101,8 +101,15 @@ class Marte(l3.Video):
         if 6 < t < last: # ruta de progreso
             f = t / last; line(c, [(60, 1062), (W - 60, 1062)], CREAM, 2, .3, [2, 10]); line(c, [(60, 1062), (60 + (W - 120) * f, 1062)], PEACH, 4, .9); disc(c, 60, 1062, 8, BLUE); disc(c, W - 60, 1062, 9, RUST); ship(c, 60 + (W - 120) * f, 1062, 44, math.pi / 2)
 
-V = Marte(G, parse, HERE, PAL, fonts=FT, lead=2.3, seed=SEED, covers=COVERS)
-S, w, E = V.S, V.w, V.E
+V = Marte(G, parse, HERE, PAL, fonts=FT, lead=2.3, gap=.72, seed=SEED, covers=COVERS)
+# Las frases agregadas después (clave "nuevo") llevan id 200, 201…; el resto conserva su número original.
+IDS, _a, _b = {}, 0, 200
+for _p, _g in enumerate(G):
+    if _g[0] == "nuevo": IDS[_b] = _p; _b += 1
+    else: IDS[_a] = _p; _a += 1
+class _S:
+    def __getitem__(self, i): return V.S[IDS[i]] if i in IDS else V.total
+S = _S(); w = lambda i, *a, **k: V.w(IDS[i], *a, **k); E = lambda i: V.E(IDS[i])
 T, card, chip, tag, stamp = txt, V.card, V.chipx, V.tag, V.stamp
 def cnt(c, ct, t, k):  # contador con halo oscuro para que se lea sobre el 3D
     q = eout(prog(t, ct[7], ct[7] + .4)) * k
@@ -380,7 +387,37 @@ sc3(62, "casa", lambda r: dict(shot="dia", cam=[[0, [-1.2, 3.6, 5.8], [-5.0, 1.2
 def o(c, t, A): k = 1 - K(t, S[64] - .2); hora(c, "11:00", K(t, S[63] + .1)); [chip(c, s_, 90, 330 + j * 78, 36, col, K(t, t0) * k) for j, (s_, t0, col) in enumerate((("1 · traje", w(63, "traje"), CREAM), ("2 · esclusa", w(63, "esclusa"), CREAM), ("3 · sacar el aire", w(63, "sacar"), ICE), ("4 · abrir la puerta", w(63, "puerta"), LIME)))]; chip(c, "EL POLVO: FINÍSIMO, RASPA Y ES TÓXICO", W / 2 + 160, 200, 42, RED, K(t, w(64, "finísimo")), "c", WH)
 sc3(63, "suelo", lambda r: dict(shot="esclusa", out=r(w(63, "puerta")), back=r(S[64] + .6)), o, cut="up")
 def o(c, t, A): hora(c, "20:00" if t < w(65, "cena") - .2 else "21:30" if t < w(65, "dormir") - .2 else "23:00", 1); bubble(c, 1330, 180, "Hola hijo, ¿todo bien? Mamá", K(t, w(65, "mail"), .4) * (1 - K(t, w(65, "dormir"))), CREAM, size=40); stamp(c, "MIÉRCOLES: SE ROMPIÓ OTRA COSA", 960, 560, prog(t, w(65, "rompe") - .1, w(65, "rompe") + .3), RED, 74)
-sc3(65, "casa", lambda r: dict(shot="dia", cam=[[0, [2.2, 2.6, 6.6], [5.2, 1.2, 2.6], 46], [r(w(65, "cena")) - .4, [3.4, 2.8, 6.0], [5.3, 1.2, 2.4], 46], [r(w(65, "dormir")) - .5, [-1.4, 4.4, 3.2], [-3.6, 1, -3], 46], [r(S[66]), [-2.6, 3.4, 1.0], [-4.6, 1, -3.4], 46]]), o, cut="diag")
+sc3(65, "casa", lambda r: dict(shot="dia", cam=[[0, [2.2, 2.6, 6.6], [5.2, 1.2, 2.6], 46], [r(w(65, "cena")) - .4, [3.4, 2.8, 6.0], [5.3, 1.2, 2.4], 46], [r(w(65, "dormir")) - .5, [-1.4, 4.4, 3.2], [-3.6, 1, -3], 46], [r(S[200]), [-2.6, 3.4, 1.0], [-4.6, 1, -3.4], 46]]), o, cut="diag")
+
+def o(c, t, A): hora(c, "DOMINGO" if t < 0 else "10:00", 1); chip(c, "DOMINGO: TURISMO", 90, 320, 46, GOLD, K(t, w(200, "turismo") - .3)); big(c, "MONTE OLIMPO", 1400, 330, 92, CREAM, prog(t, w(200, "Olimpo") - .3, w(200, "Olimpo") + .2), "el volcán más alto que se conoce")
+sc3(200, "robot", lambda r: dict(shot="percy", dur=r(S[201]) + 2), o, off=6, cut="whip")
+@sc2(201, "oxido")
+def olimpo(c, t):
+    tb = w(201, "ancho") - .5; z = ease(prog(t, tb, tb + 1.6)); base = 860; km = 23.0 * (1 - z) + 2.45 * z; g = cairo.LinearGradient(0, 200, 0, base); g.add_color_stop_rgb(0, *h(0xf0a070)); g.add_color_stop_rgb(1, *h(0x8a3d28)); cx = 1180 * (1 - z) + 960 * z; k = ease(prog(t, S[201] - .2, S[201] + 1.6)); hh = 25 * km * k; half = 300 * km * (.115 * (1 - z) + z)
+    if z > .5: T(c, "la misma montaña, con sus proporciones reales", 960, 330, 40, CREAM, K(t, tb + 1.4), anchor="c")
+    c.new_path(); c.move_to(cx - half, base); c.curve_to(cx - half * .9, base - hh * .55, cx - half * .4, base - hh, cx - half * .13, base - hh); c.curve_to(cx - half * .05, base - hh * .93, cx + half * .05, base - hh * .93, cx + half * .13, base - hh); c.curve_to(cx + half * .4, base - hh, cx + half * .9, base - hh * .55, cx + half, base); c.close_path(); c.set_source(g); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke()
+    ke = ease(prog(t, w(201, "Everest") - 1.2, w(201, "Everest"))); ex = 470 * (1 - z) + 120 * z
+    if ke > 0: e = 8.85 * km * ke; poly(c, [(ex - 12 * km * .9, base), (ex - 3 * km, base - e * .6), (ex, base - e), (ex + 4 * km, base - e * .55), (ex + 12 * km * .9, base)], h(0x6f8fb0), 1, INK, 5); poly(c, [(ex - 1.5 * km, base - e * .8), (ex, base - e), (ex + 1.8 * km, base - e * .78), (ex + .4 * km, base - e * .72)], WH, 1); T(c, "EVEREST · 8,8 km", ex, base - e - 30, 38, ICE, ke * (1 - z), anchor="c", font=FT)
+    line(c, [(60, base), (1860, base)], INK, 8); T(c, "MONTE OLIMPO", cx, base - hh - 40, 46, GOLD, (1 - z) * k, anchor="c", font=FT); kn = K(t, w(201, "25") - .2) * (1 - z); line(c, [(1660, base), (1660, base - hh)], GOLD, 7, kn); T(c, "25 km", 1690, 600, 84, GOLD, kn, font=FT)
+    kw = K(t, w(201, "600") - .2); arrow(c, cx, 900, cx + 725 * kw, 900, GOLD, 7, kw); arrow(c, cx, 900, cx - 725 * kw, 900, GOLD, 7, kw); T(c, "600 km de ancho", 960, 560, 100, GOLD, kw, anchor="c", font=FT)
+    ka = B(t, w(201, "arriba") - .2, .5)
+    if ka > 0: astro(c, 960, base - hh + 6, 170 * ka, t, ICE, ar=2.4); bubble(c, 1060, 600, "¿Y la montaña?", K(t, w(201, "cuenta"), .4), CREAM, size=40)
+    T(c, "altura y ancho de Olimpo en distinta escala", 60, 80, 22, DIM, .8 * (1 - z), shadow=False)
+@sc2(202, "noche")
+def canon(c, t):
+    V._world = getattr(V, "_world", None); la = -37.5; sp = 82.0; V.sc_map(c, dict(view=[((-52, la), sp * 1.25), ((-52, la), sp)], move=(0, 1.6), overlays=[(["ARG"], ICE)], ov_at=w(202, "Argentina") - S[202] - .5, yoff=-70, paths=[([(-65.6, -22.1), (-68.3, -54.8)], GOLD, w(202, "Quiaca") - S[202] - .2, 1.2, 8)], names=[(-78, -34, "PACÍFICO", 26), (-44, -47, "ATLÁNTICO", 26)]), t - S[202], 10, 1)
+    k = ease(prog(t, S[202] + .3, w(202, "largo") + .2)); sc = W / sp / 111.2; L = 3870 * sc; y0 = 470 - L / 2 - 12; pts = [(1330 + 34 * math.sin(i * .9) + 16 * math.sin(i * 2.3), y0 + L * i / 40) for i in range(int(40 * k) + 1)]; wd = [26 + 34 * abs(math.sin(i * .6 + 1)) for i in range(41)]
+    if len(pts) > 1: poly(c, [(x - wd[i], y) for i, (x, y) in enumerate(pts)] + [(x + wd[i], y) for i, (x, y) in list(enumerate(pts))[::-1]], RUST, 1, PEACH, 6); poly(c, [(x - wd[i] * .5, y) for i, (x, y) in enumerate(pts)] + [(x + wd[i] * .5, y) for i, (x, y) in list(enumerate(pts))[::-1]], DARK)
+    T(c, "VALLES MARINERIS", 1440, 250, 42, PEACH, K(t, w(202, "Marineris")), font=FT); T(c, "casi 4.000 km", 1440, 325, 56, GOLD, K(t, w(202, "4.000") - .2), font=FT); chip(c, "La Quiaca–Ushuaia: ≈ 3.650 km en línea recta", 60, 170, 34, ICE, K(t, w(202, "Ushuaia"))); card(c, 1440, 480, 420, 190, "en lo más profundo", "> 9 km", RED, K(t, w(202, "nueve") - .2), "más que la altura del Everest", 78); T(c, "misma escala", 1440, 380, 28, DIM, K(t, w(202, "Argentina")), shadow=False)
+@sc2(203, "oxido", cut="up")
+def resena(c, t):
+    kin = max(.01, B(t, S[203] - .2, .6)); c.save(); paper(c, 420, 190, 1080, 620, kin, -.02); g = cairo.LinearGradient(0, 0, 0, 330); g.add_color_stop_rgb(0, *h(0xb9745a)); g.add_color_stop_rgb(1, *h(0xf8d5b4)); c.rectangle(40, 40, 1000, 300); c.set_source(g); c.fill(); c.save(); c.rectangle(40, 40, 1000, 300); c.clip(); poly(c, [(40, 340), (40, 250), (260, 190), (420, 250), (640, 150), (900, 260), (1040, 220), (1040, 340)], RUST); astro(c, 300, 350, 230, t, ICE, ar=2.3, ar2=.4 * math.sin(t * 6)); c.restore(); fl = prog(t, w(203, "foto"), w(203, "foto") + .12) * (1 - prog(t, w(203, "foto") + .12, w(203, "foto") + .7)); rr(c, 40, 40, 1000, 300, 0, WH, fl)
+    T(c, "MARTE · excursión del domingo", 50, 410, 44, INK, 1, font=FT, shadow=False)
+    for j in range(5):
+        q = K(t, w(203, "dos") - .3 + j * .12); on = j < 2; R_ = 34; pts = [(90 + j * 84 + (R_ if i % 2 == 0 else R_ * .42) * math.sin(i * math.pi / 5), 475 - (R_ if i % 2 == 0 else R_ * .42) * math.cos(i * math.pi / 5)) for i in range(10)]
+        if q > 0: poly(c, pts, GOLD if on else h(0xdccfc2), q, h(0xc08a2a) if on else h(0xb59b90), 4)
+    for j, (s_, t0) in enumerate((("Sin hotel.", w(203, "hotel") - .2), ("Sin baño.", w(203, "baño") - .2), ("Aire contado.", w(203, "contado") - .4))): T(c, s_, 50 + j * 320, 570, 42, h(0x5c3a3a), K(t, t0), shadow=False)
+    c.restore()
 
 # ============================================================ 9 COMER
 def o(c, t, A): [(lambda p: tag(c, s_, p[0], p[1], K(t, w(67, q)), col, dx, -190, 40))(A(n_)) for n_, s_, q, col, dx in (("tomate", "TOMATES", "tomates", RED, -90), ("quinoa", "QUINOA", "quinoa", GOLD, 70), ("rucula", "RÚCULA", "rúcula", LIME, -80), ("berro", "BERRO", "berro", GREEN, 80))]; chip(c, "10 cultivos en suelo que imita al de Marte", 90, 190, 36, CREAM, K(t, w(67, "diez")))
@@ -443,6 +480,21 @@ def muela(c, t):
     k = max(.01, B(t, S[85], .7)); x, y = 520, 480; th = 1 + .06 * math.sin(t * 9); c.save(); c.translate(x, y); c.scale(k * th, k * th); glow(c, 0, 0, 60, 360, RED, .35 + .25 * math.sin(t * 9)); c.new_path(); c.move_to(-150, -60); c.curve_to(-160, -190, -50, -190, 0, -140); c.curve_to(50, -190, 160, -190, 150, -60); c.curve_to(145, 30, 110, 60, 95, 190); c.curve_to(85, 240, 40, 240, 35, 180); c.curve_to(25, 90, -25, 90, -35, 180); c.curve_to(-40, 240, -85, 240, -95, 190); c.curve_to(-110, 60, -145, 30, -150, -60); c.close_path(); c.set_source_rgb(*WH); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(10); c.stroke(); disc(c, 60, -70, 26, h(0x5a4038)); [disc(c, s * 45 - 10, -10, 9, INK) for s in (-1, 1)]; c.new_path(); c.arc(-10, 45, 24, math.pi + .3, PI2 - .3); c.set_source_rgb(*INK); c.set_line_width(8); c.stroke(); c.restore()
     kk = B(t, w(85, "dentista") - .3, .6)
     if kk > 0: c.save(); paper(c, 960, 230, 780, 480, min(1.05, kk), .03); T(c, "PRÓXIMO TURNO", 50, 90, 50, RUST, 1, font=FT, shadow=False); T(c, "Dentista más cercano: Tierra", 50, 170, 38, INK, 1, shadow=False); T(c, "Viaje: varios meses", 50, 240, 38, INK, K(t, w(85, "meses") - .2), shadow=False); T(c, "Si la ventana está:", 50, 330, 38, INK, K(t, w(85, "ventana") - .2), shadow=False); stamp(c, "CERRADA", 480, 400, prog(t, w(85, "abierta") + .1, w(85, "abierta") + .45), RED, 70, -.05); c.restore()
+
+def o(c, t, A): cards(c, t, [(w(204, "2010") - .2, "simulación Mars-500", "2010–2011", "seis voluntarios en Moscú", CREAM), (w(204, "520") - .2, "encerrados", "520 días", "ida y vuelta, sin salir nunca", GOLD)], x=1400, y=170, cw=470, ch=180)
+sc3(204, "casa", lambda r: dict(shot="cabina", cam=[[0, [4.6, 0.6, 8.2], [2.6, 0.0, 0], 46], [12, [0.4, 0.9, 9.6], [0.8, -0.2, 0], 48]]), o, off=20, cut="whip")
+@sc2(205, "hielo")
+def mars500(c, t):
+    tc = w(205, "cuatro") - .2; cols = [BLUE, RED, GOLD, GREEN, VIO, STEEL]; t25 = w(205, "25") - .4
+    for i in range(6):
+        mal = i in (0, 1, 3, 5) and t > tc + i * .12; x = 250 + i * 200; person(c, x, 660, 330, cols[i], t=t + i * .7, hair=[h(0x3a2a22), h(0x1c1615), h(0xb5713a)][i % 3], face="mal" if mal else "ok", al=-.25 - (.4 * math.sin(t * 2 + i) if not mal else 0))
+        if mal: [T(c, "z", x + 40 + j * 26, 300 - j * 34 - 8 * math.sin(t * 2 + j), 40 + 12 * j, ICE, .9, font=FT) for j in range(2)]
+    k = K(t, t25); card(c, 1440, 180, 420, 180, "uno vivía en días de", "25 horas", GOLD, k, "", 70); tm = w(205, "movía") - .6; km = K(t, tm)
+    if km > 0:
+        x0, y0 = 250, 860; T(c, "CUÁNTO SE MOVÍAN", x0, 730, 32, CREAM, km, font=FT); line(c, [(x0, y0), (x0 + 1500, y0)], CREAM, 4, km); f = ease(prog(t, tm, w(205, "salir"))); pts = []
+        for i in range(int(90 * f) + 1): q = i / 90; v = 100 - 78 * min(1, q / .86) ** .8 + (80 * ((q - .9) / .1) ** .7 if q > .9 else 0); pts.append((x0 + 1500 * q, y0 - v + 4 * math.sin(i * 1.3)))
+        line(c, pts, LIME if f > .9 else RED, 10); disc(c, *pts[-1], 13, WH); T(c, "día 520", x0 + 1500, y0 - 110 - 20, 30, LIME, K(t, w(205, "salir") - .3), anchor="r", shadow=False)
+    stamp(c, "NUNCA DESPEGÓ", 900, 470, prog(t, w(206, "despegó") - .2, w(206, "despegó") + .15), RED, 130)
 
 # ============================================================ 12 ¿DE QUIÉN ES MARTE?
 @sc2(86, "oxido")
@@ -546,7 +598,7 @@ sc3(111, "suelo", lambda r: dict(shot="final"), o)
 @sc2(112, "espacio")
 def fin(c, t):
     planet(c, 960, 1750, 950, "marte", t * .03); V.sc_endcard(c, {}, t - S[112], 10, K(t, S[112] - .2, .6)); k = K(t, E(112))
-V.set_scenes(SC)
+V.set_scenes({IDS[i]: q for i, q in SC.items()})
 
 if __name__ == "__main__":
     mode = sys.argv[1]; JF = os.path.join(HERE, "jobs.json")
@@ -567,11 +619,11 @@ if __name__ == "__main__":
         gq.FX = None; only = set(int(x) for x in sys.argv[2].split(",")); gq.render(V.frame, l3.OW, l3.OH, V.total, bounds, HERE, "long", only=only, crf=17, maxrate="9M")
     elif mode == "final":
         files = [os.path.join(HERE, "scenes", f"s{i:02d}.mp4") for i in range(len(bounds) - 1)]; ch = [i for i in V.chap[1:]]; hits = [w(22, "terror"), w(26, "atrapó"), w(45, "chocó"), w(52, "reventar"), w(74, "Sol"), w(85, "abierta"), w(97, "no"), w(82, "respuesta")]
-        sfx = [("boom", S[i] - V.lead + .15, .5) for i in ch] + [("riser", S[i] - V.lead - 1.45, .16) for i in ch] + [("whoosh", S[i] - .75, .22) for i in ch] + [("boom", t_, .42) for t_ in hits] + [("ding", t_, .10) for t_ in (w(12, "confirmado"), w(41, "otro"), w(45, "hielo"), w(93, "110"), w(87, "instalarte"))] + [("pop", s["ts"] + .3, .12) for s in V.scenes if "m" not in s]
+        sfx = [("boom", V.S[i] - V.lead + .15, .5) for i in ch] + [("riser", V.S[i] - V.lead - 1.45, .16) for i in ch] + [("whoosh", V.S[i] - .75, .22) for i in ch] + [("boom", t_, .42) for t_ in hits] + [("ding", t_, .10) for t_ in (w(12, "confirmado"), w(41, "otro"), w(45, "hielo"), w(93, "110"), w(87, "instalarte"))] + [("pop", s["ts"] + .3, .12) for s in V.scenes if "m" not in s]
         styles = ["cinematic", "synthwave", "lofi", "electro", "cinematic", "lofi", "synthwave", "afro", "lofi", "afro", "trap", "cinematic", "electro", "synthwave", "electro", "cinematic"]
-        gq.mix_audio(V.tl, os.path.join(HERE, "aud"), os.path.join(HERE, "mix.wav"), sfx=sfx, seed=SEED, style="cinematic", section_styles=styles, chapter_starts=[S[i] - (V.lead - .15 if i else 0) for i in V.chap]); gq.assemble(files, os.path.join(HERE, "mix.wav"), OUT); print("MB", gq.fit_size(OUT, 95, two_pass=True, preset="slow", abr=112))
-        cs = [f"{int((0 if n == 0 else S[i] - 2) // 60):d}:{int((0 if n == 0 else S[i] - 2) % 60):02d} {G[i][1]}" for n, i in enumerate(V.chap)]; json.dump(cs, open(os.path.join(HERE, "chapters.json"), "w"), ensure_ascii=False, indent=0); print("\n".join(cs))
+        gq.mix_audio(V.tl, os.path.join(HERE, "aud"), os.path.join(HERE, "mix.wav"), sfx=sfx, seed=SEED, style="cinematic", section_styles=styles, chapter_starts=[V.S[i] - (V.lead - .15 if i else 0) for i in V.chap]); gq.assemble(files, os.path.join(HERE, "mix.wav"), OUT); print("MB", gq.fit_size(OUT, 95, two_pass=True, preset="slow", abr=112))
+        cs = [f"{int((0 if n == 0 else V.S[i] - 2) // 60):d}:{int((0 if n == 0 else V.S[i] - 2) % 60):02d} {G[i][1]}" for n, i in enumerate(V.chap)]; json.dump(cs, open(os.path.join(HERE, "chapters.json"), "w"), ensure_ascii=False, indent=0); print("\n".join(cs))
     elif mode == "trans":  # hoja de transiciones de capítulo: trans salida.jpg a b
-        ts = [f"{S[i] - V.lead + .15 + d:.2f}" for i in V.chap[1:][int(sys.argv[3]):int(sys.argv[4])] for d in (-.25, -.05, .2, 1.0, 1.95)]
+        ts = [f"{V.S[i] - V.lead + .15 + d:.2f}" for i in V.chap[1:][int(sys.argv[3]):int(sys.argv[4])] for d in (-.25, -.05, .2, 1.0, 1.95)]
         sys.argv = [sys.argv[0], "sheet", sys.argv[2]] + ts; V.jobs(JF + ".s", [float(x) for x in ts]); V.render3d(JF + ".s")
         ims = [cv2.resize(V.frame(float(x))[..., :3], (512, 288), interpolation=cv2.INTER_AREA) for x in ts]; cv2.imwrite(sys.argv[2], np.vstack([np.hstack(ims[i:i + 5]) for i in range(0, len(ims), 5)]))
