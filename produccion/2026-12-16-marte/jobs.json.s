@@ -1,1 +1,1 @@
-[{"name": "90 marte_casa cabina", "dir": "/tmp/gq3d_cache/v3_090_marte_casa_44f042303174", "model": "marte_casa", "params": {"shot": "cabina", "cam": [[0, [4.6, 0.6, 8.2], [2.6, 0.0, 0], 46], [12, [0.4, 0.9, 9.6], [0.8, -0.2, 0], 48]], "off": 20}, "W": 1280, "H": 720, "frames": [63, 147, 231, 315]}]
+[{"name": "66 marte_robot percy", "dir": "/tmp/gq3d_cache/v3_066_marte_robot_edb3e82b7152", "model": "marte_robot", "params": {"shot": "percy", "dur": 17.704, "off": 6}, "W": 1280, "H": 720, "frames": [52, 122, 192, 262]}]
