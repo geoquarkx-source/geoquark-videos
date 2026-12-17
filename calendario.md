@@ -91,8 +91,15 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-17
-- Reels publicados hoy: 3/10 (Danstar, Starship vuelo 16, Sea Lion).
-- 18:55 ARG — 🎬 EN PRODUCCIÓN: reel "La IA y el problema de 167 años (hipótesis de Riemann), US$ 1 millón" (ciencia/tecnología de actualidad). Carpeta produccion/2026-12-17-riemann.
+- Reels publicados hoy: 4/10 (Danstar, Starship vuelo 16, Sea Lion, Riemann e IA).
+- 19:13 ARG — ✅ PUBLICADO reel "¿Una IA resolvió el problema del millón de dólares?" (ciencia/tecnología de actualidad: hipótesis de Riemann, 1859, 167 años; prueba de Levent Alpöge con Claude (Anthropic) del 20/11, 17 millones de líneas = +6 meses a 1 línea por segundo = torre de 34 m; revisión automática sin errores; segunda prueba de OpenAI el 12/12, 145 páginas; nadie cobró el millón; no rompe claves). 50 s.
+  - IG media 18180510022454281 · FB reel 29240402792308660 (post 1528206300373932_122097040833591108) · archivo videos/2026-12-17-riemann.mp4
+  - Paleta "pizarra y tiza" (verde pizarra, blanco tiza, amarillo, rosa y celeste tiza, madera; robots naranja y turquesa). Apertura: PREMIO 3D (montaña de billetes) con tres matemáticos que saltan y se caen + contador de años. Transición: BORRADOR que barre. Tarjetas tipo pizarrón con marco de madera. Subtítulos abajo con recuadro amarillo.
+  - 3D nuevo: tools/3d/models/riemann.js (aula con billetes; tablero 1–100 con primos como torres; relieve REAL de la función zeta con pozos en los ceros; torre de papel y edificio de 11 pisos; premio con campana, candados, drones y dos robots). Sin tramos 2D.
+  - Música: base lofi, seed 231 (lofi→electro→lofi→synthwave). Voz 1.04. Audio mean -16,4 dB / max -0,6 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-17-riemann/critica.md).
+  - Transparencia: la noticia involucra a Claude (Anthropic), la IA que ayuda a hacer los videos; está aclarado en el texto de IG, FB y YouTube.
+  - YouTube Short (lo sube Baltasar): título "¿Una IA resolvió el problema del millón de dólares? 🤖" · descripción en videos/shorts/index.json · copia: videos/shorts/Una IA resolvió el problema del millón de dólares.mp4
 - 16:16 ARG — ✅ PUBLICADO reel "¿Hasta 20 años de cárcel por el petróleo de Malvinas?" (geopolítica del día + cómo funciona: ley votada en Diputados el 16/12 (138–110, falta el Senado); Sea Lion, +300 millones de barriles a 220 km al norte de las islas y 2.700 m de profundidad = 40 Obeliscos; barco fábrica + 11 pozos, 50.000 barriles/día = 3 piscinas olímpicas; las dos posturas; Tribunal del Mar 18–3 sin definir soberanía; ~US$ 100.000 por habitante en el mejor año según la empresa; perforación no antes del 21/3/2027). 52 s.
   - IG media 18117336437620054 · FB reel 1041063198333260 (post 1528206300373932_122096948979591108) · archivo videos/2026-12-17-sealion.mp4
   - Paleta "estratos" (crema arena, terracota, mostaza, ciruela, turquesa, petróleo negro con borde dorado). Apertura: barco en corte + REJAS de cárcel que caen y caída de cámara hasta el yacimiento. Transición: PETRÓLEO que chorrea desde arriba. Tarjetas ciruela con tres capas onduladas abajo. Subtítulos abajo con recuadro mostaza.

@@ -194,3 +194,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Bug: T.Shape() sin moveTo inicial mete el punto (0,0) y crea una cuña gigante. Usar moveTo en el primer punto.
 - Medir los silencios de cada wav da el segundo real de cada frase corta (los botones del cierre entraban antes que la voz).
 - Pendiente: 52 s; la próxima, 6 frases y ≤110 palabras.
+
+## 2026-12-17 — reel Riemann e IA (qué mejoró respecto del anterior)
+- Estadísticas al momento: Danstar 1.184 de alcance / 25,8 s; Sea Lion 299 / 17,2 s a las 3 h; Starship 149 / 13,1 s; Sol artificial 1.016 / 22,8 s. YouTube: Bukele 1.370, Tierra 1.316, Luna 1.224. → Después de geopolítica tocaba ciencia, con noticia de la semana + número fuerte (un millón).
+- Tema abstracto → personajes: robots, matemáticos que se caen, lector al que le crece la barba. Cada idea matemática tiene un objeto (primos = torres; ceros = pozos; "misma línea" = haces alineados).
+- El relieve de la función zeta está CALCULADO (algoritmo de Borwein en riemann.js): un dibujo exacto queda más lindo que uno inventado.
+- Verificar la ACTUALIZACIÓN de las notas: muchos medios repiten "250.000 páginas" y Quanta aclaró el 24/11 que era una broma. La búsqueda final del día encontró la segunda prueba (OpenAI, 12/12).
+- Herramienta nueva: par3d.py (en la carpeta del reel): render 3D en bloques con 2 procesos, reanudable (1.516 cuadros en 8 min; de a uno eran ~17). Copiarlo a los próximos reels junto con patch3d.py.
+- Cámara que sigue un objeto que crece: clave con [..., 0, 'top'] en riemann.js.
+- Subtítulos con maxc=21: ya no quedan palabras sueltas en la segunda línea.
+- Pendiente: 50 s y 130 palabras; la próxima, 6 frases y ≤110 palabras.
