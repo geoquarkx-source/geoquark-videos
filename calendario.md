@@ -92,6 +92,7 @@
 
 ## 2026-12-17
 - Reels publicados hoy: 2/10 (Danstar, Starship vuelo 16).
+- 15:50 ARG — 🎬 EN PRODUCCIÓN: reel "El petróleo de Malvinas: cómo funciona Sea Lion" (geopolítica de actualidad + cómo funciona). Carpeta produccion/2026-12-17-sealion.
 - 13:12 ARG — ✅ PUBLICADO reel "¿Se puede atrapar un edificio en el aire?" (ciencia/tecnología de actualidad + cómo funciona: Starship vuelo 16, previsto 20/12; 124 m ≈ 40 pisos; captura del propulsor a los 6 min 29 s; nave 22,5 h y ~14 vueltas; reentrada ~1.400 °C; marcador 3 / 1 / 0 juntas; en noviembre el propulsor terminó en el mar; "tirar medio avión"). 47 s.
   - IG media 18130637047911745 · FB reel 1181312994274896 (post 1528206300373932_122096851347591108) · archivo videos/2026-12-17-starship.mp4
   - Paleta "papel y fuego" (CLARA: cielo celeste, tarjetas blancas con borde negro y sombra dura, rojo fuego, lima, amarillo). Apertura: 3D con el propulsor YA CAYENDO y los brazos que lo agarran a los 2 s. Transición: BRAZOS de celosía que se cierran y se abren. Subtítulos abajo con recuadro lima.
