@@ -91,8 +91,14 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-17
-- Reels publicados hoy: 2/10 (Danstar, Starship vuelo 16).
-- 15:50 ARG — 🎬 EN PRODUCCIÓN: reel "El petróleo de Malvinas: cómo funciona Sea Lion" (geopolítica de actualidad + cómo funciona). Carpeta produccion/2026-12-17-sealion.
+- Reels publicados hoy: 3/10 (Danstar, Starship vuelo 16, Sea Lion).
+- 16:16 ARG — ✅ PUBLICADO reel "¿Hasta 20 años de cárcel por el petróleo de Malvinas?" (geopolítica del día + cómo funciona: ley votada en Diputados el 16/12 (138–110, falta el Senado); Sea Lion, +300 millones de barriles a 220 km al norte de las islas y 2.700 m de profundidad = 40 Obeliscos; barco fábrica + 11 pozos, 50.000 barriles/día = 3 piscinas olímpicas; las dos posturas; Tribunal del Mar 18–3 sin definir soberanía; ~US$ 100.000 por habitante en el mejor año según la empresa; perforación no antes del 21/3/2027). 52 s.
+  - IG media 18117336437620054 · FB reel 1041063198333260 (post 1528206300373932_122096948979591108) · archivo videos/2026-12-17-sealion.mp4
+  - Paleta "estratos" (crema arena, terracota, mostaza, ciruela, turquesa, petróleo negro con borde dorado). Apertura: barco en corte + REJAS de cárcel que caen y caída de cámara hasta el yacimiento. Transición: PETRÓLEO que chorrea desde arriba. Tarjetas ciruela con tres capas onduladas abajo. Subtítulos abajo con recuadro mostaza.
+  - 3D nuevo: tools/3d/models/sealion.js (5 decorados: corte a escala con mar, capas de roca, fósiles, pozos y obeliscos; piscinas que se llenan de petróleo con patitos; cinchada de remolcadores; tribunal con 21 jueces y paletas; pueblo con pingüinos y monedas). 2D: mapa de Malvinas con relieve y línea de 220 km.
+  - Música: base trap, seed 221 (trap→electro→trap→synthwave). Voz 1.04. Audio mean -16,5 dB / max -0,7 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-17-sealion/critica.md).
+  - YouTube Short (lo sube Baltasar; CONVIENE HOY O MAÑANA, es noticia del día): título "¿Hasta 20 años de cárcel por el petróleo de Malvinas? 🛢️" · descripción en videos/shorts/index.json · copia: videos/shorts/Hasta 20 años de cárcel por el petróleo de Malvinas.mp4
 - 13:12 ARG — ✅ PUBLICADO reel "¿Se puede atrapar un edificio en el aire?" (ciencia/tecnología de actualidad + cómo funciona: Starship vuelo 16, previsto 20/12; 124 m ≈ 40 pisos; captura del propulsor a los 6 min 29 s; nave 22,5 h y ~14 vueltas; reentrada ~1.400 °C; marcador 3 / 1 / 0 juntas; en noviembre el propulsor terminó en el mar; "tirar medio avión"). 47 s.
   - IG media 18130637047911745 · FB reel 1181312994274896 (post 1528206300373932_122096851347591108) · archivo videos/2026-12-17-starship.mp4
   - Paleta "papel y fuego" (CLARA: cielo celeste, tarjetas blancas con borde negro y sombra dura, rojo fuego, lima, amarillo). Apertura: 3D con el propulsor YA CAYENDO y los brazos que lo agarran a los 2 s. Transición: BRAZOS de celosía que se cierran y se abren. Subtítulos abajo con recuadro lima.

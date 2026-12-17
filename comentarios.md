@@ -26,3 +26,4 @@ youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edi
 - 2026-12-17 09:45 ARG: IG sin comentarios en los últimos 7 días; YouTube 1 comentario (el primero del canal), respondido. Respondidos hoy: 1.
 - 2026-12-17 12:45 ARG: IG (caché ~3 h) sin comentarios en los últimos 7 días; YouTube solo el de @cristinapereyra8028, ya respondido. Respondidos hoy: 1.
 - 2026-12-17 13:45 ARG (chat con Baltasar): respondido el comentario de max117reach en IG. Respondidos hoy: 2.
+- 2026-12-17 15:41 ARG: corrida sin turno de comentarios (solo 12:41 y 21:41, pedido de Baltasar del 17/12). En la lectura no había ninguno nuevo. Respondidos hoy: 2.

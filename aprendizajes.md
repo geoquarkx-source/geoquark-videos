@@ -184,3 +184,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Llamas de dibujo: 3 cuerpos opacos (naranja, amarillo, blanco) con FrontSide en un Lathe de perfil descendente para ver el núcleo; luz puntual baja (≤26) para no quemar el piso claro.
 - Si un hecho es un plan, decirlo: "lo van a intentar" en la voz y "fecha prevista" en pantalla.
 - Pendiente: 47 s; bajar de 110 palabras.
+
+## 2026-12-17 — reel Sea Lion / petróleo de Malvinas (qué mejoró respecto del anterior)
+- Estadísticas al momento: Danstar 1.171 de alcance / 25,9 s de tiempo medio / 22 likes (mejor tiempo medio hasta hoy); Starship 138 / 12,2 s a las 3 h. → Tocaba geopolítica, y el público respondió muy bien a Malvinas con un objeto concreto. Se siguió esa línea con OTRO tema (petróleo, ley, tribunal).
+- Buscar la noticia de las últimas 24 h ANTES de cerrar el guion: la última búsqueda encontró la votación de la noche anterior y cambió el gancho de "hay petróleo" a "hasta 20 años de cárcel". Hacer siempre una búsqueda final "tema + fecha de hoy".
+- Corte vertical a ESCALA REAL (1 u = 100 m): el formato 9:16 es ideal para mostrar profundidad. Reusable para minas, pozos, Fosa de las Marianas, túneles, núcleo de la Tierra.
+- Dos posturas sin tomar partido: una cinchada (cada remolcador cerca de cámara cuando habla su parte, mismo tiempo y mismo tamaño). Votaciones: jueces con paletas.
+- Encuadre de cortes altos: lo importante entre y=250 y y=1350 (debajo van fuente y subtítulos) y la tarjeta SALE cuando aparece la vista completa.
+- Bug: T.Shape() sin moveTo inicial mete el punto (0,0) y crea una cuña gigante. Usar moveTo en el primer punto.
+- Medir los silencios de cada wav da el segundo real de cada frase corta (los botones del cierre entraban antes que la voz).
+- Pendiente: 52 s; la próxima, 6 frases y ≤110 palabras.
