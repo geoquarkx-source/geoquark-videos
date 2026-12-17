@@ -93,6 +93,7 @@
 ## 2026-12-17
 - Reels publicados hoy: 0/10.
 - 09:50 ARG — 🎬 EN PRODUCCIÓN: reel "El barco que tensó a Argentina y Chile" (Danstar, Malvinas y el Estrecho de Magallanes; geopolítica de actualidad). Carpeta produccion/2026-12-17-danstar.
+- 09:51 ARG — 📧 Mail de Shorts del 17/12 enviado a Baltasar (1 video): Sol artificial (reel del 15/12, que no se había mandado porque el 16/12 no hubo mail) → sugerido 19:00. El 16/12 no hubo reels (IG vía Windsor y calendario) y los de hoy todavía no salieron. Los 6 Shorts enviados el 15/12 (Groenlandia, Canal de Panamá, Hidrovía, Asteroide, Deshielo, Submarino) siguen sin figurar en YouTube: se le recordó en el mail. Los reels que se publiquen hoy van en el mail del 18/12.
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).
