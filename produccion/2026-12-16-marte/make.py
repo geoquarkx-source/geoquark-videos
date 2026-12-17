@@ -86,9 +86,7 @@ class Marte(l3.Video):
             while tw_(c, name, sz, FT) > w_ * .74 - 80: sz -= 3
             txt(c, name, 40, 236, sz, INK, 1, font=FT, shadow=False); txt(c, "DE", 42, 312, 20, RUST2, 1, shadow=False); txt(c, "TIERRA", 42, 352, 36, INK, 1, font=FT, shadow=False); txt(c, "A", 420, 312, 20, RUST2, 1, shadow=False); txt(c, "MARTE", 420, 352, 36, RUST, 1, font=FT, shadow=False)
             line(c, [(220, 340), (395, 340)], RUST2, 4, .7, [2, 12]); ship(c, 220 + 175 * ease(prog(u, .1, 1.9)), 340, 70, math.pi / 2); txt(c, "PASAJERO: VOS   ·   EQUIPAJE: 1 VALIJA", 42, 402, 20, h(0x7a5a58), 1, shadow=False); c.restore()
-            c.save(); c.translate(520 * ko, 900 * ko * ko); paper(c, x, y, w_, hh, 1, rot + .5 * ko)  # el talón se arranca y cae
-            c.rectangle(0, 0, w_ * .74 - 2, hh + 30); c.restore(); c.save(); c.translate(520 * ko, 900 * ko * ko)
-            c.translate(x + w_ / 2, y + hh / 2); c.rotate(rot + .5 * ko); c.translate(-w_ / 2, -hh / 2); sx = w_ * .74; rr(c, sx, 0, w_ - sx, hh, 14, CREAM); c.rectangle(sx, 0, w_ - sx, 74); c.set_source_rgb(*INK); c.fill(); line(c, [(sx, 12), (sx, hh - 10)], h(0xb59b90), 4, 1, [2, 14])
+            c.save(); c.translate(520 * ko, 900 * ko * ko); c.translate(x + w_ / 2, y + hh / 2); c.rotate(rot + .5 * ko); c.translate(-w_ / 2, -hh / 2); sx = w_ * .74; rr(c, sx, 0, w_ - sx, hh, 14, CREAM); c.rectangle(sx, 0, w_ - sx, 74); c.set_source_rgb(*INK); c.fill(); line(c, [(sx, 12), (sx, hh - 10)], h(0xb59b90), 4, 1, [2, 14])
             txt(c, f"{n:02d}", sx + (w_ - sx) / 2, 205, 130, RUST, 1, anchor="c", font=FT, shadow=False); s_ = DIAS[G[i][1]]; q = 30
             while tw_(c, s_, q, MONO) > w_ - sx - 30: q -= 1
             txt(c, s_, sx + (w_ - sx) / 2, 258, q, INK, 1, anchor="c", font=MONO, shadow=False); txt(c, "EMBARQUE", sx + (w_ - sx) / 2, 50, 26, CREAM, 1, anchor="c", font=MONO, shadow=False); r = np.random.default_rng(n); bx = sx + 36
@@ -105,7 +103,11 @@ class Marte(l3.Video):
 
 V = Marte(G, parse, HERE, PAL, fonts=FT, lead=2.3, seed=SEED, covers=COVERS)
 S, w, E = V.S, V.w, V.E
-T, card, cnt, chip, tag, stamp = txt, V.card, V.counter_draw, V.chipx, V.tag, V.stamp
+T, card, chip, tag, stamp = txt, V.card, V.chipx, V.tag, V.stamp
+def cnt(c, ct, t, k):  # contador con halo oscuro para que se lea sobre el 3D
+    q = eout(prog(t, ct[7], ct[7] + .4)) * k
+    if q > 0: c.save(); c.translate(ct[0], ct[1]); c.scale(1.7, 1); glow(c, 0, 0, ct[2] * .5, ct[2] * 1.5, INK, .62 * q); c.restore()
+    V.counter_draw(c, ct, t, k)
 def cards(c, t, L, x=1430, y=170, cw=430, ch=158, gap=20, vs=58):  # L: [(t0, etiqueta, valor, unidad, color)]
     for j, (t0, a, b_, u, col) in enumerate(L): card(c, x, y + j * (ch + gap), cw, ch, a, b_, col, K(t, t0, .45), u, vs)
 def num(v, dec=0): return f"{v:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
@@ -176,7 +178,7 @@ def o(c, t, A):
     cards(c, t, [(w(9, "octubre"), "lanzamiento", "OCT 2026", "despegó desde Japón", CREAM), (w(9, "Fobos"), "destino", "FOBOS", "una de las dos lunas de Marte", GOLD), (w(9, "pedacito"), "objetivo", "Traer rocas", "de regreso en 2031", LIME)], x=90, y=170, vs=50)
 sc3(9, "espacio", lambda r: dict(shot="fobos", land=r(w(9, "pedacito"))), o)
 def o(c, t, A):
-    for n_, s_ in (("a", "ESCAPADE 1"), ("b", "ESCAPADE 2")): x, y, v = A(n_); tag(c, s_, x, y, K(t, w(10, "gemelas")), LIME if n_ == "a" else ICE, -100 if n_ == "a" else 100, -120)
+    for n_, s_ in (("a", "ESCAPADE 1"), ("b", "ESCAPADE 2")): x, y, v = A(n_); tag(c, s_, x, y, K(t, w(10, "gemelas")), ICE if n_ == "a" else LIME, 120 if n_ == "a" else -120, -150 if n_ == "a" else -120)
     chip(c, "NOV 2026: impulso con la gravedad de la Tierra", 90, 190, 34, CREAM, K(t, w(10, "noviembre"))); chip(c, "SEP 2027: llegada a Marte", 90, 270, 34, PEACH, K(t, w(10, "septiembre")))
 sc3(10, "espacio", lambda r: dict(shot="gemelas"), o)
 @sc2(11, "noche")
@@ -198,7 +200,7 @@ def dias(c, t):
     T(c, "A LA LUNA", 110, 660, 44, ICE, K(t, tl), font=FT); calendar(c, 110, 690, 3, 45, 60, prog(t, tl + .3, tl + 1.2), ICE); planet(c, 1500, 720, 110, "marte", t * .3); planet(c, 1250, 760, 60, "tierra", t * .3); T(c, "3 días, como en las misiones Apolo", 320, 735, 32, ICE, K(t, tl + 1), shadow=False)
 def o(c, t, A): card(c, 1400, 190, 440, 180, "densidad de los huesos", "−1 %", RED, K(t, w(15, "1") - .1), "por mes, sin ejercicio", 70); card(c, 1400, 400, 440, 180, "gimnasio obligatorio", "2 horas", LIME, K(t, w(16, "dos")), "por día", 66)
 sc3(15, "casa", lambda r: dict(shot="cabina", gym=r(w(15, "ejercicio"))), o)
-def o(c, t, A): cnt(c, [W / 2, 300, 150, 10000, "", " kg", "de comida que dura de 3 a 5 años", w(17, "10.000") - .4, 1.6, GOLD], t, 1 - K(t, S[18] - .3, .3)); x, y, v = A("ele"); tag(c, "≈ 2 ELEFANTES", x, y - 60, K(t, w(18, "elefantes")), LIME, -90, -150, 40); chip(c, "SUPERMERCADOS EN EL CAMINO: 0", W / 2, 180, 40, RED, K(t, w(18, "supermercado") - .5), "c", WH)
+def o(c, t, A): cnt(c, [W / 2, 300, 150, 10000, "", " kg", "de comida que dura de 3 a 5 años", w(17, "10.000") - .4, 1.6, GOLD], t, 1 - K(t, S[18] - .3, .3)); x, y, v = A("ele"); tag(c, "≈ 2 ELEFANTES", x, y + 30, K(t, w(18, "elefantes")), LIME, -90, -150, 40); chip(c, "SUPERMERCADOS EN EL CAMINO: 0", W / 2, 180, 40, RED, K(t, w(18, "supermercado") - .5), "c", WH)
 sc3(17, "objetos", lambda r: dict(shot="elefantes", ele=r(w(18, "dos") - 1)), o)
 @sc2(19, "espacio")
 def rayos(c, t):
@@ -216,7 +218,7 @@ def rayos(c, t):
     T(c, "6 meses de ida ≈ 33 tomografías", 880, 770, 34, GOLD, K(t, w(19, "tomografía") + 5), shadow=False); stamp(c, "GUARDATE ESTE DATO", 1280, 600, prog(t, w(20, "dato"), w(20, "dato") + .4), GOLD, 80)
 
 # ============================================================ 3 SIETE MINUTOS
-def o(c, t, A): stamp(c, "FRENAR", 620, 420, prog(t, w(21, "frenar"), w(21, "frenar") + .35), RED, 170)
+def o(c, t, A): stamp(c, "FRENAR", 620, 420, prog(t, w(21, "frenar") - .35, w(21, "frenar")), RED, 170)
 sc3(21, "espacio", lambda r: dict(shot="llega", dur=r(S[22] - .5)), o)
 def o(c, t, A):
     f = ease(prog(t, w(22, "cero") - 4.2, w(22, "cero") + .2)); cnt(c, [420, 350, 130, 19500, "", "", "km/h", w(22, "19.500") - .5, 1.0, GOLD if f < .5 else LIME, 0, (0, w(22, "cero") - 4, w(22, "cero") + .4)], t, 1)
@@ -229,7 +231,7 @@ def atm(c, t):
         for i in range(dens * 3): disc(c, x0 + (r.random() * 960 + 10 * math.sin(t * 2 + i)) % 960, (r.random() * 900 + 10 * math.cos(t * 2 + i)), 4.5, WH, .45)
         c.rectangle(x0, 880, 960, 200); c.set_source_rgb(*(GREEN if q == 0 else RUST2)); c.fill(); cx = x0 + 480
         tp = w(23, "paracaídas") - 1.6; u = t - S[23]; fire = K(t, w(23, "quemarte") - .6) * (1 - K(t, w(23, "quemarte") + 1.4)); kp = B(t, tp, .6)
-        y = 160 + 190 * prog(t, S[23], tp); v_ = (t - tp) if t > tp else 0; y += (42 if q == 0 else 250) * v_; yg = 800; crash = q == 1 and y > yg; y = min(y, yg)
+        y = 270 + 150 * prog(t, S[23], tp); v_ = (t - tp) if t > tp else 0; y += (42 if q == 0 else 250) * v_; yg = 800; crash = q == 1 and y > yg; y = min(y, yg)
         if kp > 0 and not crash:
             rad = 150 * kp; c.save(); c.translate(cx, y - 210); c.rotate(.05 * math.sin(t * 2 + q)); 
             for s in range(6): c.new_path(); c.move_to(0, -10); c.arc(0, 0, rad, math.pi + s * math.pi / 6, math.pi + (s + 1) * math.pi / 6); c.close_path(); c.set_source_rgb(*(RED if s % 2 else CREAM)); c.fill()
@@ -240,7 +242,7 @@ def atm(c, t):
         if crash: [disc(c, cx + 170 * math.cos(i), yg + 70 - 40 * abs(math.sin(i * 2)), 50, h(0xb9583a), .9) for i in range(12)]; stamp(c, "¡PUM!", cx, 520, prog(t, tp + 1.85, tp + 2.2), RED, 110)
         chip(c, nm, cx, 110, 46, col, 1, "c"); chip(c, "el aire frena" if q == 0 else "casi no hay aire", cx, 925, 34, LIME if q == 0 else RED, K(t, tp + 1), "c", INK if q == 0 else WH); c.restore()
     c.rectangle(955, 0, 10, 1080); c.set_source_rgb(*CREAM); c.fill()
-def o(c, t, A): x, y, v = A("robot"); tag(c, "EL RÉCORD: ≈ 1 TONELADA", x, y, K(t, w(24, "tonelada") - .5) * (1 - K(t, S[24] + 12)), GOLD, 80, -130, 38); x, y, v = A("carga"); chip(c, "CON GENTE: 20 A 100 TONELADAS", W / 2, 190, 50, RED, K(t, w(24, "veinte")), "c", WH)
+def o(c, t, A): x, y, v = A("robot"); tag(c, "EL RÉCORD: ≈ 1 TONELADA", x, y + 70, K(t, w(24, "tonelada") - .5) * (1 - K(t, S[24] + 12)), GOLD, 80, -130, 38); x, y, v = A("carga"); chip(c, "CON GENTE: 20 A 100 TONELADAS", W / 2, 190, 50, RED, K(t, w(24, "veinte")), "c", WH)
 sc3(24, "objetos", lambda r: dict(shot="pesos", b=r(w(24, "bajar") - .3)), o)
 def o(c, t, A): chip(c, "1 · CAER DE PANZA", 90, 200, 44, CREAM, K(t, w(25, "panza"))); chip(c, "2 · GIRAR", 90, 290, 44, GOLD, K(t, w(25, "girar"))); chip(c, "3 · ENCENDER MOTORES", 90, 380, 44, RED, K(t, w(25, "encender")), "l", WH)
 sc3(25, "base", lambda r: dict(shot="aterriza", gira=r(w(25, "girar") - .3), llega=r(w(25, "girar") - .3) + 4), o)
@@ -261,12 +263,12 @@ def senal(c, t):
     if t > ta:
         x = 1450 - 1020 * u
         for j in range(5): c.new_path(); c.arc(x + j * 34 * (1 if u < 1 else 0), 470, 24 + j * 6, math.pi - .8, math.pi + .8); c.set_source_rgba(*LIME, (1 - j * .17) * (1 - prog(t, w(27, "ellos") + .3, w(27, "ellos") + .8))); c.set_line_width(8); c.stroke()
-    big(c, "SEÑAL: VARIOS MINUTOS", 950, 330, 60, LIME, prog(t, ta, ta + .5)); chip(c, "✕ sin torre", 820, 620, 36, RED, K(t, w(27, "torre")), "c", WH); chip(c, "✕ sin pista", 1080, 620, 36, RED, K(t, w(27, "pista")), "c", WH); y = 120 + 190 * ease(prog(t, ta, w(27, "ya"))); ship(c, 1640, y, 120, 0, 1 - prog(t, w(27, "ya"), w(27, "ya") + .3), t)
+    big(c, "SEÑAL: VARIOS MINUTOS", 950, 330, 60, LIME, prog(t, ta, ta + .5)); chip(c, "SIN TORRE", 820, 620, 36, RED, K(t, w(27, "torre")), "c", WH); chip(c, "SIN PISTA", 1080, 620, 36, RED, K(t, w(27, "pista")), "c", WH); y = 190 + 130 * ease(prog(t, ta, w(27, "ya"))); ship(c, 1640, y, 120, 0, 1 - prog(t, w(27, "ya"), w(27, "ya") + .3), t)
     bubble(c, 330, 170, "¡Empezó a bajar!", K(t, w(27, "bajar"), .4), CREAM, size=40); k = prog(t, w(27, "aterrizaste") - .2, w(27, "aterrizaste") + .2); stamp(c, "YA ATERRIZASTE…", 1100, 800, k * (1 - prog(t, w(27, "no") + .0, w(27, "no") + .05)) if t < E(27) - .7 else 0, LIME, 72); stamp(c, "…O NO", 1100, 800, prog(t, E(27) - .7, E(27) - .35), RED, 100)
 
 # ============================================================ 4 EL PRIMER PASO
 def o(c, t, A):
-    k = 1 - K(t, w(29, "saltás") + 4); card(c, 1400, 180, 440, 170, "gravedad de Marte", "38 %", GOLD, K(t, w(29, "38") - .2), "de la de la Tierra", 72); kb = K(t, w(29, "70") - .3); f = ease(prog(t, w(29, "acá", 1) - .2, w(29, "27") + .2))
+    k = 1 - K(t, w(29, "saltás") + 4); card(c, 1400, 180, 440, 170, "gravedad de Marte", "38 %", GOLD, K(t, w(29, "38") - .2), "de la terrestre", 72); kb = K(t, w(29, "70") - .3); f = ease(prog(t, w(29, "acá", 1) - .2, w(29, "27") + .2))
     if kb > 0: card(c, 1400, 370, 440, 190, "la balanza marcaría", f"{70 - 43 * f:.0f} kg", ICE if f < .5 else LIME, kb, "antes: 70 kg en tu casa", 78)
     chip(c, "SALTO: MÁS DEL DOBLE", 1400, 620, 38, LIME, K(t, w(29, "doble") - .6))
 sc3(28, "suelo", lambda r: dict(shot="paseo", jump=r(w(29, "impulso") - .6)), o)
@@ -333,9 +335,9 @@ def co2(c, t):
 def o(c, t, A):
     chip(c, "MOXIE: un poco más grande que una tostadora", 90, 190, 38, GOLD, K(t, w(38, "tostadora")) * (1 - K(t, S[39] - .2)))
     for n_, s_, t0, col, dy in (("filtro", "1 · filtra el polvo", w(39, "aspira"), CREAM, -230), ("comp", "2 · comprime", w(39, "comprime"), ICE, 240), ("celda", "800 °C", w(39, "800"), RED, -260), ("oxi", "OXÍGENO", w(39, "oxígeno"), LIME, -160), ("desc", "gas que se descarta", w(39, "descarta") - .4, STEEL, 170)): x, y, v = A(n_); tag(c, s_, x, y, K(t, t0), col, 60, dy, 36)
-    chip(c, "3 · la electricidad separa las moléculas", 90, 190, 38, GOLD, K(t, w(39, "electricidad")))
+    chip(c, "3 · la electricidad separa las moléculas", 90, 800, 38, GOLD, K(t, w(39, "electricidad")))
 sc3(38, "moxie", lambda r: dict(abre=r(S[39] - .4), uno=r(w(39, "Uno")), dos=r(w(39, "Dos")), tres=r(w(39, "Tres"))), o)
-def o(c, t, A): k = 1 - K(t, S[41] - .2); cnt(c, [1480, 340, 170, 122, "", " g", "de oxígeno en 16 pruebas", w(40, "122") - .4, 1.2, GOLD], t, k); chip(c, "= un perro chico, 10 horas", 1480, 520, 40, LIME, K(t, w(40, "perro")) * k, "c"); big(c, "¡EN OTRO PLANETA!", 1330, 330, 86, LIME, prog(t, w(41, "otro") - .1, w(41, "otro") + .4))
+def o(c, t, A): k = 1 - K(t, S[41] - .2); cnt(c, [1480, 340, 170, 122, "", " g", "de oxígeno en 16 pruebas", w(40, "122") - .4, 1.2, GOLD], t, k); chip(c, "= un perro chico, 10 horas", 1480, 520, 40, LIME, K(t, w(40, "perro")) * k, "c"); big(c, "¡EN OTRO PLANETA!", 1330, 330, 86, LIME, prog(t, w(41, "vez"), w(41, "vez") + .5))
 sc3(40, "objetos", lambda r: dict(shot="perro"), o)
 def o(c, t, A): k = 1 - K(t, S[43] - .2); x, y, v = A("uno"); tag(c, "RESPIRAR: ≈ 1 tonelada", x, y, K(t, w(42, "tonelada")) * k, ICE, -60, -200, 38); x, y, v = A("muchos"); tag(c, "VOLVER: ≈ 25 toneladas", x, y, K(t, w(42, "veinticinco")) * k, RED, -120, -240, 42); chip(c, "PRIMERO LA FÁBRICA, DESPUÉS LA GENTE", W / 2, 190, 42, LIME, K(t, w(43, "antes")), "c"); chip(c, "TANQUE LLENO ANTES DE QUE LLEGUES", W / 2, 280, 38, CREAM, K(t, w(43, "tanque")), "c")
 sc3(42, "objetos", lambda r: dict(shot="tanques", b=r(w(42, "veinticinco") - .4), c=r(w(43, "árboles") - 1.2)), o)
@@ -365,7 +367,7 @@ sc3(57, "casa", lambda r: dict(shot="chapea", platos=r(S[59] - .3)), o)
 
 # ============================================================ 8 UN MARTES CUALQUIERA
 def hora(c, s_, k): rr(c, 90, 150, 330, 120, 18, INK, .85 * k, CREAM, 5); T(c, s_, 255, 240, 84, LIME, k, anchor="c", font=MONO, shadow=False)
-def o(c, t, A): hora(c, "07:00", K(t, w(60, "alarma") - .2)); x, y, v = A("cocina"); chip(c, "MARTES", 90, 320, 44, GOLD, K(t, w(60, "martes"))); chip(c, "CAFÉ", 260, 320, 44, CREAM, K(t, w(60, "Café")))
+def o(c, t, A): hora(c, "07:00", K(t, w(60, "alarma") - .2)); x, y, v = A("cocina"); chip(c, "MARTES", 90, 320, 44, GOLD, K(t, w(60, "martes"))); chip(c, "CAFÉ", 340, 320, 44, CREAM, K(t, w(60, "Café")))
 sc3(60, "casa", lambda r: dict(shot="dia", times=[0, 99, 99, 99], cam=[[0, [6.6, 3.6, 4.2], [3.4, 1.2, -2.6], 46], [14, [3.4, 2.6, 0.9], [2.7, 1.35, -3.6], 44]]), o)
 @sc2(61, "hielo")
 def ciclo(c, t):
@@ -382,7 +384,7 @@ sc3(65, "casa", lambda r: dict(shot="dia", cam=[[0, [2.2, 2.6, 6.6], [5.2, 1.2, 
 
 # ============================================================ 9 COMER
 def o(c, t, A): [(lambda p: tag(c, s_, p[0], p[1], K(t, w(67, q)), col, dx, -190, 40))(A(n_)) for n_, s_, q, col, dx in (("tomate", "TOMATES", "tomates", RED, -90), ("quinoa", "QUINOA", "quinoa", GOLD, 70), ("rucula", "RÚCULA", "rúcula", LIME, -80), ("berro", "BERRO", "berro", GREEN, 80))]; chip(c, "10 cultivos en suelo que imita al de Marte", 90, 190, 36, CREAM, K(t, w(67, "diez")))
-sc3(66, "huerta", lambda r: dict(shot="huerta", dentro=r(S[67])), o)
+sc3(66, "huerta", lambda r: dict(shot="huerta", dentro=r(S[67]), cam=[[0, [-9, 4.6, 14], [-2, 1.4, 0], 46], [r(S[67]) - 1, [-12, 2.8, 5], [-4, 1.6, -1], 50], [r(w(67, "tomates")) - 2, [-7.8, 2.4, 2.2], [-4.6, 1.5, -2.4], 56], [r(w(67, "berro")) + 1, [0.6, 2.4, 3.0], [2.6, 1.4, -2.4], 60], [r(w(67, "berro")) + 6, [2.4, 2.4, 2.4], [4, 1.4, -2.4], 58]]), o)
 def o(c, t, A): k = 1 - K(t, S[69] - .2); stamp(c, "FRACASÓ", 560, 330, prog(t, w(68, "fracasaron"), w(68, "fracasaron") + .35) * (1 if t < S[69] - .2 else 0), RED, 110); x, y, v = A("veneno"); tag(c, "PERCLORATOS", x, y, K(t, w(69, "percloratos")), LIME, 130, -230, 46); chip(c, "OPCIÓN A: lavar la tierra", 1000, 190, 38, ICE, K(t, w(69, "lavar"))); chip(c, "OPCIÓN B: cultivar en agua", 1000, 275, 38, ICE, K(t, w(69, "agua")))
 sc3(68, "huerta", lambda r: dict(shot="papa", veneno=r(w(69, "veneno") - .3)), o)
 def o(c, t, A): card(c, 1400, 180, 440, 180, "energía del Sol que llega", "43 %", GOLD, K(t, w(70, "43") - .2), "de la que recibe la Tierra", 76); [chip(c, s_, 110 + j * 230, 200, 42, col, K(t, w(71, s_)) * (1 - K(t, w(71, "electricidad") - .2)), "l") for j, (s_, col) in enumerate((("Luces", GOLD), ("aire", CREAM), ("calor", RED), ("agua", ICE)))]; big(c, "TODO NECESITA ELECTRICIDAD", 720, 250, 70, GOLD, prog(t, w(71, "electricidad"), w(71, "electricidad") + .4))
@@ -394,7 +396,7 @@ sc3(72, "base", lambda r: dict(shot="tormenta", tormenta=r(w(73, "entero") - .2)
 def o(c, t, A):
     f = 1 - .98 * ease(prog(t, w(75, "oscureció") - .5, w(75, "cargar") + .3)); col = LIME if f > .5 else GOLD if f > .22 else RED; x, y = 1480, 200; rr(c, x, y, 300, 130, 18, INK, .85, CREAM, 8); rr(c, x + 304, y + 40, 18, 50, 5, CREAM); rr(c, x + 14, y + 14, max(8, 272 * f), 102, 10, col); T(c, f"{100 * f:.0f} %", x + 150, y + 185, 46, col, 1, anchor="c", font=FT); chip(c, "OPPORTUNITY", 90, 190, 48, GOLD, K(t, w(75, "Opportunity"))); chip(c, "último contacto: 10 de junio de 2018", 90, 280, 38, CREAM, K(t, w(75, "último")))
 sc3(75, "robot", lambda r: dict(shot="oppy", tormenta=r(w(75, "tormenta") - 1.5), apaga=r(w(75, "cargar") + .5)), o)
-def o(c, t, A): k = 1 - K(t, S[77] - .2); x, y, v = A("reactor"); tag(c, "REACTOR NUCLEAR", x, y, K(t, w(76, "reactor")) * k, LIME, 120, -200, 44); chip(c, "DE NOCHE", 90, 200, 44, ICE, K(t, w(76, "noche")) * k); chip(c, "CON TORMENTA", 90, 290, 44, PEACH, K(t, w(76, "tormenta")) * k); card(c, 110, 180, 460, 170, "2 personas, visita corta", "≥ 10 kW", ICE, K(t, w(77, "diez")), "", 70); card(c, 110, 370, 460, 170, "vivir y hacer combustible", "CIENTOS de kW", GOLD, K(t, w(77, "cientos") - .2), "", 50); chip(c, "PANELES para los días lindos", 1010, 200, 38, GOLD, K(t, w(77, "paneles"))); chip(c, "ÁTOMOS para los días feos", 1010, 285, 38, LIME, K(t, w(77, "Átomos")))
+def o(c, t, A): k = 1 - K(t, S[77] - .2); x, y, v = A("reactor"); tag(c, "REACTOR NUCLEAR", x, y + 60, K(t, w(76, "reactor")) * k, LIME, 120, -200, 44); chip(c, "DE NOCHE", 90, 200, 44, ICE, K(t, w(76, "noche")) * k); chip(c, "CON TORMENTA", 90, 290, 44, PEACH, K(t, w(76, "tormenta")) * k); card(c, 110, 180, 460, 170, "2 personas, visita corta", "≥ 10 kW", ICE, K(t, w(77, "diez")), "", 70); card(c, 110, 370, 460, 170, "vivir y hacer combustible", "CIENTOS de kW", GOLD, K(t, w(77, "cientos") - .2), "", 50); chip(c, "PANELES para los días lindos", 1010, 200, 38, GOLD, K(t, w(77, "paneles"))); chip(c, "ÁTOMOS para los días feos", 1010, 285, 38, LIME, K(t, w(77, "Átomos")))
 sc3(76, "base", lambda r: dict(shot="reactor", noche=r(w(76, "noche") - .8), tormenta=r(w(76, "tormenta") - .6)), o)
 
 # ============================================================ 11 TU CUERPO
@@ -413,7 +415,7 @@ def o(c, t, A): x, y, v = A("rueda"); tag(c, "gravedad 1/3", x, y, K(t, w(81, "t
 sc3(81, "objetos", lambda r: dict(shot="ratones", b=r(w(81, "mantuvieron") - 1)), o)
 @sc2(82, "oxido")
 def crecer(c, t):
-    ks = [(330, 170, GOLD, S[82]), (640, 290, LIME, w(82, "chico") - .5), (980, 420, ICE, w(82, "crece") - .2), (1370, 560, PEACH, w(82, "crece") + .5)]
+    ks = [(330, 170, GOLD, S[82]), (640, 290, LIME, w(82, "chico") - .5), (980, 420, ICE, w(82, "crece") - .2), (1370, 500, PEACH, w(82, "crece") + .5)]
     for j, (x, s, col, t0) in enumerate(ks):
         q = B(t, t0, .7)
         if q > 0:
@@ -438,7 +440,7 @@ def conj(c, t):
     chip(c, "CADA ~2 AÑOS, EL SOL TAPA LA SEÑAL", W / 2, 760, 42, CREAM, K(t, w(84, "comunicación") - .6), "c"); stamp(c, "SIN SEÑAL", 1340, 340, prog(t, w(84, "solo") - .2, w(84, "solo") + .15), RED, 96)
 @sc2(85, "noche")
 def muela(c, t):
-    k = B(t, S[85], .7); x, y = 520, 480; th = 1 + .06 * math.sin(t * 9); c.save(); c.translate(x, y); c.scale(k * th, k * th); glow(c, 0, 0, 60, 360, RED, .35 + .25 * math.sin(t * 9)); c.new_path(); c.move_to(-150, -60); c.curve_to(-160, -190, -50, -190, 0, -140); c.curve_to(50, -190, 160, -190, 150, -60); c.curve_to(145, 30, 110, 60, 95, 190); c.curve_to(85, 240, 40, 240, 35, 180); c.curve_to(25, 90, -25, 90, -35, 180); c.curve_to(-40, 240, -85, 240, -95, 190); c.curve_to(-110, 60, -145, 30, -150, -60); c.close_path(); c.set_source_rgb(*WH); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(10); c.stroke(); disc(c, 60, -70, 26, h(0x5a4038)); [disc(c, s * 45 - 10, -10, 9, INK) for s in (-1, 1)]; c.new_path(); c.arc(-10, 45, 24, math.pi + .3, PI2 - .3); c.set_source_rgb(*INK); c.set_line_width(8); c.stroke(); c.restore()
+    k = max(.01, B(t, S[85], .7)); x, y = 520, 480; th = 1 + .06 * math.sin(t * 9); c.save(); c.translate(x, y); c.scale(k * th, k * th); glow(c, 0, 0, 60, 360, RED, .35 + .25 * math.sin(t * 9)); c.new_path(); c.move_to(-150, -60); c.curve_to(-160, -190, -50, -190, 0, -140); c.curve_to(50, -190, 160, -190, 150, -60); c.curve_to(145, 30, 110, 60, 95, 190); c.curve_to(85, 240, 40, 240, 35, 180); c.curve_to(25, 90, -25, 90, -35, 180); c.curve_to(-40, 240, -85, 240, -95, 190); c.curve_to(-110, 60, -145, 30, -150, -60); c.close_path(); c.set_source_rgb(*WH); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(10); c.stroke(); disc(c, 60, -70, 26, h(0x5a4038)); [disc(c, s * 45 - 10, -10, 9, INK) for s in (-1, 1)]; c.new_path(); c.arc(-10, 45, 24, math.pi + .3, PI2 - .3); c.set_source_rgb(*INK); c.set_line_width(8); c.stroke(); c.restore()
     kk = B(t, w(85, "dentista") - .3, .6)
     if kk > 0: c.save(); paper(c, 960, 230, 780, 480, min(1.05, kk), .03); T(c, "PRÓXIMO TURNO", 50, 90, 50, RUST, 1, font=FT, shadow=False); T(c, "Dentista más cercano: Tierra", 50, 170, 38, INK, 1, shadow=False); T(c, "Viaje: varios meses", 50, 240, 38, INK, K(t, w(85, "meses") - .2), shadow=False); T(c, "Si la ventana está:", 50, 330, 38, INK, K(t, w(85, "ventana") - .2), shadow=False); stamp(c, "CERRADA", 480, 400, prog(t, w(85, "abierta") + .1, w(85, "abierta") + .45), RED, 70, -.05); c.restore()
 
@@ -464,7 +466,7 @@ def claus(c, t):
         if 150 < y < 760 and not 3 <= i <= 11: rr(c, 50, y, 500 + 300 * r.random(), 12, 6, h(0xc9b5aa))
         elif not 3 <= i <= 11: r.random()
     rr(c, 34, yy + 96, 832, 290, 14, GOLD, .55 * K(t, w(88, "curiosa"))); [T(c, s_, 60, yy + 165 + j * 62, 42, INK, K(t, t0), font=FT, shadow=False) for j, (s_, t0) in enumerate((("Marte es un planeta libre.", w(88, "libre") - .5), ("Ningún gobierno de la Tierra", w(88, "gobierno") - .3), ("tiene autoridad ahí.", w(88, "autoridad") - .3)))]; T(c, "(resumen de la cláusula)", 60, yy + 365, 24, h(0x7a5a58), K(t, w(88, "autoridad")), shadow=False); c.restore()
-    person(c, 1510, 880, 480, h(0x3a3b55), hair=h(0xc9c9cf), t=t, ar=1.1 + .2 * math.sin(t * 3), ar2=1.2, pants=h(0x23242c)); bubble(c, 1420, 170, "Una empresa no puede inventar su propia ley", K(t, w(89, "empresa") - .2, .4), CREAM, True, 40, 560) if t > S[89] else None; T(c, "DERECHO ESPACIAL", 1510, 925, 30, GOLD, K(t, S[89]), anchor="c", font=FT)
+    person(c, 1510, 880, 480, h(0x3a3b55), hair=h(0xc9c9cf), t=t, ar=1.1 + .2 * math.sin(t * 3), ar2=1.2, pants=h(0x23242c)); bubble(c, 1600, 130, "Una empresa no puede inventar su propia ley", K(t, w(89, "empresa") - .2, .4), CREAM, True, 38, 440) if t > S[89] else None; T(c, "DERECHO ESPACIAL", 1510, 925, 30, GOLD, K(t, S[89]), anchor="c", font=FT)
     k = K(t, w(89, "atada") - .2); pts = [(1620, 610), (1700, 560 + 10 * math.sin(t * 2)), (1790, 480)]; (line(c, pts, STEEL, 10, k, [16, 14]), ship(c, 1800, 360 + 10 * math.sin(t * 2), 230, .1, .6, t, k)) if k > 0 else None
 @sc2(90, "espacio")
 def carrera(c, t):
@@ -486,7 +488,7 @@ sc3(97, "espacio", lambda r: dict(shot="terra", falla=r(w(97, "no") - .2)), o)
 @sc2(98, "hielo")
 def planb(c, t):
     for q, (x0, nm, col) in enumerate(((0, "ANTÁRTIDA", ICE), (960, "MARTE", PEACH))):
-        c.save(); c.rectangle(x0, 0, 960, H); c.clip(); g = cairo.LinearGradient(0, 0, 0, H); a, b_ = ((h(0x16304f), h(0xa9d8f2)) if q == 0 else (h(0x3a1d2c), h(0xe09a70))); g.add_color_stop_rgb(0, *a); g.add_color_stop_rgb(1, *b_); c.set_source(g); c.paint(); poly(c, [(x0, 1080), (x0, 850), (x0 + 250, 800), (x0 + 520, 860), (x0 + 760, 810), (x0 + 960, 860), (x0 + 960, 1080)], WH if q == 0 else RUST2); k = K(t, w(98, "Antártida") - .3 if q == 0 else w(98, "lado")); T(c, nm, x0 + 480, 180, 70, col, k, anchor="c", font=FT)
+        c.save(); c.rectangle(x0, 0, 960, H); c.clip(); g = cairo.LinearGradient(0, 0, 0, H); a, b_ = ((h(0x16304f), h(0xa9d8f2)) if q == 0 else (h(0x3a1d2c), h(0xe09a70))); g.add_color_stop_rgb(0, *a); g.add_color_stop_rgb(1, *b_); c.set_source(g); c.paint(); poly(c, [(x0, 1080), (x0, 850), (x0 + 250, 800), (x0 + 520, 860), (x0 + 760, 810), (x0 + 960, 860), (x0 + 960, 1080)], WH if q == 0 else RUST2); k = K(t, S[98]); T(c, nm, x0 + 480, 180, 70, col, k, anchor="c", font=FT)
         if q == 0:
             px, py = 300, 850; w_ = .08 * math.sin(t * 5); c.save(); c.translate(px, py); c.rotate(w_); c.scale(1.5, 1.5); disc(c, 0, -70, 74, INK); c.save(); c.scale(.75, 1.15); disc(c, 0, -62, 66, WH); c.restore(); disc(c, 0, -165, 46, INK); [disc(c, s * 15, -170, 12, WH) for s in (-1, 1)]; [disc(c, s * 15, -170, 6, INK) for s in (-1, 1)]; poly(c, [(-12, -152), (12, -152), (0, -134)], GOLD); [poly(c, [(s * 10, 2), (s * 52, 2), (s * 30, -12)], GOLD) for s in (-1, 1)]; [line(c, [(s * 66, -105), (s * (92 + 14 * math.sin(t * 9)), -50)], INK, 22) for s in (-1, 1)]; c.restore()
         else: astro(c, 1260, 870, 360, t, GOLD, al2=.2)
@@ -508,20 +510,20 @@ def fechas(c, t):
         if u < 1: ship(c, *p, 90, math.pi / 2 - .6 + 1.2 * u if up else math.pi / 2 + .6 - 1.2 * u, 1, t)
         else: disc(c, xb, y, 18, col)
         chip(c, s_, (xa + xb) / 2, y + hh * 1.13, 34, col, K(t, t0 + .7), "c", INK if col != RED else WH)
-    salto(2016, 2025, w(100, "2025") - .9, GOLD, "2016: “tripulación lista en 2025”", True, 20); salto(2025.4, 2026.95, w(100, "2026") - 1.5, RED, "2025: “50 % para 2026”", False, -70); salto(2026.95, 2032.2, w(101, "cinco") - .6, LIME, "dic 2026: “5 o 6 años”, sin gente", True, -50)
+    salto(2016, 2025, w(100, "2025") - .9, GOLD, "en 2016: tripulación lista en 2025", True, 20); salto(2025.4, 2026.95, w(100, "2026") - 1.5, RED, "en 2025: 50 % para fines de 2026", False, -20); salto(2026.95, 2032.2, w(101, "cinco") - .6, LIME, "dic 2026: en 5 o 6 años, sin gente", True, -50)
     k = K(t, w(100, "Luna") - .2)
-    if k > 0: card(c, 150, 720, 470, 150, "feb 2026 · prioridad: la Luna", "< 10 años", ICE, k, "", 60); card(c, 650, 720, 470, 150, "contra Marte", "> 20 años", RUST, K(t, w(100, "veinte") - .2), "", 60)
-    xh = x(2026.95); kk = K(t, S[101]); chip(c, "HOY", xh, y + 108, 34, CREAM, kk, "c")
-def o(c, t, A): x, y, v = A("cisterna"); tag(c, "cisterna", x, y, K(t, w(102, "combustible")), ICE, 100, -140, 38); x, y, v = A("tuya"); tag(c, "tu nave", x, y, K(t, w(102, "combustible") + .4), GOLD, -110, -140, 38); cnt(c, [1500, 800, 130, 10, "≈ ", "", "recargas para un solo viaje", w(102, "diez") - .4, .9, GOLD], t, 1); chip(c, "✓ llegó a la órbita · sep 2026", 90, 190, 38, LIME, K(t, w(102, "órbita"))); chip(c, "✕ falta: pasar combustible", 90, 275, 38, RED, K(t, w(102, "demostrar")), "l", WH)
+    if k > 0: card(c, 60, 720, 400, 150, "feb 2026 · prioridad: la Luna", "< 10 años", ICE, k, "", 60); card(c, 480, 720, 400, 150, "contra Marte", "> 20 años", RUST, K(t, w(100, "veinte") - .2), "", 60)
+    xh = x(2026.95); kk = K(t, S[101]); chip(c, "HOY", xh + 80, y + 112, 34, CREAM, kk, "c")
+def o(c, t, A): x, y, v = A("cisterna"); tag(c, "cisterna", x, y, K(t, w(102, "pasar")) * (1 - K(t, w(102, "solo"))), ICE, 100, -140, 38); x, y, v = A("tuya"); tag(c, "tu nave", x, y, K(t, w(102, "pasar") + .4) * (1 - K(t, w(102, "solo"))), GOLD, -110, -140, 38); cnt(c, [1500, 800, 130, 10, "≈ ", "", "recargas para un solo viaje", w(102, "diez") - .4, .9, GOLD], t, 1); chip(c, "YA: llegó a la órbita (sep 2026)", 90, 650, 38, LIME, K(t, w(102, "órbita"))); chip(c, "FALTA: pasar combustible", 90, 735, 38, RED, K(t, w(102, "demostrar")), "l", WH)
 sc3(102, "espacio", lambda r: dict(shot="recarga", join=r(w(102, "pasar"))), o)
 @sc2(103, "noche")
 def miradas(c, t):
     e = .05 * math.sin(t * .9) + (-.11 * K(t, w(103, "vale"), .8) * (1 - K(t, S[104], .8)) + .11 * K(t, S[104] + .4, .8) * (1 - K(t, E(104) - .5, .8))); cx, cy = 960, 300; line(c, [(cx, cy), (cx, 860)], STEEL, 18); poly(c, [(cx - 150, 880), (cx + 150, 880), (cx + 60, 840), (cx - 60, 840)], STEEL)
     for s, t0, hd, col, it in ((-1, w(103, "Unos"), "VALE LA PENA", LIME, (("Una segunda casa para la humanidad", w(103, "segunda")), ("Inventos útiles para la Tierra", w(103, "inventan")))), (1, S[104], "ES DEMASIADO", RED, (("Muy caro y peligroso", w(104, "caro")), ("Los robots pueden investigar", w(104, "robots")), ("Esa plata hace falta acá", w(104, "plata"))))):
-        px, py = cx + s * 520 * math.cos(e), cy + s * 520 * math.sin(e); k = K(t, t0 - .3); w_ = 720; [line(c, [(px, py), (px + q * 250, py + 110)], STEEL, 5) for q in (-1, 1)]; rr(c, px - w_ / 2, py + 105, w_, 380, 26, h(0x24152a), .95, col, 6); T(c, hd, px, py + 185, 56, col, k, anchor="c", font=FT)
-        for j, (s_, tt) in enumerate(it): kk = K(t, tt - .2); rr(c, px - w_ / 2 + 36, py + 237 + j * 76, 20, 20, 4, col, kk); T(c, s_, px - w_ / 2 + 74, py + 262 + j * 76, 38, WH, kk, shadow=False)
+        px, py = cx + s * 520 * math.cos(e), cy + s * 520 * math.sin(e); k = K(t, t0 - .3); w_ = 780; [line(c, [(px, py), (px + q * 250, py + 110)], STEEL, 5) for q in (-1, 1)]; rr(c, px - w_ / 2, py + 105, w_, 380, 26, h(0x24152a), .95, col, 6); T(c, hd, px, py + 185, 56, col, k, anchor="c", font=FT)
+        for j, (s_, tt) in enumerate(it): kk = K(t, tt - .2); rr(c, px - w_ / 2 + 36, py + 237 + j * 76, 20, 20, 4, col, kk); T(c, s_, px - w_ / 2 + 74, py + 262 + j * 76, 37, WH, kk, shadow=False)
     line(c, [(cx - 520 * math.cos(e), cy - 520 * math.sin(e)), (cx + 520 * math.cos(e), cy + 520 * math.sin(e))], GOLD, 18); disc(c, cx, cy, 26, GOLD)
-def o(c, t, A): k = 1 - K(t, S[106] - .2); cnt(c, [1500, 330, 170, 45, "", " km", "en 5 años y medio", w(105, "45") - .5, 1.0, GOLD], t, k); chip(c, "RÉCORD EN OTRO MUNDO", 90, 190, 44, LIME, K(t, w(105, "más")) * k); chip(c, "MARS ODYSSEY: 25 años en órbita (2001–2026)", 90, 190, 40, GOLD, K(t, w(106, "Odyssey")))
+def o(c, t, A): k = 1 - K(t, S[106] - .2); cnt(c, [430, 400, 160, 45, "", " km", "en 5 años y medio", w(105, "45") - .5, 1.0, GOLD], t, k); chip(c, "RÉCORD EN OTRO MUNDO", 90, 190, 44, LIME, K(t, w(105, "más")) * k); chip(c, "MARS ODYSSEY: 25 años en órbita (2001–2026)", 90, 190, 40, GOLD, K(t, w(106, "Odyssey")))
 sc3(105, "robot", lambda r: dict(shot="percy", dur=r(S[106]), lejos=r(S[106] - .2)), o)
 
 # ============================================================ CIERRE
@@ -531,10 +533,10 @@ def recap(c, t):
     for j, (a, b_, col, t0, ic) in enumerate((("ES POSIBLE…", "en el papel. Casi todo se probó en chiquito.", LIME, w(108, "Uno"), 0), ("EL LÍMITE SOS VOS", "radiación, gravedad y distancia.", GOLD, w(109, "Dos"), 1), ("PRIMERO, ROBOTS", "para las personas, nadie tiene fecha firme.", ICE, w(110, "tres"), 2))):
         q = B(t, t0 - .2, .7)
         if q <= 0: continue
-        c.save(); paper(c, 150 + j * 70, 210 + j * 222 + (1 - q) * 300, 1250, 196, 1, -.012 + .012 * j + .02 * (1 - q)); rr(c, 0, 0, 170, 196, 14, col); T(c, str(j + 1), 85, 142, 130, INK, 1, anchor="c", font=FT, shadow=False); T(c, a, 205, 86, 54, INK, 1, font=FT, shadow=False); T(c, b_, 205, 146, 38, h(0x5c3a3a), 1, shadow=False); c.restore(); x = 1600; y = 400 + j * 215
-        if ic == 0: planet(c, x, y - 70, 85 * q, "marte", t * .3)
-        elif ic == 1: astro(c, x, y + 50, 250 * q, t, GOLD)
-        else: ship(c, x, y - 40, 230 * q, .2 + .05 * math.sin(t * 2), 1, t)
+        c.save(); paper(c, 150 + j * 70, 210 + j * 222 + (1 - q) * 300, 1230, 196, 1, -.012 + .012 * j + .02 * (1 - q)); rr(c, 0, 0, 170, 196, 14, col); T(c, str(j + 1), 85, 142, 130, INK, 1, anchor="c", font=FT, shadow=False); T(c, a, 205, 86, 54, INK, 1, font=FT, shadow=False); T(c, b_, 205, 146, 38, h(0x5c3a3a), 1, shadow=False); c.restore(); x = 1520 + 70 * j + 60; y = 380 + j * 222
+        if ic == 0: planet(c, x, y - 70, 80 * q, "marte", t * .3)
+        elif ic == 1: astro(c, x, y + 30, 205 * q, t, GOLD)
+        else: ship(c, x, y - 70, 190 * q, .2 + .05 * math.sin(t * 2), 1, t)
 def o(c, t, A):
     k = B(t, w(111, "Subís") - .2, .5); u = t - w(111, "Subís"); f = 1 + .05 * math.sin(t * 5); k2 = B(t, w(111, "quedás") - .2, .5); stamp(c, "SOLO IDA", 1440, 330, prog(t, w(111, "vuelvas") - .2, w(111, "vuelvas") + .2), RED, 100)
     for x, s_, col, q in ((1260, "SUBO", LIME, k), (1640, "ME QUEDO", ICE, k2)):
@@ -569,3 +571,7 @@ if __name__ == "__main__":
         styles = ["cinematic", "synthwave", "lofi", "electro", "cinematic", "lofi", "synthwave", "afro", "lofi", "afro", "trap", "cinematic", "electro", "synthwave", "electro", "cinematic"]
         gq.mix_audio(V.tl, os.path.join(HERE, "aud"), os.path.join(HERE, "mix.wav"), sfx=sfx, seed=SEED, style="cinematic", section_styles=styles, chapter_starts=[S[i] - (V.lead - .15 if i else 0) for i in V.chap]); gq.assemble(files, os.path.join(HERE, "mix.wav"), OUT); print("MB", gq.fit_size(OUT, 95, two_pass=True, preset="slow", abr=112))
         cs = [f"{int((0 if n == 0 else S[i] - 2) // 60):d}:{int((0 if n == 0 else S[i] - 2) % 60):02d} {G[i][1]}" for n, i in enumerate(V.chap)]; json.dump(cs, open(os.path.join(HERE, "chapters.json"), "w"), ensure_ascii=False, indent=0); print("\n".join(cs))
+    elif mode == "trans":  # hoja de transiciones de capítulo: trans salida.jpg a b
+        ts = [f"{S[i] - V.lead + .15 + d:.2f}" for i in V.chap[1:][int(sys.argv[3]):int(sys.argv[4])] for d in (-.25, -.05, .2, 1.0, 1.95)]
+        sys.argv = [sys.argv[0], "sheet", sys.argv[2]] + ts; V.jobs(JF + ".s", [float(x) for x in ts]); V.render3d(JF + ".s")
+        ims = [cv2.resize(V.frame(float(x))[..., :3], (512, 288), interpolation=cv2.INTER_AREA) for x in ts]; cv2.imwrite(sys.argv[2], np.vstack([np.hstack(ims[i:i + 5]) for i in range(0, len(ims), 5)]))

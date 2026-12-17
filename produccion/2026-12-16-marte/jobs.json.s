@@ -1,0 +1,1 @@
+[{"name": "76 marte_base reactor", "dir": "/tmp/gq3d_cache/v3_076_marte_base_45afde1af5a7", "model": "marte_base", "params": {"shot": "reactor", "noche": 9.287, "tormenta": 10.985, "off": 0}, "W": 1280, "H": 720, "frames": [156, 364, 573, 781]}]

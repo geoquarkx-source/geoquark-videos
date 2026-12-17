@@ -21,8 +21,9 @@ def txt(ctx, s, x, y, size, col, a=1.0, anchor="l", font=FB, shadow=True, spacin
     if spacing:
         ws = [ctx.text_extents(ch)[4] + spacing for ch in s]; tw = sum(ws) - spacing
     else: tw = ctx.text_extents(s)[4]
+    if a <= 0.004: return tw
     x0 = x - tw / 2 if anchor == "c" else (x if anchor == "l" else x - tw)
-    for pas in ((1, 0, 0, 0.5 * a), (0, *col, a)) if shadow else ((0, *col, a),):
+    for pas in ((1, 0, 0, 0, 0.45 * a), (0, *col, a)) if shadow else ((0, *col, a),):
         sh = pas[0]; ctx.set_source_rgba(*pas[1:])
         if spacing:
             xx = x0

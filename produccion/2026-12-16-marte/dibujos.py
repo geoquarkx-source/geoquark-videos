@@ -95,7 +95,7 @@ def board(c, x, y, rows, t):
             s_ = s_.ljust(n)
             for i in range(n):
                 tt = t - t0 - .05 * ((xx - x) / cw + i) * .55; on = tt > .45; ch_ = s_[i] if on else ("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"[int(tt * 26 + i * 7) % 36] if tt > 0 else " ")
-                px = xx + i * cw; rr(c, px, yy, cw - 4, ch, 5, h(0x241a28)); fl = 1 if on else .6
+                px = xx + i * cw; rr(c, px, yy, cw - 4, ch, 5, h(0x3b2a40)); fl = 1 if on else .6
                 if ch_ != " ": txt(c, ch_, px + (cw - 4) / 2, yy + 47, 42, col if on else PEACH, fl, anchor="c", font="Inter Display Black", shadow=False)
                 c.set_source_rgba(0, 0, 0, .45); c.rectangle(px, yy + ch / 2 - 1, cw - 4, 2.5); c.fill()
             xx += n * cw + 22

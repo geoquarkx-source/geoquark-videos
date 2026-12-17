@@ -22,7 +22,7 @@ class Video(l2.Long2):
         gaps = [gap + (lead if i + 1 < len(G) and G[i + 1][1] else 0) for i in range(len(G))]
         self.tl = gq.Timeline(durs, lead=0.5, gap=gap, tail=5.0, gaps=gaps); self.S = self.tl.starts; self.total = self.tl.total
         hl = set(w.strip("¿?¡!.,…:“”") for p in self.parsed for w in p[2])
-        self.caps = gq.Captions(self.tl, [lf.chunks_of(p[1]) for p in self.parsed], [], size=46, y=1004, maxw=1560, box=P["cap"], upper=False)
+        self.caps = gq.Captions(self.tl, [lf.chunks_of(p[1]) for p in self.parsed], [], size=54, y=1000, maxw=1560, box=P["cap"], upper=False)
         # resaltado por frase (no global): una palabra solo se colorea donde está marcada en el guion
         self.hlset = [set(w.strip("¿?¡!.,…:“”") for w in p[2]) for p in self.parsed]
         self.chap = [i for i, g in enumerate(G) if g[1]]; self.covers = covers; self.cuts = cuts; self.scenes = []; self._bg = {}; self._last = {}
@@ -53,7 +53,7 @@ class Video(l2.Long2):
                 prm = s["p"](lambda x, s=s, off=off: round(x - s["ts"] + off, 3)); prm["off"] = off
                 src = "".join(open(os.path.join(HERE, "3d", "models", f)).read() for f in (s["m"] + ".js", "_kit.js"))
                 key = hashlib.md5(json.dumps([s["m"], OW, OH, prm, src]).encode()).hexdigest()[:12]
-                s["prm"] = prm; s["dir"] = os.path.join(CACHE, f"v3_{i:03d}_{s['m']}_{key}")
+                s["prm"] = prm; s["dir"] = os.path.join(CACHE, f"v3_{s['i']:03d}_{s['m']}_{key}")
         self.scenes = out
     def jobs(self, path, frames=None, rev=False):
         J = []
@@ -68,10 +68,10 @@ class Video(l2.Long2):
     def _fi(self, s, t): return int(clamp(round((t - s["ts"]) * FPS), 0, s["nf"] - 1))
     # ---- dibujo de una escena a un lienzo propio
     def ctx_of(self, arr):
-        sf = gq.surface(arr); c = cairo.Context(sf); c.scale(OW / W, OH / H); return sf, c
+        sf = gq.surface(arr); c = cairo.Context(sf); c.scale(OW / W, OH / H); fo = cairo.FontOptions(); fo.set_antialias(cairo.ANTIALIAS_GRAY); c.set_font_options(fo); return sf, c
     def draw_scene(self, s, t):
         if "m" in s:
-            n = self._fi(s, t); f = os.path.join(s["dir"], f"f{n:05d}.jpg"); im = cv2.imread(f)
+            n = self._fi(s, t); f = os.path.join(s["dir"], f"f{n:05d}.jpg"); im = cv2.imread(f) if os.path.exists(f) else None
             if im is None: im = np.full((OH, OW, 3), 70, np.uint8); A = {}
             else: A = json.load(open(os.path.join(s["dir"], f"a{n:05d}.json")))
             # empuje suave de cámara en cada frase
@@ -135,6 +135,15 @@ class Video(l2.Long2):
         sc = 1 + 1.4 * (1 - eout(k)); ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(sc, sc); w_ = tw_(ctx, s_, size, l2.FA) + size * .6
         gq.rrect(ctx, -w_ / 2, -size * .8, w_, size * 1.16, 12); ctx.set_source_rgba(0.06, 0.03, 0.06, 0.55 * k); ctx.fill_preserve(); ctx.set_source_rgba(*col, k); ctx.set_line_width(size * .08); ctx.stroke()
         txt(ctx, s_, 0, size * .16, size, col, k, anchor="c", font=l2.FA, shadow=False); ctx.restore()
+    def card(self, ctx, x, y, w, h, lab, val, col, k, unit=None, vs=60):
+        if k <= 0: return
+        x -= 60 * (1 - back(k)); a = min(1, k * 1.5); gq.rrect(ctx, x, y, w, h, 18); ctx.set_source_rgba(*self.P["glass"], 0.86 * a); ctx.fill_preserve(); ctx.set_source_rgba(*self.P["mirror"], 0.55 * a); ctx.set_line_width(2.5); ctx.stroke()
+        ctx.rectangle(x, y + 16, 9, h - 32); ctx.set_source_rgba(*col, a); ctx.fill()
+        def fit(s_, q, f, m):
+            while tw_(ctx, s_, q, f) > w - 48 and q > m: q -= 1
+            return q
+        q = fit(lab.upper(), 27, l2.FB, 17); txt(ctx, lab.upper(), x + 28, y + 41, q, self.P["dim"], a, shadow=False); v = fit(val, vs, l2.FA, 24); base = y + h - (54 if unit else 34) ; txt(ctx, val, x + 26, (y + 50 + base) / 2 + v * .37, v, col, a, font=l2.FA, shadow=False)
+        if unit: q = fit(unit, 27, l2.FB, 17); txt(ctx, unit, x + 28, y + h - 17, q, self.P["white"], a, shadow=False)
     def tag(self, ctx, s_, x, y, k, col, dx=70, dy=-70, size=32):
         """etiqueta con línea a un punto de la escena; se da vuelta sola si se sale de la pantalla"""
         if k <= 0: return
