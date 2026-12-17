@@ -83,7 +83,7 @@ Instagram y Facebook usan el primer cuadro como miniatura, y los reels arrancaba
 Al terminar cada reel, además de la copia en videos/shorts/<Título>.mp4:
 - Guardá la miniatura `videos/shorts/<Título>.jpg` (1080×1920): el cuadro del gancho más llamativo (título grande + imagen), revisado que no sea negro.
 - Agregá una entrada al final de `videos/shorts/index.json` (es una lista JSON; mantené el formato): `{"fecha": "AAAA-MM-DD", "titulo": "<título completo con emoji> #Shorts", "descripcion": "<2–3 líneas + pregunta + hashtags con #Shorts>", "mp4": "videos/shorts/<Título>.mp4", "miniatura": "videos/shorts/<Título>.jpg", "prioridad": 2 si es geopolítica de actualidad, si no 1}`. Validá el JSON (python -m json.tool) antes del commit.
-El script apps-script/Shorts.gs (instalado en la cuenta de Google de Baltasar) manda todos los días a las 10 el mail con los que falten en YouTube.
+El script apps-script/GeoQuark.gs (instalado en la cuenta de Google de Baltasar) manda todos los días a las 10 el mail con los que falten en YouTube.
 
 ## Ahorro de límite de uso (pedido de Baltasar del 17/12)
 - Los comentarios se revisan y responden solo en las corridas de las 12:41 y de las 21:41. En las demás corridas de reels, saltear el paso de comentarios.
