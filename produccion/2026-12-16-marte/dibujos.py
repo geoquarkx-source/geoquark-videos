@@ -8,7 +8,7 @@ h = lambda x: ((x >> 16 & 255) / 255, (x >> 8 & 255) / 255, (x & 255) / 255)
 RUST, RUST2, DARK, PEACH, CREAM, ICE, LIME, RED, GOLD, INK, WH, VIO, GREEN, STEEL, BLUE = map(h, (0xd4673b, 0xa84a2c, 0x5c2a25, 0xf6be94, 0xfaf1e3, 0x8fd3ff, 0xc9f26b, 0xf0524a, 0xffc04d, 0x170e1a, 0xffffff, 0xb57bff, 0x5fb548, 0xc3c9d1, 0x3f8fd6))
 DIM = h(0xcbb9b8)
 def K(t, a, d=0.5): return eout(prog(t, a, a + d))
-def B(t, a, d=0.6): return back(prog(t, a, a + d)) if t > a else 0.0
+def B(t, a, d=0.6): return max(1e-3, back(prog(t, a, a + d))) if t > a else 0.0
 def disc(c, x, y, r, col, a=1): c.new_path(); c.arc(x, y, max(0.1, r), 0, PI2); c.set_source_rgba(*col, a); c.fill()
 def line(c, pts, col, w, a=1, dash=None):
     c.new_path(); [(c.move_to if i == 0 else c.line_to)(*p) for i, p in enumerate(pts)]; c.set_line_cap(cairo.LINE_CAP_ROUND); c.set_line_join(cairo.LINE_JOIN_ROUND)
@@ -85,6 +85,7 @@ def bubble(c, x, y, s_, k, col, right=False, size=40, maxw=640, fg=INK):
     for i, q in enumerate(L): txt(c, q, x0 + 28, y + 17 + size * (1 + i * 1.3), size, fg, 1, font=l2.FB, shadow=False)
     c.restore()
 def paper(c, x, y, w, hh, k=1.0, rot=0.0):
+    k = max(1e-3, k)
     c.translate(x + w / 2, y + hh / 2); c.rotate(rot); c.scale(k, k); c.translate(-w / 2, -hh / 2); rr(c, 14, 18, w, hh, 14, (0, 0, 0), .35); rr(c, 0, 0, w, hh, 14, CREAM)
 def board(c, x, y, rows, t):
     """tablero de aeropuerto con letras que giran. rows: [(t0, [(texto, ancho en letras, color)...])]"""

@@ -30,5 +30,7 @@
  ],
  "categoria": 28,
  "archivo": "videos/2026-12-18-marte.mp4",
- "duracion_seg": 1213
+ "duracion": "20:12",
+ "hecho_con_ia": true,
+ "resolucion": "1280x720"
 }

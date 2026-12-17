@@ -12,7 +12,7 @@ Dueño: Baltasar. Marca: GeoQuark (logo en `tools/assets/logo_perfil.png`).
 
 ## Calendario (pedido de Baltasar, 13/12/2026)
 - **5 reels por día** en Instagram + Facebook, separados en el día (≈ 09:40, 15:40, 17:40, 19:40, 21:40 hora Argentina). Nunca dos juntos.
-- **1 video largo por día en YouTube, de ~23 minutos o más** (motor `tools/longform.py`, ejemplo `ejemplos/largo_luna_v2`). Pasar de 8 minutos habilita anuncios a mitad del video.
+- **1 video largo por día en YouTube, de ~23 minutos o más** (motor `tools/longform3.py`, ejemplo `produccion/2026-12-16-marte/make.py`; antes longform.py/longform2.py). Pasar de 8 minutos habilita anuncios a mitad del video.
 - YouTube con el plan gratis de Windsor admite **1 subida por día** y la usa el video largo. Los Shorts solo se suben si Baltasar pasa a un plan pago (si `upload_video` da error de cupo, no insistir y dejarlo anotado).
 - Cada noche, mail a **Baltasarmcaspani@gmail.com** con estadísticas, resumen del día y el camino a la monetización.
 - Llevar `calendario.md` al día: qué se publicó, cuándo, dónde, estilo de música y semilla usada.

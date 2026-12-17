@@ -1,1 +1,0 @@
-[{"name": "66 marte_robot percy", "dir": "/tmp/gq3d_cache/v3_066_marte_robot_edb3e82b7152", "model": "marte_robot", "params": {"shot": "percy", "dur": 17.704, "off": 6}, "W": 1280, "H": 720, "frames": [52, 122, 192, 262]}]

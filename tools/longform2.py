@@ -14,7 +14,7 @@ W, H = 1920, 1080
 FA, FB, FC = "Anton", "Fira Sans SemiBold", "Inter Display Black"
 
 def back(x, s=1.70158):  # easeOutBack: entrada con peso
-    x = clamp(x); x -= 1; return x * x * ((s + 1) * x + s) + 1
+    x = clamp(x) - 1; return max(1e-3, x * x * ((s + 1) * x + s) + 1) if x > -1 else 0.0  # nunca ~0 (cairo no admite escala 0)
 
 def txt(ctx, s, x, y, size, col, a=1.0, anchor="l", font=FB, shadow=True, spacing=0):
     ctx.select_font_face(font, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_NORMAL); ctx.set_font_size(size)

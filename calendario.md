@@ -13,7 +13,7 @@
 | 2026-12-13 | reel | Agujero negro (synthwave seed 124) | ✅ | ✅ | ⏳ Short a mano |
 | 2026-12-14 | largo | La nueva carrera a la Luna, versión completa (~10 min / 598 s, voz corregida, música cinematic seed 41) | — | — | SUBIDO A MANO POR BALTASAR el 13/12 (ya subido: la tarea de las 05:20 NO debe subirlo) |
 | 2026-12-15 | largo | The Line: qué pasó con la ciudad espejo de 170 km en el desierto (20:24) | — | — | ✅ subido (9MdP29IM_6o), programado 15/12 18:00 ARG |
-| 2026-12-18 | largo | 🎬 EN PRODUCCIÓN (empezado 15/12, RETOMADO 17/12 10:20): Cómo sería mudarse a Marte (¿qué pasaría si...? versión larga + planes reales). Carpeta produccion/2026-12-16-marte | — | — | pendiente |
+| 2026-12-18 | largo | ✅ LISTO PARA SUBIR: Cómo sería mudarse a Marte (y por qué todavía no podés) (20:13) — produccion/2026-12-16-marte/youtube.json · videos/2026-12-18-marte.mp4 | — | — | ⏳ listo para subir (tarea de las 05:21 del 18/12) |
 
 ## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
 1. Bukele en Haití (`videos/2026-12-13-bukele.mp4`) — el más actual, primero.
@@ -100,6 +100,13 @@
   - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-17-danstar/critica.md).
   - YouTube Short (lo sube Baltasar): título "El barco que enfrenta a Argentina y Chile por Malvinas 🚢" · descripción: "Tiene 50 años, es más corto que una cancha de fútbol y todavía ni salió 👀 Argentina le exige permiso para ir a Malvinas; Chile dice que la navegación es libre. ¿Tiene que pedirlo, sí o no? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Malvinas #Geopolitica" · copia: videos/shorts/El barco que enfrenta a Argentina y Chile por Malvinas.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 17/12 enviado a Baltasar (1 video): Sol artificial (reel del 15/12, que no se había mandado porque el 16/12 no hubo mail) → sugerido 19:00. El 16/12 no hubo reels (IG vía Windsor y calendario) y los de hoy todavía no salieron. Los 6 Shorts enviados el 15/12 (Groenlandia, Canal de Panamá, Hidrovía, Asteroide, Deshielo, Submarino) siguen sin figurar en YouTube: se le recordó en el mail. Los reels que se publiquen hoy van en el mail del 18/12.
+
+### Largo para el 18/12 — "Cómo sería mudarse a Marte" (LISTO PARA SUBIR, terminado 17/12 12:15)
+- Tipo: "¿QUÉ PASARÍA SI...?" + espacio con planes reales (el largo anterior fue MEGAPROYECTO). 20:13, 120 frases, ~3.500 palabras, 15 capítulos. 1280x720, 89 MB, audio −17,4 dB / −0,5 dB.
+- Identidad visual "PASAJE A MARTE": berenjena, óxido, durazno, celeste hielo, verde lima y crema; títulos en Archivo Black. El espectador es el pasajero: cada capítulo es un talón de embarque que se arranca; etiqueta de valija arriba a la derecha; ruta Tierra→Marte como barra de progreso abajo. (NO repetir en los próximos 3 largos.)
+- Apertura: cold open 3D en primera persona (esclusa que se abre). 13 min de 3D completo (10 modelos marte_*.js) + 25 diagramas 2D propios (dibujos.py).
+- Música: base cinematic, seed 616, una sección por capítulo.
+- Calidad (vuelta 2): todo ≥ 8 (produccion/2026-12-16-marte/critica.md).
 
 ## Próximo
 - Desde 2026-12-14: 5 reels por día + 1 video largo por día. El largo del 14 ya está hecho (Luna).

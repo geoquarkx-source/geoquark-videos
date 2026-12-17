@@ -21,12 +21,12 @@
 - ¿Por qué el cielo es azul? / ¿Qué pasaría si...? (formato de curiosidad que ya funciona).
 
 ## Ya publicados
-- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C).
+- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C), Mudarse a Marte (largo, 18/12: MOXIE, hielo, CHAPEA, Mars-500, radiación, 110 personas, plazos de SpaceX, Olimpo y Marineris).
 
 ## Ideas de Baltasar (14/12) — para reels y videos largos
 - **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...
 - **Aviones y aviación del futuro**: aviones supersónicos nuevos (Boom Overture), cazas de 6.ª generación, aviones eléctricos/hidrógeno, eVTOL (taxis voladores), drones militares.
-- **Colonizar Marte y la Luna**: planes reales (SpaceX, NASA Artemis, China/ILRS), cómo se viviría, energía, agua, viaje, plazos realistas.
+- ~~Colonizar Marte~~ (hecho como largo, 18/12; queda la Luna) **Colonizar Marte y la Luna**: planes reales (SpaceX, NASA Artemis, China/ILRS), cómo se viviría, energía, agua, viaje, plazos realistas.
 - **Megaproyectos y ciudades**: ~~The Line / NEOM~~ (hecho como largo el 15/12), Nusantara (nueva capital de Indonesia), ciudades flotantes, megaobras chinas, Canal de Panamá vs. alternativas, puentes y túneles récord.
 - **Cómo funciona la tecnología**: autos autónomos (sensores, IA, Waymo/Tesla, dónde ya andan), chips, satélites Starlink, reactores nucleares pequeños, fusión nuclear, baterías.
 
@@ -34,3 +34,8 @@
 - Ormuz y la guerra de 2026: cómo un estrecho de 33 km cambió el comercio mundial (geopolítica de actualidad; mucho material ya investigado en fuentes/the-line.md).
 - Centros de datos de IA: por qué consumen tanta energía y agua, y dónde se construyen (tecnología explicada; modelo 3D datacenter.js ya existe).
 - Hidrógeno verde: promesa vs. realidad (modelo hidrogeno.js ya existe).
+
+## Ideas nacidas del largo de Marte (17/12)
+- Reels con escenas ya hechas (tools/3d/models/marte_*.js, pasar a vertical): "En Marte el atardecer es AZUL", "24 °C en los pies y 0 °C en la cabeza", "MOXIE: la tostadora que fabrica aire", "Tu valija a Marte: US$ 2 millones", "Un '¿todo bien?' a Marte dura 44 minutos".
+- MMX / Fobos cuando llegue a Marte (2027) y ESCAPADE (sep. 2027). Starship vuelo 16 (previsto 20/12/2026) y la primera recarga en órbita.
+- Próximo largo: toca geopolítica o tecnología (Ormuz y la guerra de 2026, o centros de datos de IA).

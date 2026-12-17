@@ -164,3 +164,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Mar low-poly: sol bajo y detrás de la escena = brillo en las facetas; con sol de frente el agua se ve plana y oscura.
 - El cambio del embajador argentino NO se puso: fuentes oficiales niegan que tenga relación con el barco. Ante causalidad discutida, dejarlo afuera.
 - Pendiente: 139 palabras y 48 s; la próxima, ≤110 palabras. Evitar subtítulos con una palabra suelta en la segunda línea.
+
+## 2026-12-17 — video largo "Mudarse a Marte" (para el 18/12): qué mejoró respecto de The Line
+- Motor nuevo tools/longform3.py (usar este para los próximos largos; ejemplo produccion/2026-12-16-marte/make.py): (1) `w(línea, "palabra")` = segundo exacto en que se dice una palabra → etiquetas, contadores y acciones 3D entran justo ahí; (2) escenas 3D completas SceneClip en el largo (antes solo objetos); (3) título de capítulo ANTES de la voz sobre una transición que tapa toda la pantalla; (4) 6 cortes con movimiento entre escenas; (5) todo se compone directo a 720p (≈ 4× más rápido).
+- 3D en lote y reanudable: tools/3d/render_jobs.js (un cuadro = un archivo; los cuadros de las hojas de prueba se reusan). 13 min de 3D a 1280x720 = 37 min con 2 procesos (100–300 ms/cuadro). tools/3d/preview_batch.js: hoja de vista previa de 37 tomas en 45 s.
+- `DRY=1 python3 make.py sheet salida.jpg a b 4`: revisar TODO el video en hojas con la voz estimada, sin esperar el TTS (28 min). Probar `frame(t)` en ~10 puntos por escena antes de renderizar detecta errores en 10 s… pero revisar también el INICIO exacto de cada escena (u ≈ 0): una escala 0 de cairo cortó un render.
+- BUG corregido en longform2.txt: la sombra de TODOS los textos salía azul y opaca (tupla RGBA incompleta). Los largos anteriores lo tenían.
+- Ritmo: 3.300 palabras = 17 min de voz → para 20+ min hacen falta 3.500 o más. Agregar frases con clave "nuevo" no rompe la numeración del resto.
+- Contar una noticia en segunda persona ("el que se muda sos vos") permite humor y ordena los datos: cada capítulo es un día del viaje.
+- Tiempos de esta corrida: guiones y modelos ya hechos → 2 h en total. Si fit_size se corre con timeout, usar nohup.
+- Pendiente para medir: retención vs. The Line (9MdP29IM_6o); si funciona, repetir el formato "vos sos el protagonista".
