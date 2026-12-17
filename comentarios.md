@@ -6,7 +6,7 @@ Formato: plataforma | id | usuario | fecha | respuesta corta
 (ninguno todavía)
 
 ## YouTube
-(ninguno todavía)
+youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edit😂" en Si la Luna desapareciera) "jajaj 😂 gracias por pasar! ❤️"
 
 ## Facebook (Windsor no permite responder: anotar para el informe)
 (ninguno todavía)
@@ -23,3 +23,4 @@ Formato: plataforma | id | usuario | fecha | respuesta corta
 - 2026-12-14 21:45 ARG: IG (caché ~13 h; el plan no permite refrescar) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
 - 2026-12-14 23:00 ARG (informe nocturno): IG, YouTube y Facebook con 0 comentarios. Respondidos hoy: 0.
 - 2026-12-15 09:45 ARG: IG (caché ~18 h) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
+- 2026-12-17 09:45 ARG: IG sin comentarios en los últimos 7 días; YouTube 1 comentario (el primero del canal), respondido. Respondidos hoy: 1.

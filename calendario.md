@@ -91,8 +91,14 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-17
-- Reels publicados hoy: 0/10.
-- 09:50 ARG — 🎬 EN PRODUCCIÓN: reel "El barco que tensó a Argentina y Chile" (Danstar, Malvinas y el Estrecho de Magallanes; geopolítica de actualidad). Carpeta produccion/2026-12-17-danstar.
+- Reels publicados hoy: 1/10 (Danstar).
+- 10:08 ARG — ✅ PUBLICADO reel "El barco que tensó a Argentina y Chile" (geopolítica de actualidad: carguero Danstar, 1976, 72 m, 1.389 t; ruta Punta Arenas–Malvinas de ~900 km cortada desde 2011; Estrecho chileno y boca argentina; Decreto 256/2010 vs. tratados de 1881 y 1984; apoyo chileno al reclamo desde 1992 "político, no operativo"; zarpe pasado del 17/12 a principios de enero). 48 s.
+  - IG media 17943456309122644 · FB reel 1861510258393959 (post 1528206300373932_122096724447591108) · archivo videos/2026-12-17-danstar.mp4
+  - Paleta "mar austral" (petróleo, verde agua frío, nieve, naranja boya; rojo Chile y celeste Argentina solo como código de país). Apertura: 3D A RAS DEL AGUA (proa hacia la cámara que se abre) + contador 0→50 años. Transición: OLA DIAGONAL de espuma. Tarjetas tipo chapa de barco (esquinas cortadas). Subtítulos abajo con recuadro naranja.
+  - 3D nuevo: tools/3d/models/danstar.js (carguero con 4 decorados reusables: mar low-poly con olas y montañas, cancha de fútbol flotante a escala, barrera en el mar con banderas y semáforo, dique seco con soldadura y nieve). 2D: mapa real 1:10m del cono sur (cono_sur.json) con zoom a la boca del estrecho, documento con línea de tiempo y sellos, calendario que da vuelta la hoja, botones SÍ/NO.
+  - Música: base cinematic, seed 201 (cinematic→lofi→cinematic→electro). Voz 1.04. Audio mean -16,8 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-17-danstar/critica.md).
+  - YouTube Short (lo sube Baltasar): título "El barco que enfrenta a Argentina y Chile por Malvinas 🚢" · descripción: "Tiene 50 años, es más corto que una cancha de fútbol y todavía ni salió 👀 Argentina le exige permiso para ir a Malvinas; Chile dice que la navegación es libre. ¿Tiene que pedirlo, sí o no? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Malvinas #Geopolitica" · copia: videos/shorts/El barco que enfrenta a Argentina y Chile por Malvinas.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 17/12 enviado a Baltasar (1 video): Sol artificial (reel del 15/12, que no se había mandado porque el 16/12 no hubo mail) → sugerido 19:00. El 16/12 no hubo reels (IG vía Windsor y calendario) y los de hoy todavía no salieron. Los 6 Shorts enviados el 15/12 (Groenlandia, Canal de Panamá, Hidrovía, Asteroide, Deshielo, Submarino) siguen sin figurar en YouTube: se le recordó en el mail. Los reels que se publiquen hoy van en el mail del 18/12.
 
 ## Próximo

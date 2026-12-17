@@ -154,3 +154,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Portada de Instagram: thumb_offset en el momento del número completo (antes quedaba el primer cuadro, medio vacío).
 - Plasma/fuego: cuerpo opaco + capas aditivas con textura de hilos; translúcido puro se ve confuso.
 - Duración 48 s con ~120 palabras: sigue algo larga; la próxima, ≤105 palabras.
+
+## 2026-12-17 — reel Danstar / Estrecho de Magallanes (qué mejoró respecto del anterior)
+- Estadísticas al momento: IG → Sol artificial 1.016 de alcance, 22,8 s de tiempo medio y 36 likes, salteo 32 % (el mejor reel hasta hoy en tiempo medio y likes); Canal 250 / 15,2 s; Hidrovía 124 / 12,0 s; Deshielo 59; Asteroide 21. YouTube → Bukele 1.366, Tierra deja de girar 1.313, Luna desaparece 1.222, Ormuz 965, Agujero negro 641: la ciencia "¿qué pasaría si?" TAMBIÉN rinde en YouTube (corrige la conclusión del 14/12 de que solo funciona la geopolítica). → Después de ciencia tocaba geopolítica del día con un objeto concreto (un barco).
+- Gancho: en vez de "tensión entre países" (abstracto), un OBJETO chico y simpático como protagonista ("este barquito de 50 años...") + el remate "¡y todavía ni salió!".
+- Un modelo 3D con 4 DECORADOS (grupos en x=0/500/1000/1500, solo se ve uno a la vez): mucha variedad con un solo render de 9 min. El parámetro `skip` apaga el 3D en los tramos 2D y baja el promedio a ~360 ms/cuadro.
+- Conflicto político hecho visible sin tomar partido: una barrera que baja con una postura, sube con la otra y termina a mitad de camino. Reusable para cualquier "A dice / B dice".
+- Mapas de detalle: el 1:110m no muestra el estrecho. Con el paquete npm world-atlas (countries-10m.json) + mapa_cono_sur.py se saca cualquier región a 1:10m. Usarlo siempre que el zoom sea más chico que un país.
+- Mar low-poly: sol bajo y detrás de la escena = brillo en las facetas; con sol de frente el agua se ve plana y oscura.
+- El cambio del embajador argentino NO se puso: fuentes oficiales niegan que tenga relación con el barco. Ante causalidad discutida, dejarlo afuera.
+- Pendiente: 139 palabras y 48 s; la próxima, ≤110 palabras. Evitar subtítulos con una palabra suelta en la segunda línea.

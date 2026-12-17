@@ -7,7 +7,9 @@
 - El modelo Bukele en El Salvador: cifras y críticas.
 - Venezuela, Esequibo y el petróleo.
 - Hidrovía parte 2 (si rinde): Canal Magdalena y la salida argentina al mar sin pasar por Uruguay; o el hierro del Mutún (Bolivia).
-- (15/12, MUY actual) Argentina–Chile y el barco Danstar a Malvinas: el 11/12 Argentina llamó a su embajador (verificar y contar las tres posturas).
+- Danstar parte 2 (hecho el 17/12; retomar si zarpa, previsto primera semana de enero de 2027, o si sale el protocolo Argentina–Chile).
+- (17/12) Sea Lion: el proyecto petrolero británico al norte de Malvinas y las sanciones argentinas (contar todas las posturas).
+- (17/12) Magallanes, la región de Chile que recibe ~95 % de sus suministros cruzando Argentina (dato del gobernador Flies; verificar).
 - (15/12) Haití parte 2: evacuación por mar de Carrefour durante la ofensiva salvadoreña (Bukele fue lo más visto en YouTube).
 - (15/12) Cumbre Trump–Xi y G20 de Doral: resultados finales.
 - (15/12) Interceptores en órbita: prueba de la Cúpula Dorada en 2027.
@@ -19,7 +21,7 @@
 - ¿Por qué el cielo es azul? / ¿Qué pasaría si...? (formato de curiosidad que ya funciona).
 
 ## Ya publicados
-- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C).
+- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C).
 
 ## Ideas de Baltasar (14/12) — para reels y videos largos
 - **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...
