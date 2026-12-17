@@ -1,0 +1,13 @@
+# Fuentes — Starship vuelo 16, la doble captura (consultadas el 17/12/2026)
+- Fecha prevista: domingo 20/12/2026, ventana de 75 min desde las 15:00 de Texas (21:00 GMT); alternativas 21 y 22/12, y si no, desde el 4/1/2027. Space Coast Daily (17/12), Starlust (14/12), Aerospace Global News (16/12). La licencia FAA VOL 23-129 Rev. 11 salió el 14/12 (Drive Tesla, 16/12). Puede moverse → en pantalla "previsto".
+- Objetivo: atrapar las DOS partes en la torre de Starbase; sería la primera recuperación completa de un sistema de lanzamiento orbital (cita de SpaceX en FlightGlobal, 14-15/12, y Aerospace Global News).
+- "La nave" vuelve ~22 h 32 min después: si sale el 20, la segunda captura sería el lunes 21 (marsprogress.com). Por eso la voz dice "desde este domingo".
+- Altura total 124,4 m; propulsor 72,3 m; nave ≈52 m (New Space Economy, 16/4/2026; Aerospace Global News: 124 m). 124 m / ~3 m por piso ≈ 41 pisos → "edificio de 40 pisos". El más grande del mundo: Space.com, Scientific American.
+- Separación ~2 min 20 s; captura del propulsor ~6 min 29 s; captura de la nave 22 h 32 min (Aerospace Global News, 16/12).
+- Vuelo 15 (13-14/11/2026): la nave fue atrapada por primera vez, 22,5 h después y unas 14 órbitas; el propulsor se quedó corto de combustible, se desvió y terminó en el golfo de México (FlightGlobal, The Next Web citando AP/NYT/BBC/The Register).
+- 3 propulsores atrapados antes (2 volaron de nuevo) (Space Coast Daily, Starlust). Ninguna captura doble en la misma misión.
+- Reentrada: ~1.650 K ≈ 1.377 °C, estimación de SpaceX de 2019 (migflug.com) → "unos 1.400 grados".
+- La nave cruzó el cielo de México al volver el 14/11 (La Jornada/SENEAM; Quadratín).
+- "Todo cohete que llega a órbita pierde alguna parte": Falcon 9 recupera el propulsor pero descarta la segunda etapa (Aerospace Global News); de ahí "primera recuperación completa".
+- Cautela: la BBC señala que el programa va mucho más lento de lo previsto; falta demostrar la recarga en órbita para ir a la Luna (The Next Web).
+- Lava basáltica: ~1.000–1.200 °C (USGS, dato de referencia general) → comparación en el termómetro.
