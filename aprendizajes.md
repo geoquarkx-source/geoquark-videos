@@ -174,3 +174,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Contar una noticia en segunda persona ("el que se muda sos vos") permite humor y ordena los datos: cada capítulo es un día del viaje.
 - Tiempos de esta corrida: guiones y modelos ya hechos → 2 h en total. Si fit_size se corre con timeout, usar nohup.
 - Pendiente para medir: retención vs. The Line (9MdP29IM_6o); si funciona, repetir el formato "vos sos el protagonista".
+
+## 2026-12-17 — reel Starship vuelo 16 (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Danstar 921 de alcance / 21,8 s / 21 likes en 3 h; Sol artificial 1.016 / 22,8 s / 36 likes. Los dos mejores tiempos medios son noticia de la semana + objeto 3D protagonista + "cómo funciona". → Después de geopolítica tocaba ciencia con esa misma fórmula y una fecha cercana (domingo 20/12).
+- Gancho: la acción ya está pasando en el cuadro 1 (cae) y se resuelve a los 2 s (lo agarran); sin esperar a que arranque el movimiento. Medir el salteo de 3 s contra Danstar.
+- Primera paleta CLARA con tarjetas de papel (borde negro + sombra dura): mucho más contraste en celular que las tarjetas oscuras translúcidas. El texto se achica solo para no salirse de la tarjeta (st(..., maxw=850) en make.py): reusar.
+- Cinco decorados en un modelo: 1.428 cuadros a ~370 ms (9 min). patch3d.py ahora acepta varios tramos: python3 patch3d.py <caché> "a,b" "c,d".
+- Al encuadrar 3D con tarjeta arriba: el objeto tiene que entrar entre y=500 y y=1400 de 1920. Revisarlo en preview_scene.js ANTES del render (esta vez costó una vuelta en la escala y el despegue).
+- Llamas de dibujo: 3 cuerpos opacos (naranja, amarillo, blanco) con FrontSide en un Lathe de perfil descendente para ver el núcleo; luz puntual baja (≤26) para no quemar el piso claro.
+- Si un hecho es un plan, decirlo: "lo van a intentar" en la voz y "fecha prevista" en pantalla.
+- Pendiente: 47 s; bajar de 110 palabras.

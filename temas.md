@@ -20,8 +20,11 @@
 - Neuralink: qué hace un implante cerebral y en qué está.
 - ¿Por qué el cielo es azul? / ¿Qué pasaría si...? (formato de curiosidad que ya funciona).
 
+- (17/12) Starship vuelo 16, parte 2: qué pasó con la doble captura (desde el 20–21/12; la captura de la nave sería ~22,5 h después). Reusar starship.js.
+- (17/12) Por qué Starship vuelve cruzando el cielo de México (SENEAM, La Jornada 14/11/2026).
+
 ## Ya publicados
-- Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C), Mudarse a Marte (largo, 18/12: MOXIE, hielo, CHAPEA, Mars-500, radiación, 110 personas, plazos de SpaceX, Olimpo y Marineris).
+- Starship vuelo 16 / doble captura (17/12), Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C), Mudarse a Marte (largo, 18/12: MOXIE, hielo, CHAPEA, Mars-500, radiación, 110 personas, plazos de SpaceX, Olimpo y Marineris).
 
 ## Ideas de Baltasar (14/12) — para reels y videos largos
 - **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...

@@ -24,3 +24,4 @@ youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edi
 - 2026-12-14 23:00 ARG (informe nocturno): IG, YouTube y Facebook con 0 comentarios. Respondidos hoy: 0.
 - 2026-12-15 09:45 ARG: IG (caché ~18 h) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
 - 2026-12-17 09:45 ARG: IG sin comentarios en los últimos 7 días; YouTube 1 comentario (el primero del canal), respondido. Respondidos hoy: 1.
+- 2026-12-17 12:45 ARG: IG (caché ~3 h) sin comentarios en los últimos 7 días; YouTube solo el de @cristinapereyra8028, ya respondido. Respondidos hoy: 1.
