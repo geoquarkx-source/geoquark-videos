@@ -3,7 +3,7 @@
 Formato: plataforma | id | usuario | fecha | respuesta corta
 
 ## Instagram
-(ninguno todavía)
+instagram | 18134793202928506 | max117reach | 2026-12-17 | ("No" en Danstar Argentina-Chile) "gracias por opinar! 🙌 Chile piensa igual que vos por los tratados, y Argentina dice que sí hace falta… re dividido el tema 👀"
 
 ## YouTube
 youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edit😂" en Si la Luna desapareciera) "jajaj 😂 gracias por pasar! ❤️"
@@ -25,3 +25,4 @@ youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edi
 - 2026-12-15 09:45 ARG: IG (caché ~18 h) y YouTube sin comentarios en los últimos 7 días. Respondidos hoy: 0.
 - 2026-12-17 09:45 ARG: IG sin comentarios en los últimos 7 días; YouTube 1 comentario (el primero del canal), respondido. Respondidos hoy: 1.
 - 2026-12-17 12:45 ARG: IG (caché ~3 h) sin comentarios en los últimos 7 días; YouTube solo el de @cristinapereyra8028, ya respondido. Respondidos hoy: 1.
+- 2026-12-17 13:45 ARG (chat con Baltasar): respondido el comentario de max117reach en IG. Respondidos hoy: 2.
