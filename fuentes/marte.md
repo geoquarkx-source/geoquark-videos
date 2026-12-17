@@ -48,3 +48,8 @@
 - 70 kg × 0,38 ≈ 27 kg "de balanza"; salto ×1/0,38 ≈ 2,6; valija de 20 kg × US$ 100 M/t = US$ 2 M; 22 + 22 min ≈ ¾ de hora.
 ## Especulativo (dicho así en el video)
 - Mudarse, la fecha de salida de 2028–2029 con gente, la base, la ciudad: ejercicio de imaginación. Nadie tiene fecha firme para llevar personas.
+
+## Verificado el 17/12/2026
+- Mars Odyssey: NASA anunció el fin de la misión el 8/12/2026, tras más de 25 años en órbita: https://earthsky.org/space/mars-odyssey-mission-ends/
+- Starship vuelo 16 todavía no voló (previsto 20/12/2026) y la transferencia de combustible entre naves sigue sin demostrarse: https://marsprogress.com/starship/flight-16/
+- Wageningen, diez cultivos en suelo simulado (tomate, quinoa, rúcula, berro...): https://www.smithsonianmag.com/smart-news/move-over-matt-damon-scientists-grow-ten-crops-faux-martian-soil-180958366/
