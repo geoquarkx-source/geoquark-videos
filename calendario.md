@@ -92,6 +92,7 @@
 
 ## 2026-12-17
 - Reels publicados hoy: 1/10 (Danstar).
+- 12:50 ARG — 🎬 EN PRODUCCIÓN: reel "Starship vuelo 16: atrapar en el aire las dos partes del cohete" (ciencia/tecnología de actualidad, previsto 20/12). Carpeta produccion/2026-12-17-starship.
 - 10:08 ARG — ✅ PUBLICADO reel "El barco que tensó a Argentina y Chile" (geopolítica de actualidad: carguero Danstar, 1976, 72 m, 1.389 t; ruta Punta Arenas–Malvinas de ~900 km cortada desde 2011; Estrecho chileno y boca argentina; Decreto 256/2010 vs. tratados de 1881 y 1984; apoyo chileno al reclamo desde 1992 "político, no operativo"; zarpe pasado del 17/12 a principios de enero). 48 s.
   - IG media 17943456309122644 · FB reel 1861510258393959 (post 1528206300373932_122096724447591108) · archivo videos/2026-12-17-danstar.mp4
   - Paleta "mar austral" (petróleo, verde agua frío, nieve, naranja boya; rojo Chile y celeste Argentina solo como código de país). Apertura: 3D A RAS DEL AGUA (proa hacia la cámara que se abre) + contador 0→50 años. Transición: OLA DIAGONAL de espuma. Tarjetas tipo chapa de barco (esquinas cortadas). Subtítulos abajo con recuadro naranja.
