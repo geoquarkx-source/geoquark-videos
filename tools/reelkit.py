@@ -48,7 +48,8 @@ def bands(ctx, top=520, bot=1480):
 
 
 def fade(ctx, t, total):
-    fo = min(prog(t, 0, 0.25), 1 - prog(t, total - 0.5, total))
+    # sin fundido desde negro al inicio: el primer cuadro es la miniatura en Instagram/Facebook
+    fo = 1 - prog(t, total - 0.5, total)
     if fo < 1:
         ctx.identity_matrix(); ctx.set_source_rgba(0, 0, 0, 1 - fo); ctx.paint()
 

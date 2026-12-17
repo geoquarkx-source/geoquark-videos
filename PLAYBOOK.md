@@ -73,6 +73,12 @@ Referencia: canal "Nunca Cuestionaste" (ej. Short "Un montacargas es un sube y b
 ## Publicar desde GitHub: usar el link con el hash del commit
 Después de un push, el link `.../main/videos/archivo.mp4` puede tardar varios minutos en funcionar (caché de GitHub). Para publicar enseguida usá el link con el hash: `https://raw.githubusercontent.com/geoquarkx-source/geoquark-videos/<git rev-parse HEAD>/videos/archivo.mp4` y verificá con curl -sI que dé 200.
 
+## Miniaturas (problema del 17/12: salían en negro)
+Instagram y Facebook usan el primer cuadro como miniatura, y los reels arrancaban con fundido desde negro. Desde el 17/12:
+- El primer cuadro tiene que mostrar el gancho: título grande + imagen fuerte (sin fundido desde negro; reelkit.fade ya no lo hace; si un make.py tiene su propio fundido de entrada, sacarlo).
+- En Instagram create_video_post pasá además `thumb_offset` (en milisegundos) apuntando a un cuadro lindo del gancho, normalmente 800–1500, revisado con un still.
+- Revisá el cuadro 0 del mp4 final (ffmpeg -ss 0 -frames:v 1) antes de publicar: no puede ser negro.
+
 ## Calidad antes de publicar (pedido de Baltasar del 14/12: "cantidad y calidad", la calidad manda)
 Antes de publicar cada reel o video largo, revisá la hoja de cuadros fijos (y un tramo de video si hay movimiento rápido) y poné nota del 1 al 10 en:
 1. Gancho (¿los primeros 3 s frenan el scroll?)  2. Se lee en el celular (textos y subtítulos)  3. Movimiento y efectos (cámara, 3D, transiciones con dirección, nada estático más de 3 s)
