@@ -258,3 +258,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Vista previa en lote (prev.py) con 12–18 tomas ANTES del render: un solo render completo + un parche de 3 tramos. Todo el reel en 45 minutos.
 - Subtítulos: el último de cada frase ya no se encima con el primero de la siguiente (arreglo en make.py; copiarlo).
 - Pendiente: 52 s y ~140 palabras, más largo que los anteriores; la próxima, 7 frases y ≤115 palabras.
+
+## 2026-12-18 — reel Bolivia sin mar (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Amazonas 1.207 de alcance / 23,7 s / 27 likes (el mejor alcance de la semana); Danstar 1.198 / 25,7 s; Vaca de mar 1.038 / 16,6 s; Sea Lion 1.036 / 21,2 s; San Ramón 263 / 19,6 s en 2 h y media; Riemann 110 / 9,1 s. → Se repite la fórmula ganadora: geopolítica sudamericana + objeto concreto + contradicción absurda + animal en el cuadro 0. Primer reel centrado en Bolivia: medir.
+- Contradicción en la primera frase con dos números (6.000 marinos / 0 km), y la imagen la muestra sola: un barco en tierra seca.
+- Altura contada con un viaje (teleférico del mar al lago, con regla y contador): reusable para cualquier altura o profundidad.
+- Mapa histórico: la franja se levanta, cambia de color y encaja en el otro país. Aclarar "esquemática" en pantalla, porque los límites de la época se discutían.
+- Dos posturas: cada animal con su símbolo del mismo tamaño (ojo de buey / pergamino) y el mismo encuadre.
+- Personajes reusables en bolivia.js: beast(par, s, 'llama' | 'huemul'), ship(), crowd() (marinos que marchan, instanciados).
+- Guion: 7 frases y 47,9 s (antes 52 s). Primera vuelta de 3D ya casi final gracias a dos hojas de prev.py. Probar las tarjetas encima de prev.py hubiera evitado el segundo render.
+- Si la sesión se corta, par3d.py retoma desde los bloques ya hechos; correrlo siempre con nohup.

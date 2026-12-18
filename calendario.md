@@ -30,7 +30,14 @@
 - Corrida 22:41 (13/12): solo comentarios (ninguno nuevo en IG ni YouTube); día completo, no se hizo ni publicó reel.
 
 ## 2026-12-14
-- Reels publicados hoy: 6/10 (Groenlandia, Submarino, Canal de Panamá, Deshielo, Asteroide, Hidrovía).
+- Reels publicados hoy: 7/10 (Groenlandia, Submarino, Canal de Panamá, Deshielo, Asteroide, Hidrovía, Bolivia sin mar).
+- 19:18 ARG — ✅ PUBLICADO reel "6.000 marinos y 0 km de mar: la Armada de Bolivia" (geopolítica latinoamericana de actualidad: 200 años el 19/11/2026, ≈6.000 efectivos, lago Titicaca a 3.800 m; ≈400 km de costa perdidos en la guerra con Chile que empezó en 1879; 73 % de la carga de Arica es boliviana; playa Bolivia Mar cedida por Perú hasta 2091, sin soberanía y abandonada; Bolivia y Chile buscan volver a tener embajadores, sin ellos desde 1978; las dos posturas). 47,9 s.
+  - IG media 17883309489565244 · FB reel 4489340924658983 (post 1528206300373932_122097913629591108) · archivo videos/2026-12-18-bolivia.mp4
+  - Paleta "aguayo" (magenta, turquesa, amarillo, naranja, violeta, crema; cielo de altiplano). Apertura: BARCO EN SECO con llama capitana y marinos que marchan + contador 0→6.000. Transición: FRANJAS DE AGUAYO que se entretejen desde los dos lados. Tarjetas = tira tejida con flecos que se desenrolla; etiquetas = banderín con puntada. Subtítulos abajo con recuadro turquesa.
+  - 3D nuevo: tools/3d/models/bolivia.js (lago que se llena con patrullero y marinos; corte de 0 a 3.800 m con teleférico; mapa con franja que cambia de país; puerto con 10 contenedores; playa abandonada; mesa con llama y huemul) + _bolivia.js. Sin tramos 2D.
+  - Música: base afro, seed 281 (afro→synthwave→afro→cinematic). Voz 1.04. Audio mean -15,9 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-18-bolivia/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Bolivia tiene 6.000 marinos y 0 km de mar 🦙⚓" · descripción en videos/shorts/index.json · copia: videos/shorts/Bolivia tiene 6000 marinos y cero kilómetros de mar.mp4
 - 08:58 ARG — ✅ PUBLICADO reel "¿Por qué todos quieren Groenlandia?" (geopolítica de actualidad: misión OTAN pedida el 9/12, acuerdo del 22/9 con 2 bases nuevas, radar de Pituffik, tierras raras, rutas árticas). 54 s.
   - IG media 18233824345330896 · FB reel 4699958580241980 · archivo videos/2026-12-14-groenlandia.mp4
   - Paleta "hielo y aurora" (azul ártico, auroras verdes animadas, hielo celeste, ámbar, rojo, azul EE.UU.). Apertura: CONTADOR 57.000 sobre silueta (no globo). Títulos: etiqueta lateral numerada que entra desde la izquierda (nuevo). Mapa Mercator vs. tamaño real. 3D nuevo: tools/3d/models/radar.js (radar AN/FPS-132 con ondas).
@@ -100,7 +107,6 @@
 - Voz con pronunciación LATINA (c/z como s; GQ_LANG=es-419): primera vez. Baltasar tiene que decidir si va en todos los videos.
 - Calidad (vuelta 2): todo en 8 o más (critica.md).
 
-- 18:50 ARG — 🎬 EN PRODUCCIÓN: reel "Bolivia: una Armada sin mar" (geopolítica latinoamericana). Carpeta produccion/2026-12-18-bolivia.
 - Reels publicados hoy: 3/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa, Falla San Ramón).
 - 16:14 ARG — ✅ PUBLICADO reel "La falla San Ramón: 8.000 años acumulando tensión bajo Santiago de Chile" (ciencia de actualidad latinoamericana, EFE 17/12: ≥50 km, 8 comunas, más de 1,7 millones de personas; último gran terremoto hace ≈8.400 años; ≈5 m por evento; ≈90 veces menos energía que 2010 pero 9–17 veces más daño según un modelo de 2020; ayudó a levantar el cerro San Ramón, 2.700 m sobre la ciudad; norma NCh433:2026 desde febrero de 2027). 52 s.
   - IG media 18112114276967613 · FB reel 1505917427540035 (post 1528206300373932_122097798771591108) · archivo videos/2026-12-18-sanramon.mp4
