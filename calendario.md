@@ -100,6 +100,7 @@
 - Voz con pronunciación LATINA (c/z como s; GQ_LANG=es-419): primera vez. Baltasar tiene que decidir si va en todos los videos.
 - Calidad (vuelta 2): todo en 8 o más (critica.md).
 
+- 18:50 ARG — 🎬 EN PRODUCCIÓN: reel "Bolivia: una Armada sin mar" (geopolítica latinoamericana). Carpeta produccion/2026-12-18-bolivia.
 - Reels publicados hoy: 3/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa, Falla San Ramón).
 - 16:14 ARG — ✅ PUBLICADO reel "La falla San Ramón: 8.000 años acumulando tensión bajo Santiago de Chile" (ciencia de actualidad latinoamericana, EFE 17/12: ≥50 km, 8 comunas, más de 1,7 millones de personas; último gran terremoto hace ≈8.400 años; ≈5 m por evento; ≈90 veces menos energía que 2010 pero 9–17 veces más daño según un modelo de 2020; ayudó a levantar el cerro San Ramón, 2.700 m sobre la ciudad; norma NCh433:2026 desde febrero de 2027). 52 s.
   - IG media 18112114276967613 · FB reel 1505917427540035 (post 1528206300373932_122097798771591108) · archivo videos/2026-12-18-sanramon.mp4
