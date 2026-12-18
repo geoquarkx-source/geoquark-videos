@@ -245,3 +245,16 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Que se vea agua alrededor de una isla: cámara casi cenital y palmeras chicas; de costado se confunde con la costa.
 - No poner comillas a una frase que resume una postura.
 - Pendiente: 47,5 s y ~135 palabras; seguir bajando. Bajo el 3D, el agua en corte necesita un color más claro que la tierra.
+
+## 2026-12-18 — reel Falla San Ramón (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Amazonas 977 de alcance / 23,5 s y salteo 18,7 % en 2 h y media (el salteo más bajo hasta hoy); Vaca de mar 1.034 / 16,6 s / 27,6 %; Danstar 1.198 / 25,7 s; Sea Lion 1.031 / 21,2 s; Guantánamo 193 / 14,5 s / 50 %. → Lo que frena el scroll: Sudamérica + algo concreto que se mueve + un animal en el cuadro 0. Se aplicó la misma fórmula a un tema de CIENCIA (primer reel centrado en Chile con ciencia): medir.
+- La transición sale del tema: la pantalla se parte por una falla (crack() en make.py, con numpy y cv2, sin costo de render). Buscar en cada reel una transición que cuente el tema.
+- Carteles partidos en dos mitades que encajan: mismo gesto que la falla.
+- Comparar magnitudes: dos esferas con VOLUMEN proporcional a la energía (90:1). Reusar para "X veces más" con números grandes.
+- "La montaña crece" con saltos (step() con rebote) sincronizados con golpes de sonido y contador de metros.
+- Perro con casco reusable: función dog() en sanramon.js.
+- Cuidado con la fauna antigua: el gonfoterio estaba hace 17.000 años, no hace 8.400.
+- Tema de riesgo: decir "nadie lo puede saber" y "podría"; no usar "atrasado" ni "inminente".
+- Vista previa en lote (prev.py) con 12–18 tomas ANTES del render: un solo render completo + un parche de 3 tramos. Todo el reel en 45 minutos.
+- Subtítulos: el último de cada frase ya no se encima con el primero de la siguiente (arreglo en make.py; copiarlo).
+- Pendiente: 52 s y ~140 palabras, más largo que los anteriores; la próxima, 7 frases y ≤115 palabras.

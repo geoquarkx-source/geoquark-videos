@@ -92,7 +92,6 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-18
-- 15:50 ARG — 🟡 EN PRODUCCIÓN reel "La falla San Ramón bajo Santiago de Chile" (ciencia/cómo funciona). Corrida de las 15:41.
 ### Largo para el 19/12 — "Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo?" (🟢 LISTO PARA SUBIR, terminado 18/12 13:35)
 - Archivo videos/2026-12-19-ormuz.mp4 (20:03, 1280x720, 89 MB, audio −17,3 dB / −0,2 dB) · youtube.json y miniatura.jpg en produccion/2026-12-18-ormuz · categoría 25 · fuentes/ormuz.md.
 - Tipo: GEOPOLÍTICA DE ACTUALIDAD + cómo funciona (el largo anterior fue "¿qué pasaría si...?"/espacio). 107 frases, 15 capítulos, 98 escenas, 12,5 min de 3D. Datos al 18/12/2026.
@@ -101,7 +100,14 @@
 - Voz con pronunciación LATINA (c/z como s; GQ_LANG=es-419): primera vez. Baltasar tiene que decidir si va en todos los videos.
 - Calidad (vuelta 2): todo en 8 o más (critica.md).
 
-- Reels publicados hoy: 2/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa).
+- Reels publicados hoy: 3/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa, Falla San Ramón).
+- 16:14 ARG — ✅ PUBLICADO reel "La falla San Ramón: 8.000 años acumulando tensión bajo Santiago de Chile" (ciencia de actualidad latinoamericana, EFE 17/12: ≥50 km, 8 comunas, más de 1,7 millones de personas; último gran terremoto hace ≈8.400 años; ≈5 m por evento; ≈90 veces menos energía que 2010 pero 9–17 veces más daño según un modelo de 2020; ayudó a levantar el cerro San Ramón, 2.700 m sobre la ciudad; norma NCh433:2026 desde febrero de 2027). 52 s.
+  - IG media 18112114276967613 · FB reel 1505917427540035 (post 1528206300373932_122097798771591108) · archivo videos/2026-12-18-sanramon.mp4
+  - Paleta "lapislázuli y cobre" (azul lapislázuli, cobre, magma, amarillo casco, coral, crema; cielo de atardecer). Apertura: CORTE 3D de la ciudad con la grieta encendida y un perro con casco + contador 0→8.000. Transición: la pantalla se PARTE por una falla a 45° y las mitades se corren. Tarjetas = placa de roca partida que encaja. Subtítulos abajo con recuadro cobre.
+  - 3D nuevo: tools/3d/models/sanramon.js (corte ciudad–cordillera con falla, candado y montaña que crece; traza iluminada sobre la ciudad; mapa de Sudamérica con Chile; salto de 5 m a escala real con gonfoterio y auto; esferas de energía; reloj, grúa y pila de estudios; perro con casco). Sin tramos 2D.
+  - Música: base cinematic, seed 271 (cinematic→afro→cinematic→lofi). Voz 1.04. Audio mean -15,8 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-18-sanramon/critica.md).
+  - YouTube Short (lo sube Baltasar): título "8.000 años acumulando tensión bajo Santiago de Chile 😳" · descripción en videos/shorts/index.json · copia: videos/shorts/8000 años acumulando tensión bajo Santiago de Chile.mp4
 - 13:13 ARG — ✅ PUBLICADO reel "El Amazonas se aleja de un país y apareció una isla" (geopolítica latinoamericana + ciencia: Leticia y Santa Rosa; brazo colombiano 30 % → 19,5 %; barro de los Andes; frontera de 1922 por el canal más profundo; posturas de Perú y Colombia; pronóstico 2030; cumbre del 3/12/2026 aplazada). 47,5 s.
   - IG media 18130627394016875 · FB reel 1155150710755916 (post 1528206300373932_122097684519591108) · archivo videos/2026-12-18-amazonas.mp4
   - Paleta "puerto de selva" (café con leche, verde hoja, rosa delfín, mango, turquesa, madera crema). Apertura: DELFÍN ROSADO con sombrero YA SALTANDO + cámara que sube. Transición: HOJAS gigantes que se cierran. Tarjetas = cartel de madera colgado de sogas que se hamaca. Subtítulos abajo con recuadro mango.
