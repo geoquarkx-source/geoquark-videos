@@ -92,6 +92,7 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-18
+- 12:50 ARG — 🔧 EN PRODUCCIÓN: la isla Santa Rosa / Leticia sin río Amazonas (Colombia–Perú).
 - Reels publicados hoy: 1/10 (Vaca de mar / Hainiu III).
 - 10:08 ARG — ✅ PUBLICADO reel "China bajó una vaca de mar a 7.742 metros" (tecnología de actualidad + un toque de geopolítica: Hainiu III, 5,975 t, récord de profundidad de agua según la Univ. de Ciencia y Tecnología de Hunan, anuncio del 15/12; Aconcagua + 781 m de agua; ≈790 kg/cm² = auto sobre la uña; 3–4 h para bajar; núcleos de roca; el mismo martes NOAA certificó el pedido de minería submarina de TMC, todavía sin aprobar; dos posturas). 46 s.
   - IG media 18105180590385379 · FB reel 1836949918433505 (post 1528206300373932_122097570873591108) · archivo videos/2026-12-18-vaca-marina.mp4
