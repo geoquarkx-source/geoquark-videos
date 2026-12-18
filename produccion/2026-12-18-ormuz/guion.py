@@ -70,7 +70,7 @@ G = [
 ("pantalla",None,"¿El resultado? En la pantalla de cualquier persona, el estrecho está casi *vacío*. Pero los satélites ven otra cosa: en noviembre, los puertos del Golfo cargaron casi {13 millones|trece millones} de barriles por día, sin contar a Irán."),
 ("pantalla",None,"Antes de la guerra eran {14,5|catorce coma cinco}. O sea: se recuperó una gran *parte*. No *todo*. Y cerca de la mitad de ese petróleo ahora viaja cambiando de *barco*."),
 ("pantalla",None,"Así que las dos cosas son *verdad*. El estrecho está cerrado… y el petróleo *pasa*. Pero pasa más caro, más lento, y con gente jugándose la *vida*."),
-("nuevo",None,"Y también se la juega el *mar*. Barcos enormes, a oscuras, en un pasillo angosto y lleno de minas. En agosto, una mancha de petróleo llegó hasta *Qeshm*, la isla más grande de Irán. Un petróleo derramado no le pregunta a nadie de qué *lado* está."),
+("nuevo",None,"Y también se la juega el *mar*. Barcos enormes, a oscuras, en un pasillo angosto y lleno de minas. En agosto, una mancha de petróleo llegó hasta *{Qeshm|Késhem}*, la isla más grande de Irán. Un petróleo derramado no le pregunta a nadie de qué *lado* está."),
 # 43
 ("tubo","La salida de emergencia","¿Y no se puede esquivar el estrecho? Sí. Con un *tubo*."),
 ("tubo",None,"Arabia Saudita tiene un oleoducto que cruza el país entero: {1.200|mil doscientos} kilómetros de *desierto*, del Golfo al Mar Rojo. En octubre llevó casi {6 millones|seis millones} de barriles por día. Emiratos tiene otro, más corto, que sale *después* del estrecho."),

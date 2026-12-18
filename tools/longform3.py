@@ -133,7 +133,7 @@ class Video(l2.Long2):
         g = cairo.LinearGradient(0, 860, 0, H); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(1, 0, 0, 0, 0.62); ctx.set_source(g); ctx.rectangle(0, 860, W, 220); ctx.fill()
         self.overlay(ctx, t)
         if t < self.S[-1] + self.tl.durs[-1] + 0.4: self.captions(ctx, t)
-        fo = min(prog(t, 0, 0.25), 1 - prog(t, self.total - 0.8, self.total))
+        fo = 1 - prog(t, self.total - 0.8, self.total)  # sin fundido inicial: el primer cuadro ya muestra el gancho
         if fo < 1: ctx.set_source_rgba(0, 0, 0, 1 - fo); ctx.paint()
         sf.flush(); arr[..., 3] = 255; return arr
     def stamp(self, ctx, s_, x, y, k, col, size=100, rot=-0.1):
