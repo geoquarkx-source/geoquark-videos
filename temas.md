@@ -14,6 +14,11 @@
 - (15/12) Cumbre Trump–Xi y G20 de Doral: resultados finales.
 - (15/12) Interceptores en órbita: prueba de la Cúpula Dorada en 2027.
 
+- (17/12) Guantánamo, parte 2 (hecho el 17/12): retomar si llegan las tropas o si cambia algo entre EE.UU. y Cuba. Reusar guantanamo.js.
+- (17/12) Esequibo: la CIJ dictaría sentencia entre ahora y enero de 2027 (muy buen tema apenas salga el fallo).
+- (17/12) Malvinas 1982: el papel de Chile (nace de un comentario de IG sobre "Margaret"; contar con las dos miradas).
+- (17/12) Ormuz: minas y petroleros incendiados (Just Security 17/12); falla San Ramón bajo Santiago de Chile (EFE 17/12).
+
 ## Ciencia y tecnología (alto potencial de vistas)
 - Starship: cómo funciona la recarga en órbita y por qué es clave para la Luna.
 - La base lunar de la NASA (Moon Base) y la de China (ILRS).
@@ -27,7 +32,7 @@
 - (17/12) Telescopio Roman "apaga" una estrella (ScienceDaily 12/12/2026) y récord de superconductividad China–Alemania: verificar.
 
 ## Ya publicados
-- Riemann e IA / problema del millón (17/12), Sea Lion / petróleo de Malvinas (17/12), Starship vuelo 16 / doble captura (17/12), Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C), Mudarse a Marte (largo, 18/12: MOXIE, hielo, CHAPEA, Mars-500, radiación, 110 personas, plazos de SpaceX, Olimpo y Marineris).
+- Guantánamo / cheques sin cobrar (17/12), Riemann e IA / problema del millón (17/12), Sea Lion / petróleo de Malvinas (17/12), Starship vuelo 16 / doble captura (17/12), Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C), Mudarse a Marte (largo, 18/12: MOXIE, hielo, CHAPEA, Mars-500, radiación, 110 personas, plazos de SpaceX, Olimpo y Marineris).
 
 ## Ideas de Baltasar (14/12) — para reels y videos largos
 - **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...

@@ -91,8 +91,14 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-17
-- Reels publicados hoy: 4/10 (Danstar, Starship vuelo 16, Sea Lion, Riemann e IA).
-- 21:50 ARG — 🎬 EN PRODUCCIÓN: reel "Guantánamo: la base de EE.UU. dentro de Cuba y los cheques que nadie cobra" (geopolítica de actualidad). Carpeta produccion/2026-12-17-guantanamo.
+- Reels publicados hoy: 5/10 (Danstar, Starship vuelo 16, Sea Lion, Riemann e IA, Guantánamo).
+- 22:11 ARG — ✅ PUBLICADO reel "EE.UU. le paga alquiler a Cuba y Cuba no cobra los cheques" (geopolítica del día: Guantánamo; US$ 4.085 por año ÷ 117 km² = 25 centavos por cancha; un solo cheque cobrado, 1959; tratado de 1934 y las dos posturas; plan del Pentágono de mandar cientos de soldados (CBS/NBC 16/12); agua cortada en 1964, planta desalinizadora; apagones en Cuba). 48,6 s.
+  - IG media 17948742093388021 · FB reel 1177557827985338 (post 1528206300373932_122097127551591108) · archivo videos/2026-12-17-guantanamo.mp4
+  - Paleta "Caribe y talonario" (turquesa, coral, amarillo sol, tinta azul, papel de cheque). Apertura: LLUVIA DE CHEQUES 3D sobre un cajón que se cierra de golpe. Transición: TALONARIO (seis cheques gigantes que cruzan). Tarjetas = cheque con borde perforado. Subtítulos abajo con recuadro amarillo.
+  - 3D nuevo: tools/3d/models/guantanamo.js (escritorio con cajón y sello; Cuba en relieve real con luces y apagón; base con cerca, soldaditos en paracaídas, válvula, planta, día/noche; 16.384 canchas con zoom hasta una moneda; tratado con candado de dos llaves) + _cuba.js (contornos 1:10m). Sin tramos 2D.
+  - Música: base afro, seed 241 (afro→cinematic→afro→synthwave). Voz 1.04. Audio mean -16,2 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-17-guantanamo/critica.md).
+  - YouTube Short (lo sube Baltasar; CONVIENE CUANTO ANTES, es noticia del día): título "EE.UU. le paga alquiler a Cuba y nadie cobra los cheques 💸" · descripción en videos/shorts/index.json · copia: videos/shorts/EEUU le paga alquiler a Cuba y nadie cobra los cheques.mp4
 - 19:13 ARG — ✅ PUBLICADO reel "¿Una IA resolvió el problema del millón de dólares?" (ciencia/tecnología de actualidad: hipótesis de Riemann, 1859, 167 años; prueba de Levent Alpöge con Claude (Anthropic) del 20/11, 17 millones de líneas = +6 meses a 1 línea por segundo = torre de 34 m; revisión automática sin errores; segunda prueba de OpenAI el 12/12, 145 páginas; nadie cobró el millón; no rompe claves). 50 s.
   - IG media 18180510022454281 · FB reel 29240402792308660 (post 1528206300373932_122097040833591108) · archivo videos/2026-12-17-riemann.mp4
   - Paleta "pizarra y tiza" (verde pizarra, blanco tiza, amarillo, rosa y celeste tiza, madera; robots naranja y turquesa). Apertura: PREMIO 3D (montaña de billetes) con tres matemáticos que saltan y se caen + contador de años. Transición: BORRADOR que barre. Tarjetas tipo pizarrón con marco de madera. Subtítulos abajo con recuadro amarillo.

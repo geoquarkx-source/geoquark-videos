@@ -204,3 +204,15 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Cámara que sigue un objeto que crece: clave con [..., 0, 'top'] en riemann.js.
 - Subtítulos con maxc=21: ya no quedan palabras sueltas en la segunda línea.
 - Pendiente: 50 s y 130 palabras; la próxima, 6 frases y ≤110 palabras.
+
+## 2026-12-17 — reel Guantánamo (qué mejoró respecto del anterior)
+- Estadísticas al momento: Danstar 1.185 de alcance / 25,7 s; Sea Lion 418 / 18,0 s; Starship 156 / 13,2 s; Riemann 108 / 9,2 s (3 h). Lo que retiene es geopolítica latinoamericana con un OBJETO concreto y algo absurdo; lo abstracto (Riemann) retiene poco. → Tocaba geopolítica: noticia del día (tropas a Guantánamo) contada desde un cheque que nadie cobra.
+- Gancho: la contradicción está en la primera frase y en el cuadro 0 (cheque gigante + "EE.UU. le paga alquiler a Cuba"), que también sirve de miniatura. Medir el salteo de 3 s contra Danstar.
+- Número chico hecho sorprendente: dividirlo por algo cotidiano (US$ 4.085 ÷ 16.000 canchas = 25 centavos). Reusar "por cancha / por persona / por día".
+- Zoom logarítmico de cámara (clave con [..., 0, 'log'] en params.py): de 2 km de altura a una cancha sin marear. Reusable para "potencias de diez".
+- País en relieve 3D real con una zona como pieza aparte que se levanta: mapa_cuba.py saca cualquier país a 1:10m (npm pack world-atlas en /tmp/wa).
+- Norma legal hecha objeto: "solo termina si los dos aceptan" = candado de dos llaves.
+- Medir silencios de los wav ANTES del primer render 3D; los golpes (portazos) tienen que caer al menos 0,5 s antes del corte, si no los tapa la transición.
+- Ojo con fuentes que se contradicen: dos medios dicen que el alquiler es "al mes"; es al año.
+- Dos renders completos de 3D (9 min cada uno): la próxima, probar las tarjetas sobre los cuadros de prev.py antes del primer render.
+- Pendiente: 48,6 s y ~125 palabras; seguir bajando.
