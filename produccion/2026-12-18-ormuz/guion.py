@@ -23,6 +23,7 @@ G = [
 ("escala","Un quinto del mundo","Vamos a los números. En {2024|dos mil veinticuatro} pasaban por acá unos {20 millones|veinte millones} de barriles *por día*. Uno de cada *cinco* barriles que usaba el mundo."),
 ("escala",None,"¿Cuánto es eso? Imaginá piscinas olímpicas. Una. Diez. Cien. Harían falta más de {1.200|mil doscientas} piscinas llenas de petróleo. Todos los *días*."),
 ("escala",None,"Otra forma de verlo: un superpetrolero lleva unos {2 millones|dos millones} de barriles. Hacían falta unos *diez* por día. Uno cada dos horas y media, de día y de noche, sin *parar*."),
+("extra",None,"¿Y para qué tanto? Un barril tiene {159|ciento cincuenta y nueve} litros, y de ahí no sale solo *gasolina*. Salen plásticos, asfalto, ropa deportiva, envases, juguetes. Mirá a tu alrededor: seguro tenés algo hecho de petróleo al alcance de la *mano*."),
 ("escala2",None,"Y no era solo petróleo. También pasaba un quinto del *gas* que viaja en barco, y cerca de un *tercio* de los fertilizantes que cruzan el mar. O sea: *comida*."),
 ("escala2",None,"El gas tiene un problema extra: no hay tubo de repuesto. Casi todo salía de una sola planta gigante, en *Catar*. La atacaron en marzo, y dos de sus unidades van a tardar unos *tres años* en repararse."),
 ("escala2",None,"¿Y a dónde iba? Casi todo, a *Asia*: más de ocho de cada diez barriles. China, India, Japón y Corea del Sur eran los que más compraban. Guardate ese dato, porque explica quién la pasó *peor*."),
@@ -96,6 +97,7 @@ G = [
 ("marinos","Atrapados","Nos falta alguien. El que *maneja* el barco."),
 ("marinos",None,"En abril, la Organización Marítima Internacional contaba unos {20.000|veinte mil} marinos *atrapados* en el Golfo. En julio todavía eran por lo menos {6.000|seis mil}. Gente de India, de Filipinas, de muchos países que no están en *guerra*."),
 ("marinos",None,"La {ONU|onu} denunció algo peor: *nueve* barcos abandonados por sus dueños, con {93|noventa y tres} tripulantes a bordo. Sin comida suficiente, sin agua, sin cobrar. Y sin poder *llamar* a su casa."),
+("extra",None,"¿Y por qué no se *bajan*, y listo? Porque un barco así no se puede dejar solo: alguien tiene que vigilar la carga y cuidar que no choque. Y para bajarse hace falta un puerto que los reciba, papeles, y alguien que pague el *vuelo*."),
 ("marinos",None,"Más de *veinte* marinos murieron este año. No eran soldados. Estaban *trabajando*."),
 ("marinos",None,"Casi todo lo que tenés cerca viajó en un barco: tu teléfono, tu ropa, quizás tu café. Y lo trajo gente que casi nunca *vemos*. Este año, les tocó estar en el *medio*."),
 # 59

@@ -95,7 +95,7 @@ class Ormuz(l3.Video):
             while len(W_) > 2 or max(tw_(c, q, sz, FT) for q in W_) > 980: sz -= 4; W_ = wrap(c, name, sz, 980, FT)
             y0 = 500 - (len(W_) - 1) * sz * .5 + sz * .2
             for q, L in enumerate(W_):
-                k = eout(prog(u, .0 + q * .12, .45 + q * .12)); c.save(); c.rectangle(x0 - 20, y0 + q * sz - sz, 1100, sz * 1.25); c.clip(); txt(c, L, x0, y0 + q * sz + (1 - k) * sz * 1.1 - ko * sz * 1.2, sz, CREAM, 1, font=FT); c.restore()
+                k = eout(prog(u, .0 + q * .12, .45 + q * .12)); c.save(); c.rectangle(x0 - 20, y0 + q * sz - sz * 1.12, 1100, sz * 1.36); c.clip(); txt(c, L, x0, y0 + q * sz + (1 - k) * sz * 1.1 - ko * sz * 1.2, sz, CREAM, 1, font=FT); c.restore()
             k = eout(prog(u, .2, .6)) * (1 - ko); line(c, [(x0, y0 + (len(W_) - 1) * sz + 44), (x0 + 900 * k, y0 + (len(W_) - 1) * sz + 44)], ORG, 10, k)
             for q in range(5): kk = eout(prog(u, .15 + q * .06, .5 + q * .06)) * (1 - ko); flag(c, x0 + q * 92, 250 - 260 * (1 - kk) + 8 * math.sin(u * 5 + q), 66, n * 3 + q * 4) if kk > .01 else None
             txt(c, "26° 34′ N  ·  56° 15′ E", x0, y0 + (len(W_) - 1) * sz + 106, 32, TEAL, k, font=MONO, shadow=False); c.restore()
@@ -114,11 +114,12 @@ class Ormuz(l3.Video):
             f = t / last; X = lambda q: 130 + (W - 260) * q; Y = lambda q: 1062 - 9 * math.sin(q * 14); line(c, [(X(q), Y(q)) for q in np.linspace(0, 1, 60)], CREAM, 2, .35, [2, 10]); line(c, [(X(q), Y(q)) for q in np.linspace(0, f, max(2, int(60 * f)))], TEAL, 4, .9)
             txt(c, "GOLFO", 44, 1070, 20, DIM, .9, font=MONO, shadow=False); txt(c, "OCÉANO", W - 34, 1070, 20, DIM, .9, anchor="r", font=MONO, shadow=False); tanker(c, X(f), Y(f), 66, off=False)
 
-V = Ormuz(G, parse, HERE, PAL, fonts=FT, lead=2.4, gap=.8, seed=SEED, covers=COVERS)
+V = Ormuz(G, parse, HERE, PAL, fonts=FT, lead=2.4, gap=.88, seed=SEED, covers=COVERS)
 # Las frases agregadas después (clave "nuevo") llevan id 200, 201…; el resto conserva su número original.
-IDS, _a, _b = {}, 0, 200
+IDS, _a, _b, _c = {}, 0, 200, 300
 for _p, _g in enumerate(G):
     if _g[0] == "nuevo": IDS[_b] = _p; _b += 1
+    elif _g[0] == "extra": IDS[_c] = _p; _c += 1
     else: IDS[_a] = _p; _a += 1
 class _S:
     def __getitem__(self, i): return V.S[IDS[i]] if i in IDS else V.total
@@ -584,7 +585,7 @@ def ducha(c, t):
 def o(c, t, A): x, y, v = A("cebo"); tag(c, "SEÑUELO: “SOY UN PETROLERO”", x, y, K(t, w(203, "imita") - .2) * OUT(t, w(203, "explota") - .1), YEL, 90, -130, 40); x, y, v = A("fondo"); tag(c, "¿UN BARCO?", x, y, K(t, w(203, "cree") - .1) * OUT(t, w(203, "explota")), RED, 120, -90, 40); chip(c, "LA TRAMPA PARA LA TRAMPA", W / 2, 180, 46, CREAM, K(t, w(203, "trampa") - .2) * OUT(t, w(203, "imita") - .3), "c")
 sc3(203, "minas", lambda r: dict(shot="senuelo", boom=r(w(203, "explota") + .2)), o)
 def o46(c, t): cards(c, t, [(w(204, "12") - .2, "edad promedio", "12 años", "no es chatarra", TEAL), (w(204, "2.000") - .3, "una sola naviera gastó", "≈ US$ 2.000 M", "en tres meses", YEL)], x=110, y=180, cw=520, ch=180, vs=66)
-_o45 = SC[45]["o"]; SC[45]["o"] = lambda c, t, A: _o45(c, t, A) if t < S[204] - .2 else o46(c, t)
+sc3(204, "mar", lambda r: dict(shot="fila", cam=[[0, [34, 5, 22], [2, 4, -8], 48], [7, [20, 10, 34], [4, 3, -14], 50], [15, [-6, 16, 40], [4, 3, -18], 52]]), lambda c, t, A: o46(c, t), cut="diag")
 @sc2(205, cut="diag")
 def llave_ais(c, t):
     on = t < w(205, "apagarla"); person(c, 420, 900, 560, ORG if 0 else TEAL, h(0xc99268), INK, t=t, ar=1.5 + .15 * math.sin(t * 3), ar2=.3, face="ok" if t < w(205, "peligro") else "o"); rr(c, 330, 285, 180, 50, 12, CREAM, 1, INK, 5); rr(c, 310, 325, 220, 18, 8, INK, 1)
@@ -653,6 +654,30 @@ def pronos(c, t):
     k = K(t, w(212, "frágil") - .8)
     if k > 0:
         a = .06 * math.sin(t * 7); c.save(); c.translate(1500, 560); c.rotate(a); rr(c, -230, -170, 460, 340, 20, h(0xc9945c), 1, INK, 8); line(c, [(-230, -60), (230, -60)], h(0xa8763f), 10); T(c, "FRÁGIL", 0, 70, 96, RED, 1, anchor="c", font=FT, shadow=False); poly(c, [(-60, -150), (60, -150), (26, -100), (26, -84), (-26, -84), (-26, -100)], CREAM, 1, INK, 4); c.restore(); chip(c, "DEPENDE DE QUE LOS DESVÍOS SIGAN ABIERTOS", 1440, 820, 34, YEL, K(t, w(212, "caminos") - .2), "c")
+@sc2(300, "carta", cut="circle")
+def cosas(c, t):
+    k = B(t, S[300] - .1, .6); cx, cy = 960, 560; c.save(); c.translate(cx, cy); c.scale(k, k); rr(c, -120, -190, 240, 380, 26, ORG, 1, INK, 9); [line(c, [(-118, q), (118, q)], INK, 8) for q in (-70, 70)]; disc(c, 0, 0, 44, CREAM); disc(c, 0, 8, 20, INK); poly(c, [(-17, 0), (17, 0), (0, -32)], INK); c.restore(); chip(c, "1 BARRIL = 159 LITROS", cx, 190, 48, INK, K(t, w(300, "159") - .2), "c", CREAM)
+    L = [("GASOLINA", "gasolina", 380, 330, RED), ("PLÁSTICOS", "plásticos", 1540, 330, TEAL), ("ASFALTO", "asfalto", 300, 610, STEEL), ("ROPA DEPORTIVA", "ropa", 1620, 610, BLUE), ("ENVASES", "envases", 560, 800, GREEN), ("JUGUETES", "juguetes", 1360, 800, YEL)]
+    for j, (n, q, x, y, col) in enumerate(L):
+        t0 = w(300, q) - .25; u = eout(prog(t, t0, t0 + .5))
+        if u <= 0: continue
+        xx, yy = cx + (x - cx) * u, cy + (y - cy) * u + 8 * math.sin(t * 2 + j); line(c, [(cx + (x - cx) * .22, cy + (y - cy) * .22), (xx, yy)], SEA, 5, .5, [3, 14]); c.save(); c.translate(xx, yy); c.scale(max(.01, back(u)), max(.01, back(u))); disc(c, 0, 0, 92, INK); disc(c, 0, 0, 84, CREAM)
+        if j == 0: rr(c, -34, -50, 52, 96, 8, col, 1, INK, 5); rr(c, -24, -40, 32, 26, 4, ICE, 1, INK, 3); line(c, [(18, -20), (42, -10), (42, 30)], INK, 7)
+        elif j == 1: rr(c, -22, -34, 44, 84, 14, col, 1, INK, 5); rr(c, -12, -56, 24, 20, 5, RED, 1, INK, 4)
+        elif j == 2: poly(c, [(-60, 50), (60, 50), (16, -50), (-16, -50)], INK); [line(c, [(0, q), (0, q + 16)], YEL, 5) for q in (-40, -8, 26)]
+        elif j == 3: poly(c, [(-30, -40), (30, -40), (60, -8), (38, 10), (30, 0), (30, 50), (-30, 50), (-30, 0), (-38, 10), (-60, -8)], col, 1, INK, 5); T(c, "10", 0, 24, 40, WH, 1, anchor="c", font=FT, shadow=False)
+        elif j == 4: rr(c, -40, -28, 80, 76, 8, col, 1, INK, 5); rr(c, -46, -44, 92, 18, 6, CREAM, 1, INK, 5)
+        else: disc(c, -4, 14, 38, INK); disc(c, -4, 14, 33, col); disc(c, 24, -24, 26, INK); disc(c, 24, -24, 21, col); poly(c, [(44, -26), (66, -20), (44, -12)], ORG, 1, INK, 4); disc(c, 28, -30, 4, INK)
+        c.restore(); chip(c, n, xx, yy + 118, 32, INK, K(t, t0 + .25), "c", CREAM)
+def o(c, t, A): [chip(c, a, 420, 260 + j * 100, 42, [CREAM, YEL, TEAL, ORG][j], K(t, w(301, b_) - .2), "c") for j, (a, b_) in enumerate((("NO SE PUEDE DEJAR SOLO", "solo"), ("HACE FALTA UN PUERTO", "puerto"), ("PAPELES", "papeles"), ("Y ALGUIEN QUE PAGUE", "pague")))]
+sc3(301, "mar", lambda r: dict(shot="marino", sin=0, cam=[[0, [-3.2, 3.5, 9.5], [-1.2, 2.9, 2], 46], [14, [-1.2, 3.3, 8], [-.8, 2.9, 2], 44]]), o)
+@sc2(14, "mar", cut="circle")
+def reservas(c, t):
+    f = prog(t, w(14, "12") - .4, w(14, "12") + .9); T(c, "EL PETRÓLEO GUARDADO BAJO TIERRA", 110, 190, 54, CREAM, K(t, S[14]), font=FT)
+    for i in range(100):
+        q = eout(prog(t, S[14] + i * .012, S[14] + .3 + i * .012)); x, y = 120 + (i % 20) * 56, 250 + (i // 20) * 118; on = i < 12 * f + .01 and f > 0; dy = -10 * abs(math.sin(t * 3 + i)) if on else 0
+        if q > 0: rr(c, x, y + dy + 50 * (1 - q), 48, 100 * q, 8, YEL if on else h(0x2c6f78), 1, INK, 4); line(c, [(x + 2, y + dy + 34), (x + 46, y + dy + 34)], INK, 3, .5); line(c, [(x + 2, y + dy + 66), (x + 46, y + dy + 66)], INK, 3, .5)
+    card(c, 1330, 260, 490, 200, "reservas del mundo", "≈ 12 %", YEL, K(t, w(14, "12") - .2), "en esta región", 96); k = K(t, w(14, "puerta") - .4); card(c, 1330, 490, 490, 180, "la salida", "ANGOSTA", RED, k, "obra de la misma fuerza", 80)
 V.set_scenes({(IDS[int(i)] + i - int(i) if isinstance(i, float) else IDS[i]): q for i, q in SC.items()})
 
 if __name__ == "__main__":
