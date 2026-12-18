@@ -92,6 +92,7 @@
 
 ## 2026-12-17
 - Reels publicados hoy: 4/10 (Danstar, Starship vuelo 16, Sea Lion, Riemann e IA).
+- 21:50 ARG — 🎬 EN PRODUCCIÓN: reel "Guantánamo: la base de EE.UU. dentro de Cuba y los cheques que nadie cobra" (geopolítica de actualidad). Carpeta produccion/2026-12-17-guantanamo.
 - 19:13 ARG — ✅ PUBLICADO reel "¿Una IA resolvió el problema del millón de dólares?" (ciencia/tecnología de actualidad: hipótesis de Riemann, 1859, 167 años; prueba de Levent Alpöge con Claude (Anthropic) del 20/11, 17 millones de líneas = +6 meses a 1 línea por segundo = torre de 34 m; revisión automática sin errores; segunda prueba de OpenAI el 12/12, 145 páginas; nadie cobró el millón; no rompe claves). 50 s.
   - IG media 18180510022454281 · FB reel 29240402792308660 (post 1528206300373932_122097040833591108) · archivo videos/2026-12-17-riemann.mp4
   - Paleta "pizarra y tiza" (verde pizarra, blanco tiza, amarillo, rosa y celeste tiza, madera; robots naranja y turquesa). Apertura: PREMIO 3D (montaña de billetes) con tres matemáticos que saltan y se caen + contador de años. Transición: BORRADOR que barre. Tarjetas tipo pizarrón con marco de madera. Subtítulos abajo con recuadro amarillo.
