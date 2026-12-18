@@ -43,18 +43,24 @@ class Video(l2.Long2):
     def set_scenes(self, sc):
         ks = sorted(sc); out = []
         for n, i in enumerate(ks):
-            s = dict(sc[i]); s["i"] = i; s["chap"] = bool(self.G[i][1]) and i > 0
-            s["ts"] = 0.0 if i == 0 else self.S[i] - (self.lead - 0.15 if s["chap"] else 0.28); out.append(s)
+            s = dict(sc[i]); sub = isinstance(i, float); i = int(i); s["i"] = i; s["chap"] = bool(self.G[i][1]) and i > 0 and not sub  # clave 12.5 = segunda escena de la línea 12; su comienzo va en "at"
+            s["ts"] = s["at"] if sub else 0.0 if i == 0 else self.S[i] - (self.lead - 0.15 if s["chap"] else 0.28); out.append(s)
         for n, s in enumerate(out):
             s["te"] = out[n + 1]["ts"] if n + 1 < len(out) else self.total
             s["cut"] = s.get("cut") or self.cuts[(n * 7 + self.seed) % len(self.cuts)]
             if "m" in s:
                 off = s.get("off", 0); s["nf"] = int((s["te"] - s["ts"] + 0.5) * FPS) + 1
                 prm = s["p"](lambda x, s=s, off=off: round(x - s["ts"] + off, 3)); prm["off"] = off
-                src = "".join(open(os.path.join(HERE, "3d", "models", f)).read() for f in (s["m"] + ".js", "_kit.js"))
+                src = "".join(open(os.path.join(HERE, "3d", "models", f)).read() for f in self._deps(s["m"]))
                 key = hashlib.md5(json.dumps([s["m"], OW, OH, prm, src]).encode()).hexdigest()[:12]
                 s["prm"] = prm; s["dir"] = os.path.join(CACHE, f"v3_{s['i']:03d}_{s['m']}_{key}")
         self.scenes = out
+    def _deps(self, m):  # el modelo + los kits _*.js que importa (entran en la clave de caché)
+        import re; L = [m + ".js", "_kit.js"]
+        for f in L:
+            for q in re.findall(r"from '\./(_\w+\.js)'", open(os.path.join(HERE, "3d", "models", f)).read()):
+                if q not in L: L.append(q)
+        return L
     def jobs(self, path, frames=None, rev=False):
         J = []
         for s in self.scenes:
