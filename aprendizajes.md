@@ -234,3 +234,14 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - VOZ: con lang="es" el motor pronuncia c/z a la española ("Ormuth"). gq.tts acepta ahora lang="es-419" (o la variable GQ_LANG=es-419): pronuncia "Ormus", como en Latinoamérica. Este largo ya lo usa; el valor por defecto NO se cambió: falta que Baltasar lo escuche y decida si va en todos.
 - Textos sobre fondos claros: placa oscura con borde de color (no el resplandor oscuro, que se veía como una mancha).
 - Nunca dejar un gráfico vacío esperando el dato: poner la pregunta grande ("¿CUÁNTO SUBIÓ?") hasta que entra la primera barra.
+
+## 2026-12-18 — reel Amazonas / isla Santa Rosa (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Danstar 1.194 de alcance / 25,8 s; Sol artificial 1.016 / 22,7 s; Sea Lion 1.026 / 21,2 s; Vaca de mar 898 / 16,6 s y salteo 25,5 % (el más bajo hasta hoy) en ~3 h; Guantánamo 187 / 15,1 s. → Tocaba geopolítica latinoamericana con algo concreto y absurdo (un río que "se muda") y un personaje animal en el cuadro 0, como el manatí.
+- Primer reel centrado en Colombia y Perú: medir si abre público nuevo.
+- Terreno vivo: hgt(x,z,m,isl) recalcula el relieve en cada cuadro (ríos, mareas, inundaciones, sequías). ~300 ms por cuadro.
+- Porcentajes → 10 objetos en dos muelles y un personaje que se roba uno: se entiende sin leer. Reusar para cualquier "X de cada 10".
+- Dos posturas como piezas que encajan o se separan, con el mismo tiempo para cada país.
+- Etiqueta del pronóstico: "Pronóstico, no un hecho" en la fuente y "podría" en la voz.
+- Que se vea agua alrededor de una isla: cámara casi cenital y palmeras chicas; de costado se confunde con la costa.
+- No poner comillas a una frase que resume una postura.
+- Pendiente: 47,5 s y ~135 palabras; seguir bajando. Bajo el 3D, el agua en corte necesita un color más claro que la tierra.

@@ -92,8 +92,14 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-18
-- 12:50 ARG — 🔧 EN PRODUCCIÓN: la isla Santa Rosa / Leticia sin río Amazonas (Colombia–Perú).
-- Reels publicados hoy: 1/10 (Vaca de mar / Hainiu III).
+- Reels publicados hoy: 2/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa).
+- 13:13 ARG — ✅ PUBLICADO reel "El Amazonas se aleja de un país y apareció una isla" (geopolítica latinoamericana + ciencia: Leticia y Santa Rosa; brazo colombiano 30 % → 19,5 %; barro de los Andes; frontera de 1922 por el canal más profundo; posturas de Perú y Colombia; pronóstico 2030; cumbre del 3/12/2026 aplazada). 47,5 s.
+  - IG media 18130627394016875 · FB reel 1155150710755916 (post 1528206300373932_122097684519591108) · archivo videos/2026-12-18-amazonas.mp4
+  - Paleta "puerto de selva" (café con leche, verde hoja, rosa delfín, mango, turquesa, madera crema). Apertura: DELFÍN ROSADO con sombrero YA SALTANDO + cámara que sube. Transición: HOJAS gigantes que se cierran. Tarjetas = cartel de madera colgado de sogas que se hamaca. Subtítulos abajo con recuadro mango.
+  - 3D nuevo: tools/3d/models/amazonas.js (río que se recalcula en cada cuadro y cambia de brazo, isla que sale, lecho agrietado, ciudad con muelle y botes; Sudamérica en relieve real con zoom a la triple frontera; diez bidones; corte del río con derrumbe; piezas de isla) + _sudamerica.js. Sin tramos 2D.
+  - Música: base lofi, seed 261. Voz 1.04. Audio mean -15,9 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-18-amazonas/critica.md).
+  - YouTube Short (lo sube Baltasar): título "El río Amazonas se aleja de Colombia y apareció una isla 🐬🏝️" · descripción en videos/shorts/index.json · copia: videos/shorts/El río Amazonas se aleja de Colombia y apareció una isla.mp4
 - 10:08 ARG — ✅ PUBLICADO reel "China bajó una vaca de mar a 7.742 metros" (tecnología de actualidad + un toque de geopolítica: Hainiu III, 5,975 t, récord de profundidad de agua según la Univ. de Ciencia y Tecnología de Hunan, anuncio del 15/12; Aconcagua + 781 m de agua; ≈790 kg/cm² = auto sobre la uña; 3–4 h para bajar; núcleos de roca; el mismo martes NOAA certificó el pedido de minería submarina de TMC, todavía sin aprobar; dos posturas). 46 s.
   - IG media 18105180590385379 · FB reel 1836949918433505 (post 1528206300373932_122097570873591108) · archivo videos/2026-12-18-vaca-marina.mp4
   - Paleta "abismo de neón" (azul noche, violeta, lima ácido, magenta, cian). Apertura: CAÍDA 3D del robot junto a un manatí con casco + contador de profundidad. Transición: CORTINA DE BURBUJAS gigantes. Tarjetas = ventana de batiscafo (marco de color con bulones). Subtítulos abajo con recuadro lima.

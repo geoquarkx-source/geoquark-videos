@@ -19,6 +19,8 @@
 - (17/12) Malvinas 1982: el papel de Chile (nace de un comentario de IG sobre "Margaret"; contar con las dos miradas).
 - (17/12) Ormuz: minas y petroleros incendiados (Just Security 17/12); falla San Ramón bajo Santiago de Chile (EFE 17/12).
 
+- (18/12) Santa Rosa / Leticia, parte 2 (hecho el 18/12): retomar cuando se haga la cumbre Colombia–Perú (aplazada, sin fecha). Reusar amazonas.js.
+
 ## Ciencia y tecnología (alto potencial de vistas)
 - Starship: cómo funciona la recarga en órbita y por qué es clave para la Luna.
 - La base lunar de la NASA (Moon Base) y la de China (ILRS).
@@ -35,7 +37,7 @@
 - (18/12) Perú y Bolivia: nuevo paso fronterizo en la Amazonía, encuentro presidencial previsto para el 22/12 (Caretas; verificar).
 
 ## Ya publicados
-- Ormuz: el estrecho cerrado y los barcos fantasma (largo, 19/12; ya usados minas, seguro, flota de 230, oleoductos, precio 2026, CEPAL, marinos, derecho del mar, candados), Vaca de mar / Hainiu III y minería submarina (18/12), Guantánamo / cheques sin cobrar (17/12), Riemann e IA / problema del millón (17/12), Sea Lion / petróleo de Malvinas (17/12), Starship vuelo 16 / doble captura (17/12), Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C), Mudarse a Marte (largo, 18/12: MOXIE, hielo, CHAPEA, Mars-500, radiación, 110 personas, plazos de SpaceX, Olimpo y Marineris).
+- Amazonas / isla Santa Rosa y Leticia (18/12), Ormuz: el estrecho cerrado y los barcos fantasma (largo, 19/12; ya usados minas, seguro, flota de 230, oleoductos, precio 2026, CEPAL, marinos, derecho del mar, candados), Vaca de mar / Hainiu III y minería submarina (18/12), Guantánamo / cheques sin cobrar (17/12), Riemann e IA / problema del millón (17/12), Sea Lion / petróleo de Malvinas (17/12), Starship vuelo 16 / doble captura (17/12), Túnel a través de la Tierra, Luna desaparece, Satélites, Ormuz, Bukele en Haití, La nueva carrera a la Luna (largo), Cables submarinos, Taiwán y los chips, Agujero negro, Si la Tierra dejara de girar, Groenlandia (14/12), Submarino (14/12), Canal de Panamá sin agua (14/12), Si se derritiera todo el hielo (14/12), Si hoy cayera el asteroide de los dinosaurios (14/12; ya usados DART/Hera/2024 YR4: no repetir como tema principal), Danstar / Estrecho de Magallanes (17/12), The Line / NEOM (largo, 15/12), Hidrovía Paraguay-Paraná (14/12: convoy vs camiones, 80 %, Tarija, dragado y concesión), Sol artificial / fusión HH70 (15/12; ya usados SPARC, BEST, 150 M °C), Mudarse a Marte (largo, 18/12: MOXIE, hielo, CHAPEA, Mars-500, radiación, 110 personas, plazos de SpaceX, Olimpo y Marineris).
 
 ## Ideas de Baltasar (14/12) — para reels y videos largos
 - **"¿Qué pasaría si...?" también en videos largos** (no solo geopolítica): ej. si la Tierra dejara de girar (versión larga), si desapareciera internet, si cayera un asteroide, si viviéramos en Marte, si se derritiera todo el hielo...
