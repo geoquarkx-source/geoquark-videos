@@ -100,7 +100,7 @@ class Ormuz(l3.Video):
             for q in range(5): kk = eout(prog(u, .15 + q * .06, .5 + q * .06)) * (1 - ko); flag(c, x0 + q * 92, 250 - 260 * (1 - kk) + 8 * math.sin(u * 5 + q), 66, n * 3 + q * 4) if kk > .01 else None
             txt(c, "26° 34′ N  ·  56° 15′ E", x0, y0 + (len(W_) - 1) * sz + 106, 32, TEAL, k, font=MONO, shadow=False); c.restore()
     def overlay(self, c, t):
-        n = max([0] + [q for q, i in enumerate(self.chap) if t >= self.S[i] - self.lead + .15]); last = self.S[-1]; off0, on0 = w(0, "señal"), w(87, "señal")
+        n = max([0] + [q for q, i in enumerate(self.chap) if t >= self.S[i] - self.lead + .15]); last = S[91]; off0, on0 = w(0, "señal"), w(87, "señal")
         if t > last: return
         u = min([abs(t - (self.S[i] - self.lead + .15) - .9) for i in self.chap[1:]] + [9]); k = K(t, .8, .5) * ease(clamp((u - 1.5) / .3)) * (1 - K(t, last - .4, .3))
         if k > 0:
@@ -114,19 +114,27 @@ class Ormuz(l3.Video):
             f = t / last; X = lambda q: 130 + (W - 260) * q; Y = lambda q: 1062 - 9 * math.sin(q * 14); line(c, [(X(q), Y(q)) for q in np.linspace(0, 1, 60)], CREAM, 2, .35, [2, 10]); line(c, [(X(q), Y(q)) for q in np.linspace(0, f, max(2, int(60 * f)))], TEAL, 4, .9)
             txt(c, "GOLFO", 44, 1070, 20, DIM, .9, font=MONO, shadow=False); txt(c, "OCÉANO", W - 34, 1070, 20, DIM, .9, anchor="r", font=MONO, shadow=False); tanker(c, X(f), Y(f), 66, off=False)
 
-V = Ormuz(G, parse, HERE, PAL, fonts=FT, lead=2.3, gap=.72, seed=SEED, covers=COVERS)
-S = list(V.S) + [V.total]; w = V.w; E = V.E
+V = Ormuz(G, parse, HERE, PAL, fonts=FT, lead=2.4, gap=.8, seed=SEED, covers=COVERS)
+# Las frases agregadas después (clave "nuevo") llevan id 200, 201…; el resto conserva su número original.
+IDS, _a, _b = {}, 0, 200
+for _p, _g in enumerate(G):
+    if _g[0] == "nuevo": IDS[_b] = _p; _b += 1
+    else: IDS[_a] = _p; _a += 1
+class _S:
+    def __getitem__(self, i): return V.S[IDS[i]] if i in IDS else V.total
+S = _S(); w = lambda i, *a, **k: V.w(IDS[i], *a, **k); E = lambda i: V.E(IDS[i])
 T, card, chip, tag, stamp = txt, V.card, V.chipx, V.tag, V.stamp
 def cnt(c, ct, t, k=1):
     q = eout(prog(t, ct[7], ct[7] + .4)) * k
-    if q > 0: c.save(); c.translate(ct[0], ct[1]); c.scale(1.7, 1); glow(c, 0, 0, ct[2] * .5, ct[2] * 1.5, INK, .62 * q); c.restore()
+    if q > 0:
+        ww = max(tw_(c, ct[4] + num(ct[3]) + ct[5], ct[2], FT), tw_(c, ct[6], max(24, ct[2] * .22), l2.FB)) + 70; rr(c, ct[0] - ww / 2, ct[1] - ct[2] * .92, ww, ct[2] * (1.72 if ct[6] else 1.2), 22, h(0x0c252d), .86 * q, ct[9], 4)
     V.counter_draw(c, ct, t, k)
 def cards(c, t, L, x=1430, y=170, cw=430, ch=158, gap=20, vs=58):
     for j, (t0, a, b_, u, col) in enumerate(L): card(c, x, y + j * (ch + gap), cw, ch, a, b_, col, K(t, t0, .45), u, vs)
 def num(v, dec=0): return f"{v:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 def big(c, s_, x, y, size, col, k, sub=None):
     if k <= 0: return
-    c.save(); c.translate(x, y); q = back(k); c.scale(q, q); c.save(); c.scale(1.8, 1); glow(c, 0, -size * .3, 0, size * 1.6, INK, .6 * min(1, k)); c.restore(); T(c, s_, 0, 0, size, col, min(1, k * 2), anchor="c", font=FT)
+    c.save(); c.translate(x, y); q = back(k); c.scale(q, q); ww = max(tw_(c, s_, size, FT), tw_(c, sub, max(30, size * .25), l2.FB) if sub else 0) + size * .5; rr(c, -ww / 2, -size * .95, ww, size * (1.75 if sub else 1.22), 24, h(0x0c252d), .86 * min(1, k), col, 5); T(c, s_, 0, 0, size, col, min(1, k * 2), anchor="c", font=FT)
     if sub: T(c, sub, 0, size * .52, max(30, size * .25), WH, min(1, k * 2), anchor="c")
     c.restore()
 def esquema(c, t, s_="esquema, sin escala exacta"): T(c, s_, 60, 900, 24, DIM, .9)
@@ -187,8 +195,8 @@ def o(c, t, A):
     x, y, v = A("hor"); tag(c, "EL ÚNICO DESAGÜE", x, y, K(t, w(6, "solo") - .1), RED, -150, 150, 40)
 sc3(5, "mapa", lambda r: dict(shot="golfo", pop={k: r(w(6, v) - .2) for k, v in POP.items()}, flow=r(w(6, "bañera") - .5), ring=r(w(6, "solo") - .2), cam=[[0, [4, 52, 42], [2, 0, 2], 44], [r(S[6]), [4, 44, 34], [3, 0, -2], 44], [r(w(6, "Irán")), [3, 32, 24], [3, 0, -4], 44], [r(S[7]), [14, 18, 14], [13, 0, -4], 44]]), o)
 def o(c, t, A):
-    x, y, v = A("iran"); chip(c, "IRÁN", x, y, 54, GREEN, K(t, w(7, "Irán") - .1) * OUT(t, S[8] + .5), "c"); x, y, v = A("oman"); chip(c, "OMÁN", x, y, 50, ORG, K(t, w(7, "Omán") - .1), "c"); x, y, v = A("estrecho"); tag(c, "EL ESTRECHO", x, y, K(t, w(7, "estrecho") - .1) * OUT(t, S[8] - .2), RED, -190, 130, 40)
-    x, y, v = A("entra"); tag(c, "ENTRAN", x, y, K(t, w(8, "entrar") - .1), CREAM, -150, -120, 38); x, y, v = A("sale"); tag(c, "SALEN", x, y, K(t, w(8, "salir") - .1), YEL, -190, 150, 38); card(c, 1400, 620, 440, 170, "cada carril", "< 4 km", YEL, K(t, w(8, "4") - .2), "de ancho", 70); x, y, v = A("medio"); tag(c, "FRANJA DE SEPARACIÓN", x, y, K(t, w(8, "franja") - .1), RED, 60, -150, 32)
+    x, y, v = A("iran"); chip(c, "IRÁN", x, y, 54, GREEN, K(t, w(7, "Irán") - .1) * OUT(t, S[8] + .5), "c"); x, y, v = A("oman"); chip(c, "OMÁN", x, y, 50, ORG, K(t, w(7, "Omán") - .1) * OUT(t, S[8] - .2), "c"); x, y, v = A("estrecho"); tag(c, "EL ESTRECHO", x, y, K(t, w(7, "estrecho") - .1) * OUT(t, S[8] - .2), RED, -190, 130, 40)
+    x, y, v = A("entra"); tag(c, "ENTRAN", x, y, K(t, w(8, "entrar") - .1), CREAM, -150, -120, 38); x, y, v = A("sale"); tag(c, "SALEN", x, y, K(t, w(8, "salir") - .1), YEL, -190, 150, 38); card(c, 1400, 170, 440, 170, "cada carril", "< 4 km", YEL, K(t, w(8, "4") - .2), "de ancho", 70); x, y, v = A("medio"); tag(c, "FRANJA DE SEPARACIÓN", x, y, K(t, w(8, "franja") - .1), RED, 60, -150, 32)
     if t > S[8]: esquema(c, t)
 sc3(7, "mapa", lambda r: dict(shot="estrecho", lanes=r(w(8, "dos") - .2), mid=r(w(8, "franja") - .3), cam=[[0, [4, 34, 30], [0, 0, 0], 46], [r(S[8]), [2, 23, 20], [0, 0, -1], 46], [r(w(8, "salir")), [-3, 15, 12], [0, 0, -3], 46], [r(S[9]), [3, 16, 11], [3, 0, -2], 46]]), o)
 def o(c, t, A):
@@ -205,7 +213,7 @@ sc3(10, "mar", lambda r: dict(shot="frena", stop=r(w(10, "detenerse") + 1)), o)
 
 # ============================================================ 2 GEOLOGÍA
 def o(c, t, A):
-    k0 = OUT(t, S[13] - .2); chip(c, "HACE 35 MILLONES DE AÑOS", W / 2, 190, 46, YEL, K(t, w(11, "35") - .2) * k0, "c"); x, y, v = A("arabia"); chip(c, "PLACA DE ARABIA", x if v else 400, 330, 36, ORG, K(t, w(12, "Arabia") - .1) * k0, "c"); x, y, v = A("eurasia"); chip(c, "PLACA DE EURASIA", min(x, 1560), 330, 36, TEAL, K(t, w(12, "Eurasia") - .1) * k0, "c"); card(c, 110, 640, 430, 170, "siguen empujando", "2 cm", RED, K(t, w(12, "2") - .2) * k0, "por año", 76)
+    k0 = OUT(t, S[13] - .2); chip(c, "HACE 35 MILLONES DE AÑOS", W / 2, 190, 46, YEL, K(t, w(11, "35") - .2) * k0, "c"); x, y, v = A("arabia"); chip(c, "PLACA DE ARABIA", max(330, x), 330, 36, ORG, K(t, w(12, "Arabia") - .1) * k0, "c"); x, y, v = A("eurasia"); chip(c, "PLACA DE EURASIA", min(x, 1560), 330, 36, TEAL, K(t, w(12, "Eurasia") - .1) * k0, "c"); card(c, 110, 640, 430, 170, "siguen empujando", "2 cm", RED, K(t, w(12, "2") - .2) * k0, "por año", 76)
     x, y, v = A("montes"); tag(c, "MONTAÑAS", x, y, K(t, w(13, "montañas") - .1) * OUT(t, S[14]), CREAM, 90, -60, 40); x, y, v = A("golfo"); tag(c, "EL GOLFO", x, y, K(t, w(13, "Golfo") - .1) * OUT(t, S[14]), TEAL, -140, -190, 40); x, y, v = A("petroleo"); tag(c, "PETRÓLEO ATRAPADO", x, y, K(t, w(13, "atrapado") - .2), YEL, -230, 60, 38); card(c, 1330, 180, 490, 190, "reservas de petróleo del mundo", "≈ 12 %", YEL, K(t, w(14, "12") - .2), "en esta región", 84)
 sc3(11, "geo", lambda r: dict(shot="placas", push=r(w(11, "choque") - .5), push2=r(w(13, "hueco") + 1), hide=r(S[13]), oil=r(w(13, "petróleo") - .3), cam=[[0, [-4, 12, 44], [0, 1, 0], 46], [r(S[12] + 3), [2, 11, 40], [1, 1, 0], 46], [r(S[13] + 2), [4, 10, 34], [3, 1, 0], 46], [r(w(13, "petróleo") + 1), [8, 4, 22], [7, -1.2, 0], 46], [r(S[15]), [13, 6, 27], [9, 0, 0], 46]]), o)
 def o(c, t, A):
@@ -226,14 +234,14 @@ def reloj(c, t):
     if k > .9: line(c, [(cx, cy), (cx + 170 * math.sin(a), cy - 170 * math.cos(a))], INK, 18); line(c, [(cx, cy), (cx + 265 * math.sin(a * 12), cy - 265 * math.cos(a * 12))], ORG, 10); disc(c, cx, cy, 18, RED)
     n = f * 10
     for i in range(10):
-        q = clamp(n - i + .3); x, y = 1130 + (i % 2) * 400, 235 + (i // 2) * 135
+        q = clamp(n - i + .3); x, y = 1130 + (i % 2) * 400, 290 + (i // 2) * 126
         if q > 0: tanker(c, x + 500 * (1 - eout(q)), y, 320, [DARK, h(0x7a3324)][i % 2], min(1, q * 2), t)
-    card(c, 1010, 60 + 780, 0, 0, "", "", CREAM, 0); chip(c, "1 BARCO = 2 MILLONES DE BARRILES", 1330, 130, 38, YEL, K(t, w(18, "2") - .2), "c"); big(c, f"{min(10, int(n + .05))}", cx, cy + 190, 100, ORG, K(t, w(18, "diez") - .6), None) if f > 0 else None; chip(c, "UNO CADA 2 HORAS Y MEDIA", 1330, 880, 40, CREAM, K(t, w(18, "dos", 0) - .2), "c")
+    chip(c, "1 BARCO = 2 MILLONES DE BARRILES", 1330, 165, 38, YEL, K(t, w(18, "2") - .2), "c"); T(c, f"{min(10, int(n + .05))}", cx, cy + 200, 130, ORG, K(t, w(18, "diez") - .6), anchor="c", font=FT, shadow=False); chip(c, "UNO CADA 2 HORAS Y MEDIA", 1330, 880, 40, CREAM, K(t, w(18, "dos", 0) - .2), "c")
 def o(c, t, A):
-    x, y, v = A("a"); chip(c, "1/5 DEL PETRÓLEO", x, y - 20, 38, ORG, K(t, S[19] + .4), "c"); x, y, v = A("b"); chip(c, "1/5 DEL GAS EN BARCO", x, y - 60, 38, TEAL, K(t, w(19, "gas") - .2), "c"); x, y, v = A("c"); chip(c, "1/3 DE LOS FERTILIZANTES", min(x, 1500), y - 60, 38, YEL, K(t, w(19, "tercio") - .2), "c"); chip(c, "= COMIDA", 1430, 250, 54, CREAM, K(t, w(19, "comida") - .1), "c")
+    x, y, v = A("a"); chip(c, "1/5 DEL PETRÓLEO", x, y - 20, 38, ORG, K(t, S[19] + .4), "c"); x, y, v = A("b"); chip(c, "1/5 DEL GAS EN BARCO", x, y - 60, 38, TEAL, K(t, w(19, "gas") - .2), "c"); x, y, v = A("c"); chip(c, "1/3 DE LOS FERTILIZANTES", min(x, 1500), y - 60, 38, YEL, K(t, w(19, "tercio") - .2), "c"); chip(c, "= COMIDA", 1430, 165, 54, CREAM, K(t, w(19, "comida") - .1), "c")
 sc3(19, "obj", lambda r: dict(shot="bodega", ts=[r(S[19] - .1), r(w(19, "gas") - .3), r(w(19, "tercio") - .3)]), o)
 def o(c, t, A):
-    chip(c, "LA MAYOR PLANTA DE GAS LICUADO DEL MUNDO · CATAR", W / 2, 190, 38, CREAM, K(t, w(20, "planta") - .2) * OUT(t, w(20, "atacaron") - .3), "c"); x, y, v = A("rota1"); tag(c, "DAÑADA", x, y, K(t, w(20, "unidades") - .2), RED, -120, -170, 36); x, y, v = A("rota2"); tag(c, "DAÑADA", x, y, K(t, w(20, "unidades")), RED, 110, -170, 36); card(c, 1330, 180, 480, 180, "tiempo de reparación", "≈ 3 años", YEL, K(t, w(20, "tres") - .2), None, 80)
+    chip(c, "LA MAYOR PLANTA DE GAS LICUADO DEL MUNDO · CATAR", W / 2, 190, 38, CREAM, K(t, w(20, "planta") - .2) * OUT(t, w(20, "atacaron") - .3), "c"); x, y, v = A("rota1"); tag(c, "DAÑADA", x, y, K(t, w(20, "unidades") - .2), RED, -120, -170, 36); x, y, v = A("rota2"); tag(c, "DAÑADA", x, y, K(t, w(20, "unidades")), RED, 110, -170, 36); card(c, 110, 180, 480, 180, "tiempo de reparación", "≈ 3 años", YEL, K(t, w(20, "tres") - .2), None, 80)
 sc3(20, "obj", lambda r: dict(shot="gnl", hit=r(w(20, "atacaron"))), o)
 CAP = {"China": (104, 34), "India": (78, 22), "Japón": (138, 37), "Corea del Sur": (128, 36.5)}
 def mapa(c, X, col=SEA, edge=h(0x2fa0a6), a=1):
@@ -245,7 +253,7 @@ def asia(c, t):
         t0 = w(21, n.split()[0]) - .3; k = K(t, t0, .9); x1, y1 = X(lo, la); mx, my = (hx + x1) / 2, max(hy, y1) + 210 + j * 45; P = [((1 - u) ** 2 * hx + 2 * u * (1 - u) * mx + u * u * x1, (1 - u) ** 2 * hy + 2 * u * (1 - u) * my + u * u * y1) for u in np.linspace(0, max(.001, k), 40)]
         if k > 0:
             line(c, P, YEL, 9, .85); u = (t * .25 + j * .2) % 1; i = int(u * (len(P) - 1)); tanker(c, *P[i], 96, t=t) if k > .95 else None
-            glow(c, x1, y1, 0, 80, TEAL, .6 * k); chip(c, n.upper(), x1, y1 - 50 - (40 if j == 3 else 0), 34, TEAL, K(t, t0 + .5), "c")
+            glow(c, x1, y1, 0, 80, TEAL, .6 * k); chip(c, n.upper(), x1 - (90 if j == 3 else 0), y1 + (60 if j == 2 else -50), 34, TEAL, K(t, t0 + .5), "c")
     c.restore(); k = K(t, w(21, "Asia") - .2); card(c, 100, 170, 480, 190, "a Asia iban", "84 %", YEL, k, "de los barriles (2024)", 92); chip(c, "¿QUIÉN LA PASÓ PEOR?", 340, 420, 36, RED, K(t, w(21, "peor") - .5), "c", WH); T(c, "Fuente: EIA. Rutas ilustrativas", 60, 900, 24, DIM, .8)
 
 # ============================================================ 4 HISTORIA
@@ -293,7 +301,7 @@ def o(c, t, A): x, y, v = A("anclada"); tag(c, "1 · ANCLADA", x, y, K(t, w(32, 
 sc3(32, "minas", lambda r: dict(shot="tipos", t1=r(w(32, "ancladas")), t2=r(w(32, "fondo", 1)), t3=r(w(33, "deriva"))), o)
 @sc2(34, "mar")
 def cuantas(c, t):
-    r = np.random.default_rng(5); n = int(320 * eout(prog(t, w(34, "2.000") - .4, w(34, "6.000") + .6)))
+    r = np.random.default_rng(5); n = int(320 * eout(prog(t, w(34, "analistas") - .2, w(34, "6.000") + .6)))
     for i in range(n):
         x, y = 90 + r.random() * 1740, 190 + r.random() * 690; s = 10 + 10 * r.random(); y += 5 * math.sin(t * 2 + i); disc(c, x, y, s, INK)
         for q in range(8): g = q * PI2 / 8 + i; disc(c, x + s * 1.25 * math.cos(g), y + s * 1.25 * math.sin(g), s * .22, ORG)
@@ -305,7 +313,7 @@ sc3(35, "minas", lambda r: dict(shot="dron", t1=r(w(35, "Encuentra")), t2=r(w(35
 def dicen(c, t):
     k1, k2 = K(t, S[36] - .1), K(t, w(36, "Irán") - .2); person(c, 330, 900, 430, BLUE, t=t, ar=1.6, ar2=.5 * math.sin(t * 4), hat=None); person(c, 1590, 900, 430, GREEN, h(0xc99268), INK, t=t + 1, al=-1.6, al2=-.5 * math.sin(t * 4 + 1)) if k2 > 0 else None
     bubble(c, 520, 210, "En agosto: las rutas principales están limpias de minas", k1, CREAM, False, 46, 560); bubble(c, 1400, 430, "17 de diciembre: dos petroleros chocaron con minas. Hay tantas como peces", k2, TEAL, True, 46, 600)
-    chip(c, "EE.UU.", 330, 880, 36, CREAM, k1, "c"); chip(c, "IRÁN", 1590, 880, 36, TEAL, k2, "c"); stamp(c, "SIN CONFIRMAR", W / 2, 760, prog(t, w(36, "independiente") - .6, w(36, "independiente") - .2), RED, 90, -.05)
+    chip(c, "EE.UU.", 330, 880, 36, CREAM, k1, "c"); chip(c, "IRÁN", 1590, 880, 36, TEAL, k2, "c"); stamp(c, "SIN CONFIRMAR", W / 2, 835, prog(t, w(36, "independiente") - .6, w(36, "independiente") - .2), RED, 90, -.05)
 def o(c, t, A): big(c, "¿Y SI HAY UNA?", W / 2, 320, 130, YEL, prog(t, w(37, "exista") - .2, w(37, "exista") + .3) * OUT(t, w(37, "Alcanza")), "no hace falta que exista"); big(c, "ALCANZA CON LA DUDA", W / 2, 320, 120, TEAL, prog(t, w(37, "dude") - .5, w(37, "dude")))
 sc3(37, "minas", lambda r: dict(shot="duda"), o, off=5)
 def o(c, t, A): x, y, v = A("dron"); tag(c, "DRONES BARATOS", x, y, K(t, w(38, "Drones") - .1) * OUT(t, w(38, "lanchas")), YEL, 120, -60, 36); x, y, v = A("costa"); tag(c, "MISILES DESDE LA COSTA", x, y, K(t, w(38, "misiles") - .1) * OUT(t, w(38, "parte")), RED, -60, -80, 36); x, y, v = A("lancha"); tag(c, "LANCHAS RÁPIDAS", x, y, K(t, w(38, "lanchas") - .1) * OUT(t, w(38, "parte")), TEAL, 100, 90, 36); card(c, 110, 190, 480, 180, "tiempo para reaccionar", "MINUTOS", RED, K(t, w(38, "minutos") - .2), None, 84)
@@ -313,9 +321,9 @@ sc3(38, "mar", lambda r: dict(shot="ataque", drones=r(w(38, "Drones") - .6), lan
 
 # ============================================================ 7 EL PRECIO DEL MIEDO
 def o(c, t, A):
-    chip(c, "SEGURO DE GUERRA", W / 2, 190, 54, YEL, K(t, w(39, "seguro") - .2) * OUT(t, S[40] - .1), "c"); x, y, v = A("barco"); tag(c, "BARCO: US$ 100 MILLONES", x, y, K(t, w(40, "100") - .2), CREAM, -120, -110, 38); x, y, v = A("una"); tag(c, "ANTES: US$ 250.000", x, y, K(t, w(40, "250.000") - .2) * OUT(t, w(40, "octubre") - .1), TEAL, 60, -210, 42)
+    big(c, "¿CUÁNTO CUESTA DUDAR?", W / 2, 280, 100, YEL, prog(t, w(39, "precio") - .3, w(39, "precio") + .1) * OUT(t, w(39, "Se") - .1)); chip(c, "SEGURO DE GUERRA", W / 2, 190, 54, YEL, K(t, w(39, "seguro") - .2) * OUT(t, S[40] - .1), "c"); x, y, v = A("barco"); tag(c, "BARCO: US$ 100 MILLONES", x, y, K(t, w(40, "100") - .2), CREAM, -120, -110, 38); x, y, v = A("una"); tag(c, "ANTES: US$ 250.000", x, y, K(t, w(40, "250.000") - .2) * OUT(t, w(40, "octubre") - .1), TEAL, 60, -210, 42)
     card(c, 1330, 170, 490, 185, "ahora, por un cruce", "US$ 6–10 M", RED, K(t, w(40, "seis") - .2), "octubre de 2026", 74)
-sc3(39, "obj", lambda r: dict(shot="seguro", antes=r(w(40, "250.000") - .4), ahora=r(w(40, "octubre") - .1)), o)
+sc3(39, "obj", lambda r: dict(shot="seguro", antes=r(w(40, "250.000") - .4), ahora=r(w(40, "octubre") - .1), cam=[[0, [-20, 4, 10], [-9, 2.4, 0], 46], [r(S[40]), [-9, 5, 15], [-7, 2.4, 0], 46], [r(w(40, "250.000")), [1, 5, 13], [1, 1.6, 0], 46], [r(w(40, "octubre")) + 3, [5, 7, 21], [2.5, 3, 0], 46], [r(S[41]), [-2, 8, 23], [2, 3, 0], 46]]), o)
 @sc2(41, "mar")
 def grilla(c, t):
     tr = w(41, "treinta", 1) - .6 if False else w(41, "cada") - .5; k0 = K(t, w(41, "treinta") - .2); card(c, 100, 170, 420, 190, "ataques en noviembre", "30", RED, k0, "atribuidos a Irán", 100); card(c, 100, 385, 420, 190, "cruces con ayuda de EE.UU.", "≈ 900", TEAL, K(t, w(41, "novecientos") - .2), "en noviembre", 92)
@@ -334,7 +342,7 @@ def puerto(c, t):
     rr(c, 1330, 620, 700, 480, 0, h(0x8c9aa0), 1, INK, 6); [container(c, 1400 + (i % 4) * 130, 500 - (i // 4) * 62 + 58, 128, 60, [ORG, TEAL, YEL, RED, BLUE, GREEN, CREAM][i * 3 % 7]) for i in range(12)]
     line(c, [(1370, 620), (1370, 250), (1140, 250)], YEL, 22); line(c, [(1370, 330), (1270, 250)], YEL, 12); x = 420 + 250 * eout(prog(t, S[43], S[43] + 2.5)); tanker(c, x, 760, 760, t=t); k = K(t, w(43, "entrar") - .5); c.save(); c.translate(1330, 640); c.rotate(-1.2 * (1 - k)); [c.rectangle(-60 * i - 60, -16, 60, 32) or c.set_source_rgb(*(RED if i % 2 else CREAM)) or c.fill() for i in range(5)]; c.restore()
     chip(c, "SIN SEGURO", x, 470, 46, RED, K(t, w(43, "Sin") - .1), "c", WH); stamp(c, "PROHIBIDO ENTRAR", 1180, 330, prog(t, w(43, "entrar") - .2, w(43, "entrar") + .2), RED, 80, -.07); k2 = B(t, w(43, "llave") - .5)
-    if k2 > 0: c.save(); c.translate(430, 300); c.scale(k2, k2); rr(c, -150, -40, 300, 80, 26, TEAL, 1, INK, 6); rr(c, -80, -90, 170, 60, 20, ICE, 1, INK, 6); disc(c, -85, 42, 34, INK); disc(c, 90, 42, 34, INK); T(c, "= auto sin llave", 0, 130, 40, CREAM, 1, anchor="c"); c.restore()
+    if k2 > 0: c.save(); c.translate(330, 230); c.scale(k2, k2); rr(c, -150, -40, 300, 80, 26, TEAL, 1, INK, 6); rr(c, -80, -90, 170, 60, 20, ICE, 1, INK, 6); disc(c, -85, 42, 34, INK); disc(c, 90, 42, 34, INK); T(c, "= auto sin llave", 0, 130, 40, CREAM, 1, anchor="c"); c.restore()
 
 # ============================================================ 8 FANTASMA
 def o(c, t, A): big(c, "HAY BARCOS QUE SE ANIMAN", W / 2, 300, 110, CREAM, prog(t, w(44, "animan") - .4, w(44, "animan") + .1) * OUT(t, S[45] - .1))
@@ -357,7 +365,7 @@ def ais(c, t):
     k = B(t, w(47, "aparato") - .3)
     if k > 0: c.save(); c.translate(1500, 590); c.scale(k, k); rr(c, -120, -70, 240, 140, 14, h(0x2a444c), 1, CREAM, 5); rr(c, -95, -48, 130, 70, 6, h(0x06333a), 1, TEAL, 3); disc(c, 75, -20, 20, RED if t > toff else GREEN); line(c, [(90, -70), (110, -150)], CREAM, 8); T(c, "transmisor (AIS)", 0, 125, 36, CREAM, 1, anchor="c"); c.restore()
     chip(c, "EN EL MAPA, NO EXISTE", 1500, 820, 42, RED, K(t, w(47, "existen") - .5), "c", WH)
-def o(c, t, A): x, y, v = A("corr"); chip(c, "PASO 2", 220, 200, 60, YEL, K(t, w(48, "dos") - .2), "c"); tag(c, "CORREDOR SUR, PEGADO A OMÁN", x, y, K(t, w(48, "Omán") - .2), TEAL, 130, 120, 38); x, y, v = A("iran"); tag(c, "LEJOS DE IRÁN", x, y, K(t, w(48, "lejos") - .1), RED, 60, -60, 36)
+def o(c, t, A): x, y, v = A("corr"); chip(c, "PASO 2", 220, 200, 60, YEL, K(t, w(48, "dos") - .2), "c"); tag(c, "CORREDOR SUR, PEGADO A OMÁN", x, y, K(t, w(48, "Omán") - .2), TEAL, 130, 120, 38); x, y, v = A("iran"); tag(c, "LEJOS DE IRÁN", x, y, K(t, w(48, "lejos") - .1), RED, -60, 90, 36)
 sc3(48, "mapa", lambda r: dict(shot="corredor", on=r(w(48, "pegado") - .6), cam=[[0, [4, 30, 26], [0, 0, 0], 46], [6, [11, 15, 13], [1.5, 0, 0], 46], [12, [9, 10, 6], [1, 0, -2], 48]]), o)
 def o(c, t, A): x, y, v = A("escolta"); tag(c, "BUQUE DE EE.UU.", x, y, K(t, w(48, "Estados") - .2), CREAM, 90, -110, 36); x, y, v = A("heli"); tag(c, "HELICÓPTERO", x, y, K(t, w(48, "helicópteros") - .1), YEL, 100, -70, 34)
 sc3(48.5, "mar", lambda r: dict(shot="convoy", escort=r(w(48, "barcos") - .3)), o, at=w(48, "Muchas") - .25, cut="circle")
@@ -392,13 +400,13 @@ sc3(53, "mar", lambda r: dict(shot="convoy", escort=-3, cam=[[0, [-40, 16, 24], 
 def o(c, t, A): big(c, "CON UN TUBO", W / 2, 300, 130, YEL, prog(t, w(54, "tubo") - .2, w(54, "tubo") + .3))
 sc3(54, "tierra", lambda r: dict(shot="tubo", cut=99, cam=[[0, [-6, 4.5, 12], [14, 2.6, 0], 52], [7, [8, 5, 13], [22, 2.6, 0], 52]]), o)
 def o(c, t, A):
-    k = OUT(t, S[56] - .2); x, y, v = A("medio"); tag(c, "1.200 KM DE DESIERTO", x, y, K(t, w(55, "1.200") - .2) * k, CREAM, -120, 170, 40); x, y, v = A("yanbu"); tag(c, "MAR ROJO", x, y, K(t, w(55, "Rojo") - .2) * k, TEAL, 60, -160, 38); x, y, v = A("fuj"); tag(c, "EMIRATOS: SALE DESPUÉS DEL ESTRECHO", x, y, K(t, w(55, "Emiratos") - .1) * k, YEL, 60, 170, 34); card(c, 110, 180, 470, 180, "llevó en octubre", "5,8 millones", TEAL, K(t, w(55, "6") - .2) * k, "de barriles por día", 64)
+    k = OUT(t, S[56] - .2); x, y, v = A("medio"); tag(c, "1.200 KM DE DESIERTO", x, y, K(t, w(55, "1.200") - .2) * k, CREAM, -120, 170, 40); x, y, v = A("yanbu"); tag(c, "MAR ROJO", x, y, K(t, w(55, "Rojo") - .2) * k, TEAL, 60, -160, 38); x, y, v = A("fuj"); tag(c, "EMIRATOS: SALE DESPUÉS DEL ESTRECHO", x, y, K(t, w(55, "Emiratos") - .1) * k, YEL, 60, 170, 34); card(c, 1350, 170, 470, 180, "llevó en octubre", "5,8 millones", TEAL, K(t, w(55, "6") - .2) * k, "de barriles por día", 64)
 sc3(55, "mapa", lambda r: dict(shot="tubos", a=r(w(55, "oleoducto") - .3), b=r(w(55, "Emiratos") - .2)), o)
 def o(c, t, A): chip(c, "NO SE PUEDE ESCONDER", W / 2, 190, 50, YEL, K(t, w(56, "esconder") - .3) * OUT(t, w(56, "drones") - .3), "c"); card(c, 110, 180, 460, 180, "ataque con drones", "SEPTIEMBRE", RED, K(t, w(56, "drones") - .2), "parado más de una semana", 60); card(c, 110, 385, 460, 170, "el barril, otra vez", "+ US$ 100", ORG, K(t, w(56, "100") - .3), None, 80)
 sc3(56, "tierra", lambda r: dict(shot="tubo", cut=-2, hit=r(w(56, "drones") + .3), cam=[[0, [30, 5, 12], [36, 2.4, 0], 50], [r(w(56, "drones")), [48, 7, 20], [60, 3.4, 0], 50], [r(S[57]), [66, 10, 26], [62, 5, 0], 50]]), o)
 def o(c, t, A): cards(c, t, [(w(57, "Arabia") - .1, "Arabia Saudita", "7 → 10 M", "barriles por día (plan)", TEAL), (w(57, "Emiratos") - .1, "Emiratos", "× 2 en 2027", "un segundo tubo", YEL), (w(57, "Irak") - .1, "Irak", "US$ 15.000 M", "tubo nuevo al norte", ORG)], x=1350, y=170, cw=470, ch=172, vs=58); stamp(c, "AÑOS", 480, 300, prog(t, w(57, "años") - .1, w(57, "años") + .2), RED, 130)
 sc3(57, "tierra", lambda r: dict(shot="tubo", obra=True, cam=[[0, [18, 7, 24], [31, 3.4, 0], 50], [14, [36, 6, 20], [33, 3.4, 0], 50]]), o)
-def o(c, t, A): x, y, v = A("yanbu"); tag(c, "ACÁ TERMINA EL TUBO", x, y, K(t, w(58, "Rojo") - .2), TEAL, 80, -170, 38); x, y, v = A("hut"); tag(c, "HUTÍES · YEMEN", x, y, K(t, w(58, "hutíes") - .1), RED, 110, -90, 42); chip(c, "SALIR DE UN EMBOTELLAMIENTO… Y ENTRAR EN OTRO", W / 2, 190, 38, YEL, K(t, w(58, "embotellamiento") - .4), "c")
+def o(c, t, A): x, y, v = A("yanbu"); tag(c, "ACÁ TERMINA EL TUBO", x, y, K(t, w(58, "Rojo") - .2) * OUT(t, w(58, "embotellamiento") - .7), TEAL, 80, -170, 38); x, y, v = A("hut"); tag(c, "HUTÍES · YEMEN", x, y, K(t, w(58, "hutíes") - .1), RED, 110, -90, 42); chip(c, "SALIR DE UN EMBOTELLAMIENTO… Y ENTRAR EN OTRO", W / 2, 190, 38, YEL, K(t, w(58, "embotellamiento") - .4), "c")
 sc3(58, "mapa", lambda r: dict(shot="tubos", a=-5, b=-5, hut=r(w(58, "hutíes") - .2), cam=[[0, [-12, 30, 28], [-12, 0, 2], 44], [12, [-12, 22, 32], [-13, 0, 12], 46]]), o)
 
 # ============================================================ 10 FACTURA
@@ -407,20 +415,20 @@ PX = [("ENE", 60.7, 0, lambda: w(59, "60")), ("ABR", 144, 1, lambda: w(59, "144"
 def precio(c, t):
     T(c, "EL PRECIO DEL BARRIL EN 2026", 110, 190, 56, CREAM, K(t, S[59]), font=FT); T(c, "US$ · cada barrilito = US$ 10", 112, 235, 30, DIM, K(t, S[59]), shadow=False); base = 830; line(c, [(100, base), (1820, base)], CREAM, 5, .8)
     for j, (n, v, kd, f) in enumerate(PX):
-        t0 = f() - .5; k = eout(prog(t, t0, t0 + 1)); x = 130 + j * 245; col = ORG if kd else TEAL; col = RED if v > 150 else col; T(c, n, x + 85, base + 48, 34, WH, K(t, t0), anchor="c", font=FT, shadow=False); hh = v * 3.7 * k; q = 0
-        while q * 37 < hh: z = min(37, hh - q * 37); rr(c, x, base - q * 37 - z, 170, max(2, z - 3), 7, col, 1, INK, 2); q += 1
+        t0 = f() - .5; k = eout(prog(t, t0, t0 + 1)); x = 130 + j * 245; col = ORG if kd else TEAL; col = RED if v > 150 else col; T(c, n, x + 85, base + 48, 34, WH, K(t, t0), anchor="c", font=FT, shadow=False); hh = v * 3.0 * k; q = 0
+        while q * 30 < hh: z = min(30, hh - q * 30); rr(c, x, base - q * 30 - z, 170, max(2, z - 3), 7, col, 1, INK, 2); q += 1
         if k > 0: T(c, num(v * k), x + 85, base - hh - 22, 66 if v < 150 else 88, col, K(t, t0), anchor="c", font=FT)
-    stamp(c, "RÉCORD", 1250, 180, prog(t, w(59, "récord") - .1, w(59, "récord") + .2), RED, 70); rr(c, 1440, 130, 30, 30, 6, ORG); T(c, "entrega inmediata", 1484, 156, 28, WH, 1, shadow=False); rr(c, 1440, 176, 30, 30, 6, TEAL); T(c, "futuros / promedio", 1484, 202, 28, WH, 1, shadow=False)
+    stamp(c, "RÉCORD", 1195, 262, prog(t, w(59, "récord") - .1, w(59, "récord") + .2), RED, 70); rr(c, 1440, 130, 30, 30, 6, ORG); T(c, "entrega inmediata", 1484, 156, 28, WH, 1, shadow=False); rr(c, 1440, 176, 30, 30, 6, TEAL); T(c, "futuros / promedio", 1484, 202, 28, WH, 1, shadow=False)
     k = K(t, w(60, "400") - .3); card(c, 560, 280, 640, 190, "reservas liberadas (AIE)", "400 millones", YEL, k * OUT(t, w(60, "Esta") - .2), "de barriles: la mayor de su historia", 76)
 def o(c, t, A): x, y, v = A("barril"); chip(c, "PETRÓLEO: UNA SUBASTA MUNDIAL", W / 2, 180, 46, YEL, K(t, w(61, "subasta") - .4) * OUT(t, S[62]), "c"); x, y, v = A("tu"); tag(c, "TU PAÍS", x, y, K(t, w(61, "tuyo") - .5), TEAL, 120, 100, 40); x, y, v = A("otro"); tag(c, "EL QUE PAGA MÁS", x, y, K(t, w(62, "lleva") - .4), ORG, -160, -120, 40)
 sc3(61, "tierra", lambda r: dict(shot="subasta", puja=r(w(61, "subasta")), dur=r(w(62, "lleva")) - r(w(61, "subasta")), vende=r(w(62, "lleva") - .3)), o)
 @sc2(62.5, "carta", at=w(62, "Por") - .25, cut="diag")
 def bus(c, t):
-    def bx(x, y, col, s_, sub, k):
-        c.save(); c.translate(x + 900 * (1 - k) * (-1 if x < 900 else 1), y); rr(c, -270, -190, 540, 250, 34, col, 1, INK, 8); [rr(c, -240 + i * 125, -160, 105, 90, 10, ICE, 1, INK, 5) for i in range(4)]; b = t * 8; [(disc(c, q, 64, 48, INK), disc(c, q, 64, 22, CREAM), line(c, [(q - 18 * math.cos(b), 64 - 18 * math.sin(b)), (q + 18 * math.cos(b), 64 + 18 * math.sin(b))], INK, 5)) for q in (-160, 160)]; T(c, sub, 0, -18, 40, INK, 1, anchor="c", font=FT, shadow=False); c.restore(); chip(c, s_, x, y - 270, 50, INK, k, "c", CREAM)
+    def bx(x, y, col, s_, sub, k, kn):
+        c.save(); c.translate(x + 900 * (1 - k) * (-1 if x < 900 else 1), y); rr(c, -270, -190, 540, 250, 34, col, 1, INK, 8); [rr(c, -240 + i * 125, -160, 105, 90, 10, ICE, 1, INK, 5) for i in range(4)]; b = t * 8; [(disc(c, q, 64, 48, INK), disc(c, q, 64, 22, CREAM), line(c, [(q - 18 * math.cos(b), 64 - 18 * math.sin(b)), (q + 18 * math.cos(b), 64 + 18 * math.sin(b))], INK, 5)) for q in (-160, 160)]; T(c, sub, 0, -18, 40, INK, 1, anchor="c", font=FT, shadow=False); c.restore(); chip(c, s_, x, y - 270, 50, INK, kn, "c", CREAM)
     line(c, [(0, 760), (W, 760)], INK, 10, .8); line(c, [(-(t * 400) % 160 - 160 + i * 160, 820) for i in range(1)] + [(W, 820)], INK, 0, 0); [line(c, [((i * 200 - t * 420) % 2200 - 140, 830), ((i * 200 - t * 420) % 2200 - 30, 830)], INK, 10, .4) for i in range(11)]
-    bx(520, 690 + 4 * math.sin(t * 9), YEL, "LIMA", "VIAJE EN AUTOBÚS", K(t, w(62, "Lima") - .9, .6)); k = K(t, w(62, "Bogotá") - 1.1, .6); bx(1370, 690 + 4 * math.sin(t * 9 + 1), ORG, "BOGOTÁ", "ENVÍO", k); [arrow(c, x, 330, x, 190 - 12 * math.sin(t * 5), RED, 14, q) for x, q in ((830, K(t, w(62, "Lima"))), (1690, K(t, w(62, "Bogotá"))))]
-def o(c, t, A): L = [("PAKISTÁN Y FILIPINAS", "semana de 4 días", "cuatro", YEL), ("INDIA", "el gas, primero para las casas", "India", TEAL)]; [card(c, 1260, 170 + j * 170, 560, 150, a, b_, col, K(t, w(63, q) - .3) * OUT(t, w(63, "escaleras") - .8), None, 46) for j, (a, b_, q, col) in enumerate(L)]; x, y, v = A("asc"); tag(c, "ASCENSOR: NO", x, y, K(t, w(63, "Tailandia") + .3), RED, 60, -50, 36); x, y, v = A("ac"); tag(c, "AIRE: 27 °C", x, y, K(t, w(63, "Tailandia")), TEAL, -40, 110, 36); big(c, "¡POR LA ESCALERA!", 900, 250, 100, YEL, prog(t, w(63, "escaleras") - .2, w(63, "escaleras") + .3))
+    bx(520, 690 + 4 * math.sin(t * 9), YEL, "LIMA", "VIAJE EN AUTOBÚS", K(t, w(62, "Por") - .2, .7), K(t, w(62, "Lima") - .2)); k = K(t, w(62, "pasillo"), .7); bx(1370, 690 + 4 * math.sin(t * 9 + 1), ORG, "BOGOTÁ", "ENVÍO", k, K(t, w(62, "Bogotá") - .2)); [arrow(c, x, 330, x, 190 - 12 * math.sin(t * 5), RED, 14, q) for x, q in ((830, K(t, w(62, "Lima"))), (1690, K(t, w(62, "Bogotá"))))]
+def o(c, t, A): L = [("PAKISTÁN Y FILIPINAS", "semana de 4 días", "cuatro", YEL), ("INDIA", "el gas, primero para las casas", "India", TEAL)]; [card(c, 1260, 170 + j * 170, 560, 150, a, b_, col, K(t, w(63, q) - .3) * OUT(t, w(63, "Tailandia") - .3), None, 46) for j, (a, b_, q, col) in enumerate(L)]; x, y, v = A("asc"); tag(c, "ASCENSOR: NO", x, y, K(t, w(63, "Tailandia") + .3), RED, 60, -50, 36); x, y, v = A("ac"); tag(c, "AIRE: 27 °C", x, y, K(t, w(63, "Tailandia")), TEAL, -40, 110, 36); big(c, "¡POR LA ESCALERA!", 900, 250, 100, YEL, prog(t, w(63, "escaleras") - .2, w(63, "escaleras") + .3))
 sc3(63, "tierra", lambda r: dict(shot="escalera"), o)
 def o(c, t, A): x, y, v = A("bolsas"); tag(c, "UREA: COMIDA PARA PLANTAS", x, y, K(t, w(64, "urea") - .2) * OUT(t, w(64, "doble") - .5), CREAM, 110, -120, 38); card(c, 1310, 180, 500, 185, "urea: pico de abril", "más del doble", RED, K(t, w(64, "doble") - .3), "que en noviembre (Banco Mundial)", 62); chip(c, "A 12.000 KM DEL GOLFO", W / 2, 840, 42, YEL, K(t, w(64, "doce") - .3), "c")
 sc3(64, "tierra", lambda r: dict(shot="campo", bolsas=r(w(64, "fertilizantes") - .2), seca=r(w(64, "doble"))), o)
@@ -440,14 +448,14 @@ def la1(c, t):
     if k2 > 0: c.save(); c.translate(1520, 480); c.scale(k, k); rr(c, -230, -150, 460, 300, 24, h(0x0c252d), .94, RED, 6); T(c, "COMPRA", 0, -50, 90, RED, 1, anchor="c", font=FT); T(c, "sube el precio:", 0, 20, 36, WH, 1, anchor="c"); T(c, "sale dinero", 0, 80, 48, RED, 1, anchor="c", font=FT); c.restore()
 @sc2(66, cut="zoom")
 def la2(c, t):
-    q = ease(prog(t, w(66, "sur") - .4, w(66, "sur") + .9)); v = (46 + (19 - 46) * q, -83 + (-62 + 83) * q, 13 + (-28 - 13) * q); X = lat(c, t, v)
+    q = ease(prog(t, w(66, "sur") - .1, w(66, "sur") + 1)); v = (46 + (19 - 46) * q, -83 + (-62 + 83) * q, 13 + (-28 - 13) * q); X = lat(c, t, v)
     for k_, n, s_ in (("NIC", "Nicaragua", "−1,69"), ("HND", "Honduras", "−1,67"), ("SLV", "Salvador", "−1,26"), ("PRY", "Paraguay", "−1,12"), ("CHL", "Chile", "−1,03")):
         x, y = X(*CEN[k_]); sur = k_ in ("PRY", "CHL"); a = K(t, w(66, n) - .1) * (1 if sur else 1 - q); dx = {"NIC": 190, "HND": 60, "SLV": -230, "PRY": 260, "CHL": -260}[k_]; dy = {"NIC": 90, "HND": -150, "SLV": 110, "PRY": -60, "CHL": 40}[k_]
         if a > 0: disc(c, x, y, 10, CREAM, a); line(c, [(x, y), (x + dx * a, y + dy * a)], CREAM, 4, a); card(c, x + dx - 130 + (60 * (1 - a) if 0 else 0), y + dy - 75, 300, 130, {"SLV": "El Salvador"}.get(k_, n), s_, RED, a, None, 62)
     chip(c, "CAMBIO EN LA BALANZA COMERCIAL, EN PUNTOS DEL PIB", W / 2, 170, 32, CREAM, K(t, w(66, "CEPAL") - .1), "c"); T(c, "CEPAL, julio 2026, con el barril a US$ 86", 60, 900, 24, DIM, .9)
 @sc2(67, cut="up")
 def la3(c, t):
-    X = lat(c, t, (16.5, -61 - 14, -12)); x, y = X(*CEN["GUY"]); k = K(t, w(67, "Guyana") - .1); tag(c, "GUYANA: +17 PUNTOS DEL PIB", x, y, k, GREEN, 110, -60, 42)
+    X = lat(c, t, (16.5, -52, -17)); x, y = X(*CEN["GUY"]); k = K(t, w(67, "Guyana") - .1); tag(c, "GUYANA: +17 PUNTOS DEL PIB", x, y, k, GREEN, 110, -60, 42)
     for k_, n in (("BRA", "Brasil"), ("COL", "Colombia"), ("ECU", "Ecuador")): x, y = X(*CEN[k_]); chip(c, n.upper(), x - (120 if k_ == "ECU" else 0), y, 32, CREAM, K(t, w(67, n) - .1), "c")
     ta = w(67, "Argentina"); x, y = X(*CEN["ARG"]); chip(c, "ARGENTINA", x, y, 32, CREAM, K(t, ta - .1), "c"); card(c, 1290, 440, 530, 180, "Argentina: petróleo exportado", "US$ 8.923 M", GREEN, K(t, w(67, "9.000") - .4), "enero a octubre de 2026", 66); card(c, 1290, 640, 530, 180, "contra el año anterior", "+ 65 %", YEL, K(t, w(67, "65") - .3), None, 92)
 @sc2(68, cut="whip")
@@ -463,7 +471,7 @@ sc3(69, "tierra", lambda r: dict(shot="surtidor", sube=r(w(69, "sube") - .2), fi
 # ============================================================ 12 ATRAPADOS
 def o(c, t, A): cnt(c, [1480, 290, 120, 20000, "≈ ", "", "marinos atrapados · abril", w(71, "20.000") - .5, 1.4, YEL], t, OUT(t, w(71, "julio") - .2)); cnt(c, [1480, 290, 120, 6000, "+ ", "", "seguían atrapados · julio", w(71, "6.000") - .4, .9, ORG], t); chip(c, "INDIA · FILIPINAS · MUCHOS MÁS", 1440, 480, 34, CREAM, K(t, w(71, "India") - .1), "c")
 sc3(70, "mar", lambda r: dict(shot="marino"), o)
-def o(c, t, A): card(c, 110, 180, 470, 180, "barcos abandonados", "9", RED, K(t, w(72, "nueve") - .2), "por sus dueños (ONU)", 100); card(c, 110, 380, 470, 170, "tripulantes a bordo", "93", YEL, K(t, w(72, "93") - .2), None, 100); [chip(c, a, 700 + j * 330, 850, 40, CREAM, K(t, w(72, b_) - .1), "c") for j, (a, b_) in enumerate((("COMIDA ✕", "comida"), ("AGUA ✕", "agua"), ("SUELDO ✕", "cobrar"), ("LLAMADAS ✕", "llamar")))]
+def o(c, t, A): card(c, 110, 180, 470, 180, "barcos abandonados", "9", RED, K(t, w(72, "nueve") - .2), "por sus dueños (ONU)", 100); card(c, 110, 380, 470, 170, "tripulantes a bordo", "93", YEL, K(t, w(72, "93") - .2), None, 100); [chip(c, a, 700 + j * 330, 850, 40, CREAM, K(t, w(72, b_) - .1), "c") for j, (a, b_) in enumerate((("CASI SIN COMIDA", "comida"), ("SIN AGUA", "agua"), ("SIN SUELDO", "cobrar"), ("SIN LLAMADAS", "llamar")))]
 sc3(72, "mar", lambda r: dict(shot="fila", cam=[[0, [30, 12, 34], [0, 2, -12], 50], [13, [12, 24, 44], [0, 1, -24], 52]]), o)
 @sc2(73, "noche", cut="fade")
 def velas(c, t):
@@ -506,11 +514,11 @@ def posturas(c, t):
 @sc2(81, "carta", cut="up")
 def tratado(c, t):
     c.save(); paper(c, 560, 150 + 900 * (1 - K(t, S[81] - .1, .6)), 800, 720, 1, -.02); rr(c, 0, 0, 800, 720, 14, WH, 1, INK, 5); T(c, "TRATADO DEL MAR", 400, 110, 64, INK, 1, anchor="c", font=FT, shadow=False); T(c, "1982 · unos 170 países", 400, 165, 38, SEA, K(t, w(81, "1982") - .2), anchor="c", shadow=False); [line(c, [(80, 220 + i * 34), (720 - (i * 73) % 160, 220 + i * 34)], STEEL, 8, .6) for i in range(7)]
-    for j, (n, q, col) in enumerate((("IRÁN", "Irán", GREEN), ("EE.UU.", "Estados", BLUE))): x = 90 + j * 350; line(c, [(x, 600), (x + 270, 600)], INK, 5); T(c, n, x + 135, 655, 46, col, 1, anchor="c", font=FT, shadow=False); stamp(c, "SIN FIRMA", x + 135, 545, prog(t, w(81, q) - .1, w(81, q) + .2), RED, 50, -.08)
-    c.restore(); T(c, "sin ratificar", 100, 880, 30, INK, K(t, w(81, "ratificó")), shadow=False); person(c, 290, 900, 360, TEAL, t=t, face="o", al=-2.2 * K(t, w(81, "tampoco")), ar=.3); person(c, 1620, 900, 360, ORG, h(0x9a6a48), INK, t=t + 1, face="o", ar=2.2 * K(t, w(81, "tampoco")))
+    for j, (n, q, col) in enumerate((("IRÁN", "Irán", GREEN), ("EE.UU.", "Estados", BLUE))): x = 90 + j * 350; line(c, [(x, 600), (x + 270, 600)], INK, 5); T(c, n, x + 135, 655, 46, col, 1, anchor="c", font=FT, shadow=False); stamp(c, "SIN RATIFICAR", x + 135, 545, prog(t, w(81, q) - .1, w(81, q) + .2), RED, 34, -.08)
+    c.restore(); person(c, 290, 900, 360, TEAL, t=t, face="o", al=-2.2 * K(t, w(81, "tampoco")), ar=.3); person(c, 1620, 900, 360, ORG, h(0x9a6a48), INK, t=t + 1, face="o", ar=2.2 * K(t, w(81, "tampoco")))
 
 # ============================================================ 14 CÓMO TERMINA
-def o(c, t, A): x, y, v = A("izq"); chip(c, "IRÁN", x, 190, 46, GREEN, K(t, w(82, "llave") - .1), "c"); x, y, v = A("der"); chip(c, "EE.UU.", x, 190, 46, ORG, K(t, w(82, "uno") - .1), "c")
+def o(c, t, A): x, y, v = A("izq"); chip(c, "LLAVE DE IRÁN", x, 850, 42, GREEN, K(t, w(82, "llave") - .1), "c"); x, y, v = A("der"); chip(c, "LLAVE DE EE.UU.", x, 850, 42, ORG, K(t, w(82, "uno") - .1), "c")
 sc3(82, "obj", lambda r: dict(shot="puerta", a=r(w(82, "dos")) - .3, b=r(w(82, "dos")), keys=r(w(82, "llave") - .3)), o)
 @sc2(83)
 def demandas(c, t):
@@ -559,8 +567,93 @@ def preg(c, t):
 @sc2(91, "noche", cut="up")
 def fin(c, t):
     for q, col in enumerate((SEA, DARK)): line(c, [(x, 800 + q * 110 + 14 * math.sin(x / 150 + t * 1.3 + q)) for x in range(-20, W + 40, 20)], TEAL, 5, .25)
-    V.sc_endcard(c, {}, t - S[91], 10, K(t, S[91] - .2, .6)); tanker(c, (t - S[91]) * 130 - 150, 905, 260, t=t)
-V.set_scenes(SC)
+    V.sc_endcard(c, {}, t - S[91], 10, K(t, S[91] - .2, .6)); tanker(c, (t - E(91)) * 330 - 150, 985, 240, t=t) if t > E(91) else None
+# ============================================================ FRASES AGREGADAS (ids 200+)
+def o(c, t, A): x, y, v = A("sau"); card(c, 110, 180, 450, 180, "crudo por Ormuz", "38 % SAUDITA", YEL, K(t, w(200, "4") - .3), "2024 (EIA)", 62); chip(c, "ARABIA SAUDITA", x, y, 36, YEL, K(t, w(200, "Arabia") - .1), "c"); x, y, v = A("irq"); tag(c, "IRAK: ≈ 90 % SALÍA POR ACÁ", x, y, K(t, w(200, "90") - .3), ORG, 130, -110, 40); x, y, v = A("hor"); tag(c, "LA ÚNICA PUERTA", x, y, K(t, w(200, "sin", 1) - .3), RED, -140, 160, 40)
+sc3(200, "mapa", lambda r: dict(shot="golfo", pop=dict(SAU=r(w(200, "Arabia") - .3), IRQ=r(w(200, "Irak") - .3), KWT=90, ARE=90, QAT=90, IRN=90), flow=-9, ring=r(w(200, "puerta")), tapon=r(w(200, "cierra") - .1), cam=[[0, [0, 40, 32], [0, 0, 0], 44], [9, [4, 30, 22], [1, 0, -5], 44], [17, [15, 22, 17], [10, 0, -4], 44]]), o)
+def o(c, t, A): chip(c, "18 DE ABRIL DE 1988: LA RESPUESTA", W / 2, 180, 42, YEL, K(t, S[201] + .3) * OUT(t, w(201, "ochenta") - 1), "c"); stamp(c, "AÑOS 80: NUNCA CERRADO DEL TODO", W / 2, 250, prog(t, w(201, "nunca") - .2, w(201, "nunca") + .2) * OUT(t, w(201, "Esta") - .2), TEAL, 74, -.03); stamp(c, "2026: SÍ", W / 2, 250, prog(t, w(201, "sí") - .2, w(201, "sí") + .1), RED, 130, -.05)
+sc3(201, "obj", lambda r: dict(shot="puerta", a=r(w(201, "sí")) - .1, b=r(w(201, "sí")) + .3, close=-5, open=-9, reclose=r(w(201, "Esta") - .1), cam=[[0, [-12, 7, 30], [0, 6, 0], 50], [9, [0, 9, 34], [0, 6, 0], 50], [17, [5, 7, 24], [0, 6, 0], 50]]), o)
+@sc2(202, "mar", cut="up")
+def ducha(c, t):
+    q = ease(prog(t, w(202, "marzo") - .4, w(202, "menos") + .2)); fl = 1 - .865 * q; cx = 620; line(c, [(150, 190), (cx, 190), (cx, 260)], STEEL, 44); line(c, [(150, 178), (cx - 8, 178)], WH, 8, .5); poly(c, [(cx - 70, 250), (cx + 70, 250), (cx + 170, 340), (cx - 170, 340)], STEEL, 1, INK, 6); r = np.random.default_rng(6)
+    for i in range(150):
+        a, b_, e = r.random(3)
+        if e > fl ** 1.3: continue
+        u = (t * (1.3 + .3 * a) + b_) % 1; x = cx + (a - .5) * 300 * (1 + .25 * u); y = 350 + 470 * u; line(c, [(x, y), (x + (a - .5) * 6, y + 30)], h(0x130b16), 9); 
+    rr(c, cx - 280, 830, 560, 40, 16, CREAM, 1, INK, 5); c.save(); c.translate(cx, 830); c.scale(1, .16); disc(c, 0, 0, 230 * (.35 + .65 * fl), h(0x130b16)); c.restore(); v = 20 - 17.3 * q; big(c, num(v, 0 if q == 0 else 1), 1330, 420, 230, YEL if q < .5 else RED, K(t, w(202, "20") - .4), "millones de barriles por día"); chip(c, "MARZO–MAYO DE 2026", 1330, 640, 44, CREAM, K(t, w(202, "marzo") - .2), "c"); stamp(c, "LA MAYOR INTERRUPCIÓN DE LA HISTORIA", 1290, 780, prog(t, w(202, "mayor") - .1, w(202, "mayor") + .25), RED, 52, -.03); T(c, "AIE, 2026", 60, 900, 24, DIM, .8)
+def o(c, t, A): x, y, v = A("cebo"); tag(c, "SEÑUELO: “SOY UN PETROLERO”", x, y, K(t, w(203, "imita") - .2) * OUT(t, w(203, "explota") - .1), YEL, 90, -130, 40); x, y, v = A("fondo"); tag(c, "¿UN BARCO?", x, y, K(t, w(203, "cree") - .1) * OUT(t, w(203, "explota")), RED, 120, -90, 40); chip(c, "LA TRAMPA PARA LA TRAMPA", W / 2, 180, 46, CREAM, K(t, w(203, "trampa") - .2) * OUT(t, w(203, "imita") - .3), "c")
+sc3(203, "minas", lambda r: dict(shot="senuelo", boom=r(w(203, "explota") + .2)), o)
+def o46(c, t): cards(c, t, [(w(204, "12") - .2, "edad promedio", "12 años", "no es chatarra", TEAL), (w(204, "2.000") - .3, "una sola naviera gastó", "≈ US$ 2.000 M", "en tres meses", YEL)], x=110, y=180, cw=520, ch=180, vs=66)
+_o45 = SC[45]["o"]; SC[45]["o"] = lambda c, t, A: _o45(c, t, A) if t < S[204] - .2 else o46(c, t)
+@sc2(205, cut="diag")
+def llave_ais(c, t):
+    on = t < w(205, "apagarla"); person(c, 420, 900, 560, ORG if 0 else TEAL, h(0xc99268), INK, t=t, ar=1.5 + .15 * math.sin(t * 3), ar2=.3, face="ok" if t < w(205, "peligro") else "o"); rr(c, 330, 285, 180, 50, 12, CREAM, 1, INK, 5); rr(c, 310, 325, 220, 18, 8, INK, 1)
+    rr(c, 790, 190, 940, 640, 40, h(0x2a444c), 1, CREAM, 7); T(c, "TRANSMISOR AIS", 1260, 275, 54, CREAM, 1, anchor="c", font=FT, shadow=False); q = eout(prog(t, w(205, "apagarla"), w(205, "apagarla") + .25)); rr(c, 1090, 330, 340, 160, 80, [GREEN, RED][int(q > .5)], 1, INK, 8); disc(c, 1172 + 176 * (1 - q), 410, 66, CREAM); T(c, "ENCENDIDA" if on else "APAGADA", 1260, 575, 62, GREEN if on else RED, 1, anchor="c", font=FT, shadow=False)
+    chip(c, "REGLA: SIEMPRE ENCENDIDA", 1260, 670, 40, CREAM, K(t, w(205, "siempre") - .3), "c"); chip(c, "EXCEPCIÓN: SI HAY PELIGRO", 1260, 755, 40, YEL, K(t, w(205, "excepción") - .2), "c")
+def o(c, t, A): chip(c, "BARCOS A OSCURAS + PASILLO ANGOSTO + MINAS", W / 2, 180, 40, YEL, K(t, w(206, "oscuras") - .2) * OUT(t, w(206, "agosto") - .2), "c"); card(c, 110, 180, 470, 170, "mancha de petróleo", "AGOSTO 2026", RED, K(t, w(206, "agosto") - .1), None, 62); x, y, v = A("isla"); tag(c, "ISLA DE QESHM", x, y, K(t, w(206, "Qeshm") - .2), CREAM, 90, -80, 42)
+sc3(206, "mar", lambda r: dict(shot="derrame", mancha=r(w(206, "agosto") - 1.5)), o)
+@sc2(207, "mar")
+def suma(c, t):
+    def fila(y, n, v, col, t0):
+        k = eout(prog(t, t0, t0 + 1)); T(c, n, 140, y - 18, 40, WH, K(t, t0), font=FT)
+        for i in range(int(math.ceil(v * k))): f = min(1, v * k - i); c.save(); c.rectangle(140 + i * 80, y, 74 * f, 120); c.clip(); rr(c, 140 + i * 80, y + 5, 70, 108, 10, col, 1, INK, 4); line(c, [(142 + i * 80, y + 40), (208 + i * 80, y + 40)], INK, 4, .5); line(c, [(142 + i * 80, y + 78), (208 + i * 80, y + 78)], INK, 4, .5); c.restore()
+    T(c, "HAGAMOS LA SUMA", 140, 190, 60, CREAM, K(t, S[207]) * OUT(t, w(207, "9") - .7), font=FT)
+    fila(250, "LOS DOS TUBOS, AL MÁXIMO: 8,8 MILLONES", 8.8, TEAL, w(207, "9") - .6); fila(470, "LO QUE PASABA POR EL ESTRECHO: 20 MILLONES", 20, YEL, w(207, "20") - .5); k = K(t, w(207, "falta") - .2)
+    if k > 0: rr(c, 140 + 8.8 * 80, 250, 11.2 * 80 * k, 120, 12, RED, .16, RED, 5); T(c, "FALTA MÁS DE LA MITAD", 140 + 14.4 * 80, 328, 54, RED, k, anchor="c", font=FT)
+    k = K(t, w(207, "emergencia") - .3); xs = 960
+    if k > 0:
+        rr(c, 1500, 655, 130, 200, 8, GREEN, k, INK, 6); T(c, "SALIDA", 1565, 640, 34, GREEN, k, anchor="c", font=FT); r = np.random.default_rng(2)
+        for i in range(34): x = 180 + i * 37 + 14 * math.sin(t * 5 + i); y = 800 + (i % 3) * 22 + 6 * abs(math.sin(t * 8 + i)); c.save(); c.translate(x, y); rr(c, -13, -44, 26, 46, 12, [ORG, TEAL, CREAM, BLUE, YEL][i % 5], k, INK, 3); disc(c, 0, -58, 15, [h(0xd9a07a), h(0x9a6a48)][i % 2], k); c.restore()
+@sc2(208, "carta", cut="whip")
+def taxi(c, t):
+    kl = ease(prog(t, w(208, "ahora") - .6, w(208, "ahora") + .2)); 
+    if kl > 0: c.rectangle(960 + 960 * (1 - kl), 0, 960, H); c.set_source_rgba(*DARK, .96); c.fill()
+    def car(x, y, s):
+        c.save(); c.translate(x, y); c.scale(s, s); rr(c, -105, -105, 210, 90, 30, ICE, 1, INK, 7); rr(c, -200, -40, 400, 100, 34, YEL, 1, INK, 7); rr(c, -42, -135, 84, 34, 8, CREAM, 1, INK, 5); T(c, "TAXI", 0, -110, 24, INK, 1, anchor="c", font=FT, shadow=False); [rr(c, -190 + i * 48, 2, 24, 16, 0, INK if i % 2 else CREAM) for i in range(8)]
+        for q in (-115, 115): disc(c, q, 64, 42, INK); disc(c, q, 64, 18, CREAM)
+        c.restore()
+    big(c, "¿DOS PRECIOS?", W / 2, 420, 190, YEL, prog(t, S[208], S[208] + .5) * OUT(t, w(208, "taxi") - .5), "para el mismo barril")
+    k = K(t, w(208, "taxi") - .3); car(480 - 700 * (1 - k), 640, 1.25 * 1) if k > 0 else None; chip(c, "RESERVADO PARA EL MES QUE VIENE", 480, 250, 36, INK, K(t, w(208, "reservás") - .2), "c", CREAM); chip(c, "= FUTUROS", 480, 340, 44, TEAL, K(t, w(208, "reservás") + .5), "c")
+    if kl > .9:
+        r = np.random.default_rng(3)
+        for i in range(90): a, b_ = r.random(2); y = ((b_ + t * 1.6) % 1) * 900; x = 980 + a * 940; line(c, [(x, y), (x - 8, y + 34)], ICE, 4, .6)
+        car(1440 + 8 * math.sin(t * 20), 700, 1.0); person(c, 1120, 890, 330, RED, t=t, al=-2.4, al2=.4 * math.sin(t * 8), face="o"); poly(c, [(1010, 570), (1230, 570), (1120, 500)], ORG, 1, INK, 5); chip(c, "LO NECESITO AHORA", 1440, 250, 38, CREAM, K(t, w(208, "ahora")), "c"); chip(c, "= ENTREGA INMEDIATA", 1440, 340, 44, ORG, K(t, w(208, "ahora") + .5), "c")
+    k = K(t, w(208, "50") - .4); big(c, "+ US$ 50", W / 2, 520, 150, RED, k, "por barril, en octubre")
+@sc2(209, cut="zoom")
+def mexico(c, t):
+    X = lambda lo, la: (W / 2 + (lo + 99) * 40, 560 - (la - 23) * 42); mapa(c, X, h(0x1b5c66)); rings(c, LAT["MEX"], X, GREEN, 1, INK, 4); chip(c, "MÉXICO", *X(-102.5, 23.5), 46, CREAM, K(t, w(209, "México") - .1), "c"); k1, k2 = K(t, w(209, "Vende") - .1, .8), K(t, w(209, "compra") - .1, .8)
+    if k1 > 0: arrow(c, 1130, 620, 1130 + 420 * k1, 620, GREEN, 26); chip(c, "VENDE CRUDO", 1420, 540, 42, GREEN, k1, "c"); tanker(c, 1130 + (t * 120 % 400), 690, 170, t=t)
+    if k2 > 0: arrow(c, 1400, 250, 1400 - 420 * k2, 330, RED, 26); chip(c, "COMPRA GASOLINA", 1480, 190, 42, RED, k2, "c", WH)
+    k = K(t, w(209, "empate") - .2); card(c, 110, 620, 520, 180, "resultado según la CEPAL", "CASI EMPATE", YEL, k, "levemente en contra", 70)
+@sc2(210, "mar", cut="circle")
+def canal(c, t):
+    k1, k2 = K(t, S[210] - .1), K(t, w(210, "estrecho") - .3)
+    for k, x, tit, col in ((k1, 90, "CANAL: UNA OBRA", YEL), (k2, 990, "ESTRECHO: NATURAL", TEAL)):
+        if k <= 0: continue
+        c.save(); c.translate(0, 900 * (1 - k)); rr(c, x, 180, 840, 660, 26, h(0x9fe8ff), 1, CREAM, 8); c.save(); gq.rrect(c, x + 6, 186, 828, 648, 22); c.clip(); c.rectangle(x, 600, 840, 300); c.set_source_rgb(*SEA); c.fill()
+        if col == YEL:
+            for s, q in ((0, 0), (1, 620)): c.rectangle(x + q, 470, 220, 400); c.set_source_rgb(*h(0x9aa6a6)); c.fill(); [line(c, [(x + q, 520 + i * 60), (x + q + 220, 520 + i * 60)], INK, 4, .35) for i in range(6)]
+            tanker(c, x + 420, 700, 380, t=t); a = .35 * math.sin(t * 1.5); c.save(); c.translate(x + 730, 470); rr(c, -60, -70, 110, 60, 10, YEL, 1, INK, 5); c.rotate(-.6 + a); line(c, [(0, -40), (-150, -120)], YEL, 20); c.restore(); line(c, [(x + 590, 340), (x + 590 - 90, 420)], YEL, 16); poly(c, [(x + 470, 410), (x + 530, 410), (x + 515, 455), (x + 480, 455)], INK); c.rectangle(x + 215, 570, 410 * 1, 12); c.set_source_rgba(*RED, 0); c.fill()
+        else:
+            for s in (-1, 1): q = 26 * ease(clamp((math.sin(t * .9) + 1) / 2)); xx = x + 420 + s * (235 - q); poly(c, [(xx, 900), (xx - s * 30, 560), (xx + s * 40, 420), (xx + s * 130, 470), (xx + s * 220, 350), (xx + s * 460, 420), (xx + s * 460, 900)], h(0xc9703f), 1, INK, 5); arrow(c, x + 420 + s * 390, 760, x + 420 + s * 290, 760, RED, 16)
+            tanker(c, x + 420, 700, 260, t=t)
+        c.restore(); T(c, tit, x + 420, 262, 58, INK, 1, anchor="c", font=FT, shadow=False); c.restore()
+    chip(c, "SÍ COBRA", 510, 330, 44, GREEN, K(t, w(210, "cobran") - .2), "c"); chip(c, "35 MILLONES DE AÑOS DE TRABAJO", 1410, 330, 36, ORG, K(t, w(210, "placa") - .2), "c")
+@sc2(211, "carta")
+def enero(c, t):
+    f = ease(prog(t, w(211, "enero") - .4, w(211, "enero") + .3)); rr(c, 260, 200, 560, 620, 24, WH, 1, INK, 8); c.rectangle(264, 204, 552, 150); c.set_source_rgb(*(RED if f > .5 else SEA)); c.fill(); T(c, "ENERO" if f > .5 else "DICIEMBRE", 540, 310, 84, WH, 1, anchor="c", font=FT, shadow=False); T(c, "2027" if f > .5 else "2026", 540, 600, 200, INK, 1, anchor="c", font=FT, shadow=False); [disc(c, 360 + i * 120, 200, 18, INK) for i in range(4)]
+    if 0 < f < 1: c.save(); c.translate(540, 354); c.scale(1, math.cos(f * math.pi)); rr(c, -276, 0, 552, 460, 10, CREAM, 1, INK, 6); c.restore()
+    bubble(c, 980, 220, "Nuevo Congreso: varios dirigentes demócratas quieren ponerle límites a la guerra", K(t, w(211, "Congreso") - .2), TEAL, False, 44, 720); bubble(c, 980, 540, "Gobierno de EE.UU.: nuestra posición es sólida, no hay apuro", K(t, w(211, "gobierno") - .2), YEL, False, 44, 720)
+@sc2(212, cut="whip")
+def pronos(c, t):
+    T(c, "PRECIO PROMEDIO DEL BARRIL", 140, 200, 56, CREAM, K(t, S[212]), font=FT); T(c, "US$ · pronóstico de la EIA, diciembre de 2026", 142, 246, 30, DIM, K(t, S[212]), shadow=False); line(c, [(140, 820), (1100, 820)], CREAM, 5, .8)
+    for j, (n, v, col, t0) in enumerate((("2026", 96, ORG, w(212, "96") - .5), ("2027", 85, TEAL, w(212, "85") - .5))):
+        k = eout(prog(t, t0, t0 + .9)); x = 220 + j * 440; hh = v * 4.6 * k
+        if k > 0: rr(c, x, 820 - hh, 300, max(4, hh), 12, col, 1, INK, 5); [line(c, [(x + 6, 820 - q * 92), (x + 294, 820 - q * 92)], INK, 4, .3) for q in range(1, 5) if q * 92 < hh]; T(c, num(v * k), x + 150, 820 - hh - 26, 100, col, 1, anchor="c", font=FT); T(c, n, x + 150, 875, 46, WH, 1, anchor="c", font=FT)
+    k = K(t, w(212, "frágil") - .8)
+    if k > 0:
+        a = .06 * math.sin(t * 7); c.save(); c.translate(1500, 560); c.rotate(a); rr(c, -230, -170, 460, 340, 20, h(0xc9945c), 1, INK, 8); line(c, [(-230, -60), (230, -60)], h(0xa8763f), 10); T(c, "FRÁGIL", 0, 70, 96, RED, 1, anchor="c", font=FT, shadow=False); poly(c, [(-60, -150), (60, -150), (26, -100), (26, -84), (-26, -84), (-26, -100)], CREAM, 1, INK, 4); c.restore(); chip(c, "DEPENDE DE QUE LOS DESVÍOS SIGAN ABIERTOS", 1440, 820, 34, YEL, K(t, w(212, "caminos") - .2), "c")
+V.set_scenes({(IDS[int(i)] + i - int(i) if isinstance(i, float) else IDS[i]): q for i, q in SC.items()})
 
 if __name__ == "__main__":
     mode = sys.argv[1]; JF = os.path.join(HERE, "jobs.json")

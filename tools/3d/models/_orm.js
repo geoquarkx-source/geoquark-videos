@@ -4,7 +4,7 @@ import { kit, camPath, ease, eout, back, pr, mix, rng, SKY } from './_marte.js';
 export { camPath, ease, eout, back, pr, mix, rng };
 export const C = { hull: 0x1d3b44, red: 0xd9483b, org: 0xff7a2a, deck: 0xb5452f, cream: 0xf6ecd4, teal: 0x2fe0c0, yel: 0xffd23f, sand: 0xe3b878, steel: 0xaebcc2, dk: 0x15262c, gr: 0x7f9299, oil: 0x1b1320, green: 0x5aa469 };
 const S2 = {
-  noche: { top: 0x04141c, mid: 0x0a2b36, low: 0x1d5560, fog: 0x10363f, sun: 0xa9e4ff, si: 1.25, hs: 0x5d9fb0, hg: 0x0a2228, hi: 1.15, n: 60, f: 330, g: 0, w: 0x9fe3ff },
+  noche: { top: 0x06202c, mid: 0x10414f, low: 0x2f7f88, fog: 0x1a5560, sun: 0xa9e4ff, si: 1.9, hs: 0x7fc4d2, hg: 0x123a42, hi: 1.75, n: 60, f: 330, g: 0, w: 0x9fe3ff },
   alba: { top: 0x1c4a66, mid: 0xe88f5e, low: 0xffd79a, fog: 0xe9a878, sun: 0xffd9a0, si: 2.3, hs: 0xffcfa8, hg: 0x1f4a52, hi: 1.15, n: 80, f: 420, g: 0.9, w: 0xffe7b0 },
   dia: { top: 0x2f9fc4, mid: 0x8fd8e4, low: 0xe6f7ee, fog: 0xc4ebea, sun: 0xfff3d6, si: 2.5, hs: 0xd8f6ff, hg: 0x2a6c70, hi: 1.25, n: 90, f: 460, g: 0.4, w: 0xfff6dd },
   tarde: { top: 0x3a3a6b, mid: 0xd9694f, low: 0xffb866, fog: 0xd98560, sun: 0xffc07a, si: 2.0, hs: 0xffb898, hg: 0x2a3e50, hi: 1.05, n: 70, f: 400, g: 0.8, w: 0xffd08a },

@@ -60,3 +60,14 @@
 - CONVEMAR 1982 (~170 países); ni Irán ni EE.UU. la ratificaron; paso en tránsito; mar territorial de 12 mn de Irán y Omán. — Reuters explainer 16/4/2026 https://www.timeslive.co.za/news/world/2026-04-16-explainer-can-iran-legally-charge-tolls-for-passage-through-hormuz/
 - Consejo de la OMI (jul. 2026) respalda la libre navegación y rechaza peajes. — S&P Global 10/7/2026 https://www.spglobal.com/energy/en/news-research/latest-news/shipping/071026-un-shipping-agency-backs-free-navigation-in-natural-straits-rejects-iran-tolls
 - Autoridad iraní del estrecho creada en mayo (permisos y tarifas). Un barco habría pagado US$ 2 M en marzo. — Wikipedia (crisis).
+
+## Agregados (segunda tanda del guion)
+- Arabia Saudita = 38 % del crudo que pasaba por Ormuz (EIA, arriba). Irak: ~90 % de sus exportaciones por Ormuz (Iraqi News 12/12/2026, arriba).
+- 18/4/1988, Operación Praying Mantis (US Navy History, arriba).
+- 2,7 M b/d en mar–may 2026 (IEA 22/6/2026); "mayor interrupción de la historia del mercado petrolero": IEA Oil Market Report 12/3/2026 https://iea.blob.core.windows.net/assets/a25ddf53-cd6c-4910-ac90-16bfd28399e7/-12MAR2026_OilMarketReport.pdf
+- Flota: edad media 12 años; casi US$ 2.000 M en tres meses (Windward 28/10). AIS: obligatorio por el convenio SOLAS, con excepción de seguridad a criterio del capitán (Resolución OMI A.1106(29)).
+- Mancha de petróleo en la isla Qeshm, 10/8/2026 (Wikipedia, crisis).
+- Diferencia de > US$ 50 entre entrega inmediata y futuros en octubre (Seoul Economic Daily/Nikkei).
+- México: saldo neto levemente negativo (CEPAL vía Infobae); importador de combustibles (Goldman vía Bloomberg Línea 13/3/2026).
+- Nuevo Congreso de EE.UU. en enero con control demócrata; intención de votar límites a la guerra (Al Jazeera 7/12). Casa Blanca: posición "sólida", no necesita negociar (Bloomberg Línea 24/9/2026).
+- EIA dic. 2026: promedio Brent US$ 96 en 2026 y US$ 85 en 2027.
