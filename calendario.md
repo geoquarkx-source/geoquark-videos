@@ -91,8 +91,14 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-18
-- Reels publicados hoy: 0/10.
-- 09:55 ARG — 🎬 EN PRODUCCIÓN: reel "La 'vaca marina' china que perforó a 7.742 m de profundidad" (tecnología de actualidad: Hainiu III). Carpeta produccion/2026-12-18-vaca-marina.
+- Reels publicados hoy: 1/10 (Vaca de mar / Hainiu III).
+- 10:08 ARG — ✅ PUBLICADO reel "China bajó una vaca de mar a 7.742 metros" (tecnología de actualidad + un toque de geopolítica: Hainiu III, 5,975 t, récord de profundidad de agua según la Univ. de Ciencia y Tecnología de Hunan, anuncio del 15/12; Aconcagua + 781 m de agua; ≈790 kg/cm² = auto sobre la uña; 3–4 h para bajar; núcleos de roca; el mismo martes NOAA certificó el pedido de minería submarina de TMC, todavía sin aprobar; dos posturas). 46 s.
+  - IG media 18105180590385379 · FB reel 1836949918433505 (post 1528206300373932_122097570873591108) · archivo videos/2026-12-18-vaca-marina.mp4
+  - Paleta "abismo de neón" (azul noche, violeta, lima ácido, magenta, cian). Apertura: CAÍDA 3D del robot junto a un manatí con casco + contador de profundidad. Transición: CORTINA DE BURBUJAS gigantes. Tarjetas = ventana de batiscafo (marco de color con bulones). Subtítulos abajo con recuadro lima.
+  - 3D nuevo: tools/3d/models/vacamarina.js (robot con torre, carrusel y faros + manatí; corte del océano a escala con el Aconcagua; dedo con autito; núcleo de roca; cosechadora de nódulos con pulpo). Sin tramos 2D.
+  - Música: base synthwave, seed 251 (synthwave→trap→synthwave→electro). Voz 1.04. Audio mean -16,1 dB / max -0,8 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-18-vaca-marina/critica.md).
+  - YouTube Short (lo sube Baltasar): título 'China bajó una "vaca de mar" a 7.742 metros de profundidad 🐄🌊' · descripción en videos/shorts/index.json · copia: videos/shorts/China bajó una vaca de mar a 7742 metros de profundidad.mp4
 
 ## 2026-12-17
 - Reels publicados hoy: 5/10 (Danstar, Starship vuelo 16, Sea Lion, Riemann e IA, Guantánamo).

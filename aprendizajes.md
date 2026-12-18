@@ -216,3 +216,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Ojo con fuentes que se contradicen: dos medios dicen que el alquiler es "al mes"; es al año.
 - Dos renders completos de 3D (9 min cada uno): la próxima, probar las tarjetas sobre los cuadros de prev.py antes del primer render.
 - Pendiente: 48,6 s y ~125 palabras; seguir bajando.
+
+## 2026-12-18 — reel Vaca de mar / Hainiu III (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Danstar 1.194 de alcance / 25,8 s; Sea Lion 1.024 / 21,0 s; Guantánamo 181 / 14,6 s (12 h); Starship 172 / 13,1 s; Riemann 109 / 9,2 s. → Después de geopolítica tocaba ciencia/tecnología, pero NO abstracta: noticia de la semana + objeto concreto con nombre absurdo + referencia sudamericana (Aconcagua).
+- El humor sale de un dato real (Hainiu = vaca de mar = manatí): buscar siempre qué significan los nombres propios. El manatí con casco funciona como personaje que acompaña.
+- Duración 46 s (antes 48,6): la más corta de la serie 3D; seguir bajando hacia 40 s.
+- Subtítulos sincronizados con los silencios reales del wav: warp_caps() en make.py (antes se atrasaban hasta 0,5 s en frases largas). Copiarlo a los próximos reels.
+- Todas las tarjetas se probaron sobre NO3D=1 mientras corría el 3D; prev.py primero. Aun así hicieron falta 2 renders completos (5 min cada uno con par3d.py): probar las tarjetas sobre los cuadros de prev.py.
+- Traducción peligrosa: "5.975 tonnes" son casi 6 toneladas, no 6.000 (un medio en español lo publicó con punto). Ojo con los decimales en inglés.
+- Dos noticias del mismo día unidas sin confundirlas: aclarar en pantalla que el permiso NO está aprobado.
