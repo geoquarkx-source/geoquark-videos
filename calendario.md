@@ -90,6 +90,10 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2026-12-18
+- Reels publicados hoy: 0/10.
+- 09:55 ARG — 🎬 EN PRODUCCIÓN: reel "La 'vaca marina' china que perforó a 7.742 m de profundidad" (tecnología de actualidad: Hainiu III). Carpeta produccion/2026-12-18-vaca-marina.
+
 ## 2026-12-17
 - Reels publicados hoy: 5/10 (Danstar, Starship vuelo 16, Sea Lion, Riemann e IA, Guantánamo).
 - 22:11 ARG — ✅ PUBLICADO reel "EE.UU. le paga alquiler a Cuba y Cuba no cobra los cheques" (geopolítica del día: Guantánamo; US$ 4.085 por año ÷ 117 km² = 25 centavos por cancha; un solo cheque cobrado, 1959; tratado de 1934 y las dos posturas; plan del Pentágono de mandar cientos de soldados (CBS/NBC 16/12); agua cortada en 1964, planta desalinizadora; apagones en Cuba). 48,6 s.

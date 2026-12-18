@@ -30,3 +30,4 @@ youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edi
 - 2026-12-17 15:41 ARG: corrida sin turno de comentarios (solo 12:41 y 21:41, pedido de Baltasar del 17/12). En la lectura no había ninguno nuevo. Respondidos hoy: 2.
 - 2026-12-17 18:41 ARG: corrida sin turno de comentarios (solo 12:41 y 21:41, pedido de Baltasar del 17/12). Respondidos hoy: 2.
 - 2026-12-17 21:45 ARG: respondido hector.lapinski en IG; YouTube sin comentarios nuevos. Respondidos hoy: 3 (no había más).
+- 2026-12-18 09:45 ARG: IG (caché ~12 h) y YouTube sin comentarios nuevos en los últimos 7 días. Respondidos hoy: 0.
