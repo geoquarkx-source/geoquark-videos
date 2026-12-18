@@ -8,6 +8,7 @@ IDENTIDAD VISUAL: "CARTA NÁUTICA NOCTURNA"
 import sys, os, json, math
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, "..", "..", "tools")); sys.path.insert(0, HERE)
 import numpy as np, cv2, cairocffi as cairo
+os.environ["GQ_LANG"] = "es-419"  # pronunciación latina (c/z como s)
 import gq, longform2 as l2, longform3 as l3
 from dibujos import *
 from guion import G, parse
@@ -314,7 +315,15 @@ sc3(35, "minas", lambda r: dict(shot="dron", t1=r(w(35, "Encuentra")), t2=r(w(35
 def dicen(c, t):
     k1, k2 = K(t, S[36] - .1), K(t, w(36, "Irán") - .2); person(c, 330, 900, 430, BLUE, t=t, ar=1.6, ar2=.5 * math.sin(t * 4), hat=None); person(c, 1590, 900, 430, GREEN, h(0xc99268), INK, t=t + 1, al=-1.6, al2=-.5 * math.sin(t * 4 + 1)) if k2 > 0 else None
     bubble(c, 520, 210, "En agosto: las rutas principales están limpias de minas", k1, CREAM, False, 46, 560); bubble(c, 1400, 430, "17 de diciembre: dos petroleros chocaron con minas. Hay tantas como peces", k2, TEAL, True, 46, 600)
-    chip(c, "EE.UU.", 330, 880, 36, CREAM, k1, "c"); chip(c, "IRÁN", 1590, 880, 36, TEAL, k2, "c"); stamp(c, "SIN CONFIRMAR", W / 2, 835, prog(t, w(36, "independiente") - .6, w(36, "independiente") - .2), RED, 90, -.05)
+    for j in range(2):  # los dos petroleros
+        q = K(t, w(36, "dos") - .2 + j * .25, .5); x = 760 + j * 400
+        if q > 0: tanker(c, x, 800, 250 * q, [DARK, h(0x7a3324)][j], 1, t); u = t - w(36, "chocaron"); [disc(c, x + 20 * math.sin(i + t), 770 - (t * 46 + i * 22) % 110, 10 + 3 * (i % 3), h(0x565f63), .85) for i in range(5)] if u > 0 else None; glow(c, x, 790, 0, 70 + 8 * math.sin(t * 11), ORG, .8) if u > 0 else None
+    q = K(t, w(36, "peces") - .4, .8)
+    for i in range(22 if q > 0 else 0):  # peces y minas
+        x = 620 + (i * 83 + t * (60 + 9 * (i % 5))) % 700; y = 870 + (i % 3) * 22 + 5 * math.sin(t * 3 + i); a = q * clamp((x - 620) / 60) * clamp((1320 - x) / 60)
+        if i % 2: poly(c, [(x - 22, y - 9), (x - 12, y), (x - 22, y + 9)], TEAL, a); c.save(); c.translate(x, y); c.scale(1.6, .8); disc(c, 0, 0, 9, TEAL, a); c.restore()
+        else: disc(c, x, y, 10, RED, a); [disc(c, x + 13 * math.cos(g), y + 13 * math.sin(g), 2.6, RED, a) for g in (0, 1.05, 2.1, 3.14, 4.2, 5.24)]
+    chip(c, "EE.UU.", 330, 880, 36, CREAM, k1, "c"); chip(c, "IRÁN", 1590, 880, 36, TEAL, k2, "c"); stamp(c, "SIN CONFIRMAR", W / 2, 780, prog(t, w(36, "independiente") - .6, w(36, "independiente") - .2), RED, 90, -.05)
 def o(c, t, A): big(c, "¿Y SI HAY UNA?", W / 2, 320, 130, YEL, prog(t, w(37, "exista") - .2, w(37, "exista") + .3) * OUT(t, w(37, "Alcanza")), "no hace falta que exista"); big(c, "ALCANZA CON LA DUDA", W / 2, 320, 120, TEAL, prog(t, w(37, "dude") - .5, w(37, "dude")))
 sc3(37, "minas", lambda r: dict(shot="duda"), o, off=5)
 def o(c, t, A): x, y, v = A("dron"); tag(c, "DRONES BARATOS", x, y, K(t, w(38, "Drones") - .1) * OUT(t, w(38, "lanchas")), YEL, 120, -60, 36); x, y, v = A("costa"); tag(c, "MISILES DESDE LA COSTA", x, y, K(t, w(38, "misiles") - .1) * OUT(t, w(38, "parte")), RED, -60, -80, 36); x, y, v = A("lancha"); tag(c, "LANCHAS RÁPIDAS", x, y, K(t, w(38, "lanchas") - .1) * OUT(t, w(38, "parte")), TEAL, 100, 90, 36); card(c, 110, 190, 480, 180, "tiempo para reaccionar", "MINUTOS", RED, K(t, w(38, "minutos") - .2), None, 84)
@@ -658,7 +667,7 @@ def pronos(c, t):
         a = .06 * math.sin(t * 7); c.save(); c.translate(1500, 560); c.rotate(a); rr(c, -230, -170, 460, 340, 20, h(0xc9945c), 1, INK, 8); line(c, [(-230, -60), (230, -60)], h(0xa8763f), 10); T(c, "FRÁGIL", 0, 70, 96, RED, 1, anchor="c", font=FT, shadow=False); poly(c, [(-60, -150), (60, -150), (26, -100), (26, -84), (-26, -84), (-26, -100)], CREAM, 1, INK, 4); c.restore(); chip(c, "DEPENDE DE QUE LOS DESVÍOS SIGAN ABIERTOS", 1440, 820, 34, YEL, K(t, w(212, "caminos") - .2), "c")
 @sc2(300, "carta", cut="circle")
 def cosas(c, t):
-    k = B(t, S[300] - .1, .6); cx, cy = 960, 560; c.save(); c.translate(cx, cy); c.scale(k, k); rr(c, -120, -190, 240, 380, 26, ORG, 1, INK, 9); [line(c, [(-118, q), (118, q)], INK, 8) for q in (-70, 70)]; disc(c, 0, 0, 44, CREAM); disc(c, 0, 8, 20, INK); poly(c, [(-17, 0), (17, 0), (0, -32)], INK); c.restore(); chip(c, "1 BARRIL = 159 LITROS", cx, 190, 48, INK, K(t, w(300, "159") - .2), "c", CREAM)
+    k = max(1e-3, B(t, S[300] - .1, .6)); cx, cy = 960, 560; c.save(); c.translate(cx, cy); c.scale(k, k); rr(c, -120, -190, 240, 380, 26, ORG, 1, INK, 9); [line(c, [(-118, q), (118, q)], INK, 8) for q in (-70, 70)]; disc(c, 0, 0, 44, CREAM); disc(c, 0, 8, 20, INK); poly(c, [(-17, 0), (17, 0), (0, -32)], INK); c.restore(); chip(c, "1 BARRIL = 159 LITROS", cx, 190, 48, INK, K(t, w(300, "159") - .2), "c", CREAM)
     L = [("GASOLINA", "gasolina", 380, 330, RED), ("PLÁSTICOS", "plásticos", 1540, 330, TEAL), ("ASFALTO", "asfalto", 300, 570, STEEL), ("ROPA DEPORTIVA", "ropa", 1620, 570, BLUE), ("ENVASES", "envases", 600, 740, GREEN), ("JUGUETES", "juguetes", 1320, 740, YEL)]
     for j, (n, q, x, y, col) in enumerate(L):
         t0 = w(300, q) - .25; u = eout(prog(t, t0, t0 + .5))

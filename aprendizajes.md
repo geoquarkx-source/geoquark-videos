@@ -225,3 +225,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Todas las tarjetas se probaron sobre NO3D=1 mientras corría el 3D; prev.py primero. Aun así hicieron falta 2 renders completos (5 min cada uno con par3d.py): probar las tarjetas sobre los cuadros de prev.py.
 - Traducción peligrosa: "5.975 tonnes" son casi 6 toneladas, no 6.000 (un medio en español lo publicó con punto). Ojo con los decimales en inglés.
 - Dos noticias del mismo día unidas sin confundirlas: aclarar en pantalla que el permiso NO está aprobado.
+
+## 2026-12-18 — video largo "Ormuz" (para el 19/12): qué mejoró respecto de Marte
+- HILO ÚNICO: un barco que cruza de noche; el indicador de arriba (SEÑAL ENCENDIDA/APAGADA) cambia con la historia y se vuelve a prender al final. Da continuidad a 15 capítulos.
+- longform3 ahora acepta escenas INTERMEDIAS dentro de una frase: clave 48.5 con `at=w(48, "palabra")` → dos o tres tomas por frase larga. También suma a la caché los kits `_*.js` que importa cada modelo (antes, si se cambiaba un kit, quedaban cuadros viejos).
+- Kit marino reutilizable: tools/3d/models/_orm.js (mar animado, superpetrolero, buque, helicóptero, dron, lancha, sierra, humo, luna; cielos noche/alba/día/tarde/humo) + orm_mar, orm_mapa (relieve real de Ormuz y del golfo), orm_minas, orm_geo, orm_obj, orm_tierra.
+- DURACIÓN: la voz real sale ~18 % más corta que la estimada (caracteres ÷ 14,6). Para 20 min hacen falta ~19.200 caracteres de guion (~3.400 palabras).
+- VOZ: con lang="es" el motor pronuncia c/z a la española ("Ormuth"). gq.tts acepta ahora lang="es-419" (o la variable GQ_LANG=es-419): pronuncia "Ormus", como en Latinoamérica. Este largo ya lo usa; el valor por defecto NO se cambió: falta que Baltasar lo escuche y decida si va en todos.
+- Textos sobre fondos claros: placa oscura con borde de color (no el resplandor oscuro, que se veía como una mancha).
+- Nunca dejar un gráfico vacío esperando el dato: poner la pregunta grande ("¿CUÁNTO SUBIÓ?") hasta que entra la primera barra.

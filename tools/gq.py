@@ -294,8 +294,9 @@ def liven(a, sr, semis=0.0):
     g = np.minimum(1.0, (0.08 / env) ** 0.45); a = a * g  # compresión suave
     return (a / (np.abs(a).max() + 1e-6) * 0.95).astype(np.float32)
 
-def tts(lines, outdir, speed=1.04, lively=True):
-    """lines: list of spoken strings. returns durations."""
+def tts(lines, outdir, speed=1.04, lively=True, lang=None):
+    """lines: list of spoken strings. returns durations. lang: "es" (pronuncia c/z a la española) o "es-419" (latino: c/z como s); también por GQ_LANG."""
+    lang = lang or os.environ.get("GQ_LANG", "es")
     import soundfile as sf
     from kokoro_onnx import Kokoro
     global VOICE
@@ -306,7 +307,7 @@ def tts(lines, outdir, speed=1.04, lively=True):
     durs = []
     for i, t in enumerate(lines):
         f = os.path.join(outdir, f"l{i}.wav"); tf = f + ".txt"
-        key = f"{t}|{speed}|{lively}|v2"
+        key = f"{t}|{speed}|{lively}|v2" + ("" if lang == "es" else f"|{lang}")
         # caché por contenido: insertar o mover frases no obliga a regenerar las demás
         import hashlib, shutil
         hd = os.path.join(outdir, "bytext"); os.makedirs(hd, exist_ok=True)
@@ -317,7 +318,7 @@ def tts(lines, outdir, speed=1.04, lively=True):
         elif os.path.exists(hf):
             shutil.copy(hf, f); open(tf, "w").write(key); a, sr = sf.read(f)
         else:
-            a, sr = k.create(t, voice=st, speed=speed, lang="es")
+            a, sr = k.create(t, voice=st, speed=speed, lang=lang)
             if lively: a = liven(a, sr)
             sf.write(f, a, sr); open(tf, "w").write(key); shutil.copy(f, hf)
         # trim silence
