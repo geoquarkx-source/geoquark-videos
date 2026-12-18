@@ -14,7 +14,7 @@
 | 2026-12-14 | largo | La nueva carrera a la Luna, versión completa (~10 min / 598 s, voz corregida, música cinematic seed 41) | — | — | SUBIDO A MANO POR BALTASAR el 13/12 (ya subido: la tarea de las 05:20 NO debe subirlo) |
 | 2026-12-15 | largo | The Line: qué pasó con la ciudad espejo de 170 km en el desierto (20:24) | — | — | ✅ subido (9MdP29IM_6o), programado 15/12 18:00 ARG |
 | 2026-12-18 | largo | Cómo sería mudarse a Marte (y por qué todavía no podés) (20:13) — produccion/2026-12-16-marte/youtube.json · videos/2026-12-18-marte.mp4 | — | — | ✅ subido (FOlsdzdL0Ek), programado 18/12 18:00 ARG |
-| 2026-12-19 | largo | 🎬 EN PRODUCCIÓN (empezado 18/12 10:30 ARG): Ormuz, el estrecho de 33 km (geopolítica de actualidad + cómo funciona) — produccion/2026-12-18-ormuz | — | — | para subir el 19/12 05:21 |
+| 2026-12-19 | largo | Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo? (20:03) — produccion/2026-12-18-ormuz/youtube.json · videos/2026-12-19-ormuz.mp4 | — | — | 🟢 LISTO PARA SUBIR (19/12 05:21) |
 
 ## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
 1. Bukele en Haití (`videos/2026-12-13-bukele.mp4`) — el más actual, primero.
@@ -92,6 +92,14 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-18
+### Largo para el 19/12 — "Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo?" (🟢 LISTO PARA SUBIR, terminado 18/12 13:35)
+- Archivo videos/2026-12-19-ormuz.mp4 (20:03, 1280x720, 89 MB, audio −17,3 dB / −0,2 dB) · youtube.json y miniatura.jpg en produccion/2026-12-18-ormuz · categoría 25 · fuentes/ormuz.md.
+- Tipo: GEOPOLÍTICA DE ACTUALIDAD + cómo funciona (el largo anterior fue "¿qué pasaría si...?"/espacio). 107 frases, 15 capítulos, 98 escenas, 12,5 min de 3D. Datos al 18/12/2026.
+- Identidad visual "CARTA NÁUTICA NOCTURNA": petróleo-azul oscuro, turquesa radar, naranja casco, amarillo señal y crema; títulos en Fira Sans Black con pantalla de radar y banderas de señales; arriba a la derecha SEÑAL ENCENDIDA/APAGADA; abajo la ruta Golfo → océano. (NO repetir en los próximos 3 largos.)
+- Transiciones: ola, casco de barco, petróleo, contenedores, banderas, sonar, radar, humo. Música: base electro, seed 733, una sección por capítulo.
+- Voz con pronunciación LATINA (c/z como s; GQ_LANG=es-419): primera vez. Baltasar tiene que decidir si va en todos los videos.
+- Calidad (vuelta 2): todo en 8 o más (critica.md).
+
 - Reels publicados hoy: 2/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa).
 - 13:13 ARG — ✅ PUBLICADO reel "El Amazonas se aleja de un país y apareció una isla" (geopolítica latinoamericana + ciencia: Leticia y Santa Rosa; brazo colombiano 30 % → 19,5 %; barro de los Andes; frontera de 1922 por el canal más profundo; posturas de Perú y Colombia; pronóstico 2030; cumbre del 3/12/2026 aplazada). 47,5 s.
   - IG media 18130627394016875 · FB reel 1155150710755916 (post 1528206300373932_122097684519591108) · archivo videos/2026-12-18-amazonas.mp4
