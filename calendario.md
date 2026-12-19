@@ -93,6 +93,7 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-19
+- 18:50 ARG — 🎬 EN PRODUCCIÓN: reel "Itaipú: la frontera que taparon con agua" (Paraguay–Brasil, tarifa vence el 31/12). Carpeta produccion/2026-12-19-itaipu.
 - Reels publicados hoy: 3/5 (Esequibo parte 1, Campo de Hielo Sur, Quitasueño).
 - 16:10 ARG — ✅ PUBLICADO reel "Una roca de 1 m² le da a Colombia un mar casi del tamaño de Bogotá" (geopolítica latinoamericana de actualidad: Quitasueño, 12 millas ≈ 1.550 km²; ruptura Colombia–Nicaragua del 14/12/2026 con las dos posturas; fallo de la CIJ de 2012, ≈75.000 km² = casi un Panamá; decreto 1852 con 174 puntos y los 22.000 km² que afirma el presidente; la roca asoma 0,7–1,2 m con marea alta). Video suelto. 50,3 s.
   - IG media 17903574009395259 · FB reel 3654628884706582 (post 1528206300373932_122098667271591108) · archivo videos/2026-12-19-quitasueno.mp4
