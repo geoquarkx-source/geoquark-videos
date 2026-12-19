@@ -301,3 +301,14 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Tiempos (2 CPU): voz 25 min, 3D 16,4 min de video en 64 min, composición 7 min, compresión final 15 min. Total ~2 h 45.
 - Cuidado con los dibujos de manos: dedos sueltos pueden parecer un gesto ofensivo. Revisar siempre.
 - Las tarjetas de longform3 tienen rótulos chicos: este make.py trae una versión más legible (método card); usarla en los próximos.
+
+## 2026-12-19 — reel Campo de Hielo Sur (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.663; Danstar 1.414; Bolivia 1.230; San Ramón 1.184; vaca de mar 1.138; Esequibo parte 1, 151 en 3 h; Vera Rubin 168 en 14 h. → Se eligió Argentina–Chile + frontera + noticia de la semana + animal en el cuadro 0.
+- Metáfora literal: "la frontera tiene un agujero" se muestra como un agujero de verdad. El gancho se entiende sin sonido.
+- La línea de frontera naranja es el hilo visual: se pinta, se cae, aparece en el mapa y también es la transición.
+- Dos posturas con carteles del mismo tamaño y en el mismo plano; la parte polémica, siempre con "según" o "informó".
+- Cuidado con los porcentajes locales: aclarar "en esa zona" en la voz y en el cartel. Para cambiar una palabra sin repetir el 3D: generar la frase nueva y ajustar su duración con atempo (<3 %).
+- prev.py ahora dibuja la zona del cartel y la línea de subtítulos: un solo render 3D completo (6,7 min), sin parches.
+- Personajes reusables en hielo.js: fox() (zorro con gorro y antiparras) y hiker() (andinista o soldado con esquíes); también fitz(), qmark(), snow() con hueco.
+- Para esperar un render, no usar pgrep -f dentro de bash -c: se encuentra a sí mismo y espera de más.
+- Pendiente: 50,5 s; la próxima, ≤45 s.
