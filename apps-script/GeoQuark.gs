@@ -1,6 +1,8 @@
 /**
  * GeoQuark · Automatizaciones en Google Apps Script (no gastan créditos de Claude):
- *   - enviarShorts(): 10:00, mail con los Shorts que faltan subir a YouTube.
+ *   - shortsDelDia(): 10:00. Si SUBIR_SOLO = true, SUBE los Shorts pendientes a YouTube (hasta 5 por día,
+ *     programados a lo largo del día) y te avisa por mail. Si falla, te manda el mail de siempre para subirlos a mano.
+ *   - enviarShorts(): mail con los Shorts que faltan subir (el modo "a mano").
  *   - enviarInforme(): 22:50, informe diario de estadísticas y camino a la monetización.
  *
  * Shorts:
@@ -12,14 +14,68 @@
  *  1. script.google.com → Nuevo proyecto → pegá este código (reemplazá todo).
  *  2. A la izquierda, "Servicios" (+) → YouTube Data API v3 → Agregar.
  *  3. Elegí la función "probar" arriba y tocá Ejecutar → aceptá los permisos con tu cuenta.
- *  4. Elegí la función "instalarHorario" y tocá Ejecutar (programa los dos mails todos los días).
- *  5. (Informe) "Servicios" (+) → YouTube Analytics API → Agregar. Para incluir Instagram y Facebook:
+ *  4. Elegí "probarSubida" → Ejecutar: sube UN Short programado para dentro de 1 hora. Fijate en YouTube Studio
+ *     que aparezca "Programado". Si dice "Bloqueado: privado", avisale a Claude (es un tema de verificación de Google).
+ *  5. Elegí la función "instalarHorario" y tocá Ejecutar (programa todo para todos los días).
+ *  6. (Informe) "Servicios" (+) → YouTube Analytics API → Agregar. Para incluir Instagram y Facebook:
  *     en onboard.windsor.ai copiá tu API key y en el script: Configuración del proyecto (⚙️) →
  *     Propiedades del script → Agregar → nombre WINDSOR_KEY, valor = tu clave. Probá con "probarInforme".
  */
 const EMAIL = 'Baltasarmcaspani@gmail.com';
 const RAW = 'https://raw.githubusercontent.com/geoquarkx-source/geoquark-videos/main/';
 const PRIMERA_HORA = 11, ULTIMA_HORA = 22;
+const SUBIR_SOLO = true;            // false = solo te manda el mail para subirlos a mano
+const MAX_POR_DIA = 5;              // la API de YouTube permite ~6 subidas por día gratis
+const HORAS_PUBLICACION = [12, 14, 17, 19, 21];
+
+function shortsDelDia() {
+  if (!SUBIR_SOLO) return enviarShorts();
+  try { subirShorts_(MAX_POR_DIA, false); }
+  catch (e) {
+    MailApp.sendEmail(EMAIL, 'GeoQuark · No se pudieron subir solos los Shorts', 'Error: ' + e + '\n\nTe llega el mail para subirlos a mano.');
+    enviarShorts();
+  }
+}
+
+function probarSubida() { subirShorts_(1, true); }
+
+function subirShorts_(cuantos, prueba) {
+  const lista = JSON.parse(UrlFetchApp.fetch(RAW + 'videos/shorts/index.json?t=' + Date.now()).getContentText());
+  const subidos = titulosEnYouTube_();
+  const pend = lista.filter(v => !yaSubido_(v, subidos))
+    .sort((a, b) => (b.prioridad - a.prioridad) || (b.fecha < a.fecha ? -1 : 1)).slice(0, cuantos);
+  if (!pend.length) return;
+  const ahora = new Date(), hechos = [], errores = [];
+  let slot = 0;
+  pend.forEach(v => {
+    // horario: la próxima hora libre de HORAS_PUBLICACION (si ya pasaron todas, mañana)
+    let cuando;
+    if (prueba) cuando = new Date(ahora.getTime() + 60 * 60 * 1000);
+    else {
+      while (true) {
+        const d = Math.floor(slot / HORAS_PUBLICACION.length), h = HORAS_PUBLICACION[slot % HORAS_PUBLICACION.length];
+        const f = Utilities.formatDate(new Date(ahora.getTime() + d * 864e5), TZ, 'yyyy-MM-dd');
+        cuando = new Date(f + 'T' + ('0' + h).slice(-2) + ':00:00-03:00'); slot++;
+        if (cuando.getTime() > ahora.getTime() + 20 * 60 * 1000) break;
+      }
+    }
+    try {
+      const blob = UrlFetchApp.fetch(RAW + encodeURI(v.mp4)).getBlob().setContentType('video/mp4');
+      const tit = v.titulo.length > 100 ? v.titulo.slice(0, 100) : v.titulo;
+      const r = YouTube.Videos.insert({
+        snippet: { title: tit, description: v.descripcion, categoryId: '27', defaultLanguage: 'es', defaultAudioLanguage: 'es',
+                   tags: ['geoquark', 'shorts', 'geopolitica', 'ciencia'] },
+        status: { privacyStatus: 'private', publishAt: cuando.toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: true }
+      }, 'snippet,status', blob);
+      try { YouTube.Thumbnails.set(v.miniatura ? r.id : null, UrlFetchApp.fetch(RAW + encodeURI(v.miniatura)).getBlob()); } catch (e) {}
+      hechos.push('✅ ' + v.titulo + ' → ' + Utilities.formatDate(cuando, TZ, 'dd/MM HH:mm') + ' · https://youtu.be/' + r.id);
+    } catch (e) { errores.push('❌ ' + v.titulo + ': ' + e); }
+  });
+  MailApp.sendEmail(EMAIL, 'GeoQuark · Shorts programados en YouTube (' + hechos.length + ')',
+    (hechos.join('\n') || 'Ninguno') + (errores.length ? '\n\nErrores:\n' + errores.join('\n') : '') +
+    '\n\nNo tenés que hacer nada. (Si en YouTube Studio aparecen "Bloqueados", avisale a Claude.)');
+  if (!hechos.length && errores.length) throw new Error(errores[0]);
+}
 
 function enviarShorts() {
   const lista = JSON.parse(UrlFetchApp.fetch(RAW + 'videos/shorts/index.json?t=' + Date.now()).getContentText());
@@ -87,7 +143,7 @@ function probar() { enviarShorts(); }
 
 function instalarHorario() {
   ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t));
-  ScriptApp.newTrigger('enviarShorts').timeBased().everyDays(1).atHour(10).inTimezone('America/Argentina/Buenos_Aires').create();
+  ScriptApp.newTrigger('shortsDelDia').timeBased().everyDays(1).atHour(10).inTimezone('America/Argentina/Buenos_Aires').create();
   ScriptApp.newTrigger('enviarInforme').timeBased().everyDays(1).atHour(22).nearMinute(50).inTimezone('America/Argentina/Buenos_Aires').create();
 }
 
