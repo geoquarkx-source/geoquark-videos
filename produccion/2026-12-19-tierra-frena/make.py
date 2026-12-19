@@ -81,7 +81,15 @@ class Frena(l3.Video):
     def stamp(self, c, s_, x, y, k, col, size=100, rot=-0.1):
         if k <= 0: return
         sc = 1 + 1.4 * (1 - eout(k)); c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc); w_ = tw_(c, s_, size, l2.FA) + size * .6; rr(c, -w_ / 2, -size * 1.0, w_, size * 1.34, 14, INK, .93 * k, col, size * .07); txt(c, s_, 0, size * .10, size, col, k, anchor="c", font=l2.FA, shadow=False); c.restore()
-    def card(self, c, x, y, w_, hh, lab, val, col, k, unit=None, vs=60): super().card(c, x, y, w_, hh, lab, val, col, k, unit, min(vs, (hh - (54 if unit else 34) - 50) * (1.0 if unit else .92)))
+    def card(self, c, x, y, w_, hh, lab, val, col, k, unit=None, vs=60):
+        """tarjeta con rótulo grande (legible en el celular) y valor en Anton"""
+        if k <= 0: return
+        x -= 60 * (1 - back(k)); a = min(1, k * 1.5); rr(c, x, y, w_, hh, 18, h(0x121a52), .92 * a, CREAM, 3); c.rectangle(x, y + 16, 10, hh - 32); c.set_source_rgba(*col, a); c.fill()
+        def fit(s_, q, f, m):
+            while tw_(c, s_, q, f) > w_ - 50 and q > m: q -= 1
+            return q
+        q = fit(lab.upper(), 33, l2.FB, 20); txt(c, lab.upper(), x + 28, y + 46, q, DIM, a, shadow=False); av = hh - 56 - (50 if unit else 18); v = fit(val, min(vs, av / .86), FT, 24); txt(c, val, x + 26, y + 56 + (av + .86 * v) / 2, v, col, a, font=FT, shadow=False)
+        if unit: q = fit(unit, 32, l2.FB, 20); txt(c, unit, x + 28, y + hh - 18, q, WH, a, shadow=False)
     def state(self, t):
         v, lab = VEL[0][1], VEL[0][2]; v0 = v; t0 = -9
         for q in VEL:

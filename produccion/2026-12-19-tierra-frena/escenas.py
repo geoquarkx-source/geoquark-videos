@@ -76,8 +76,8 @@ def reglas(c, t):
     chip(c, "SIGUEN DE LARGO", 830, 260, 50, WH, K(t, w("f2", "seguís") - .2), "c"); chip(c, "EL RESTO ES FÍSICA", 1560, 190, 50, YEL, K(t, w("f2", "física") - .4), "c")
 def o(c, t, A):
     for q, n in (("Tres", "3"), ("Dos", "2"), ("Uno", "1"), ("Cero", "0")):
-        u = t - w("f3", q) + .1
-        if 0 < u < (.75 if n != "0" else 2): k = back(clamp(u / .25)); a = 1 - clamp((u - .5) / .25) if n != "0" else 1; c.save(); c.translate(W / 2, 420); c.scale(k, k); T(c, n, 0, 150, 420, RED if n == "0" else WH, a, anchor="c", font=FT); c.restore()
+        u = t - w("f3", q) + .1; nx = {"Tres": "Dos", "Dos": "Uno", "Uno": "Cero"}.get(q); du = w("f3", nx) - w("f3", q) if nx else 3
+        if 0 < u < du: k = back(clamp(u / .18)); a = 1; c.save(); c.translate(W / 2, 420); c.scale(k, k); T(c, n, 0, 150, 420, RED if n == "0" else WH, a, anchor="c", font=FT); c.restore()
     u = t - w("f3", "Cero")
     if 0 < u < .3: c.set_source_rgba(1, 1, 1, .8 * (1 - u / .3)); c.paint()
 sc3("f3", "obj", lambda r: dict(shot="boton", baja=0, press=r(w("f3", "Cero") - .05), cam=[[0, [3, 5, 8.4], [0, 2.5, 0], 44], [4, [1, 3.8, 6.4], [0, 2.4, 0], 42]]), o, cut="fade")
@@ -109,6 +109,8 @@ sc3("w1", "calle", lambda r: dict(shot="viento", cam=[[0, [-12, 3, 14], [0, 4, -
 def rafaga(c, t):
     r = np.random.default_rng(4); v = 1 + 3 * K(t, w("w2", "cuatro") - .6)
     for i in range(40): a, b, q = r.random(3); x = (a * 2400 + t * 500 * v * (.6 + q)) % 2400 - 300; line(c, [(x, b * 900), (x + 120 + 160 * q * v, b * 900)], WH, 3 + 5 * q, .45)
+    kp = OUT(t, w("w2", "Este") - .1)
+    if kp > 0: line(c, [(1250, 300), (1250, 905)], INK, 18, kp); c.save(); c.translate(1262 + 900 * (1 - kp), 470 + 14 * math.sin(t * 11)); c.rotate(-1.45 + .07 * math.sin(t * 14)); person(c, 0, 440, 430, YEL, t=t, al=2.9, ar=-2.9, al2=.2, ar2=-.2, face="o"); c.restore()
     T(c, "RÉCORD MEDIDO", 120, 250, 56, INK, K(t, S("w2") + .3), font=FT, shadow=False); k = eout(prog(t, w("w2", "408") - .5, w("w2", "408") + .4)); rr(c, 120, 290, max(1, 400 * k), 130, 20, SEA, K(t, S("w2") + .3), INK, 6); T(c, f"{int(408 * k)} km/h", 140 + 400 * k, 385, 84, INK, k, font=FT, shadow=False); T(c, "Barrow Island, Australia, 1996", 122, 470, 36, INK, K(t, w("w2", "Australia") - .2), shadow=False)
     t1 = w("w2", "Este") + .2; k = eout(prog(t, t1, t1 + 1)); T(c, "ESTE VIENTO", 120, 600, 56, INK, K(t, t1 - .2), font=FT, shadow=False); sh = 6 * math.sin(t * 50) * (k > .3); rr(c, 120, 640 + sh, max(1, 1600 * k), 130, 20, RED, K(t, t1 - .2), INK, 6); T(c, "1.670 km/h", 1690, 738 + sh, 92, WH, K(t, t1 + .7), anchor="r", font=FT, shadow=False)
     big(c, "4 VECES MÁS RÁPIDO", 1330, 330, 96, YEL, prog(t, w("w2", "cuatro") - .2, w("w2", "cuatro") + .2) * OUT(t, w("w2", "golpearía"))); big(c, "16 VECES MÁS FUERTE", 1330, 330, 100, RED, prog(t, w("w2", "dieciséis") - .2, w("w2", "dieciséis") + .2), "la fuerza crece con el cuadrado")
@@ -124,7 +126,7 @@ sc3("w6", "calle", lambda r: dict(shot="ruinas", calma=1.5), o)
 # ============================ 4 PRIMERA HORA
 def o(c, t, A): big(c, "EL MAR", W / 2, 260, 200, SKY, prog(t, w("o1", "mar") - .3, w("o1", "mar") + .1))
 sc3("o1", "globo", lambda r: dict(spin=0, lon=-135, wind=[0, 99], cloud=.25, cam=[[0, [0, 4, 30], [0, 0, 0], 40], [7, [3, 1, 19], [2, 0, 0], 42]]), o)
-def o(c, t, A): x, y, v = A("agua"); tag(c, "EL OCÉANO", x, y, K(t, w("o2", "bañera") - .1) * OUT(t, w("o2", "frena") - .2), SKY, -140, -150, 46); chip(c, "EL PLANETA", 1380, 250, 46, RED, K(t, w("o2", "camión") - .1) * OUT(t, w("o2", "frena") - .2), "c", WH); stamp(c, "¡SPLASH!", 1300, 300, prog(t, w("o2", "frena") + .3, w("o2", "frena") + .6), SKY, 150)
+def o(c, t, A): x, y, v = A("agua"); tag(c, "EL OCÉANO", x, y, K(t, w("o2", "bañera") - .1) * OUT(t, w("o2", "frena") - .2), SKY, -140, -150, 46); chip(c, "EL PLANETA", 1380, 250, 46, RED, K(t, w("o2", "camión") - .1) * OUT(t, w("o2", "frena") - .2), "c", WH); arrow(c, 1060, 160, 1060 + 420 * K(t, w("o2", "este") - .3), 160, YEL, 22, K(t, w("o2", "este") - .3) * OUT(t, w("o2", "bañera") - .3)); chip(c, "HACIA EL ESTE", 860, 160, 46, YEL, K(t, w("o2", "este") - .4) * OUT(t, w("o2", "bañera") - .3), "c"); chip(c, "EL MAR VENÍA A TODA VELOCIDAD", 560, 250, 44, SKY, K(t, w("o2", "velocidad") - .3) * OUT(t, w("o2", "este") - .5), "c"); stamp(c, "¡SPLASH!", 1300, 300, prog(t, w("o2", "frena") + .3, w("o2", "frena") + .6), SKY, 150)
 sc3("o2", "obj", lambda r: dict(shot="banera", frena=r(w("o2", "frena") - .1)), o)
 @sc2("o3", cut="whip")
 def costas(c, t):
@@ -134,7 +136,7 @@ def costas(c, t):
         if k > 0: arrow(c, x - 80, y1, x - 10, y1, WH, 9, .85 * k)
     c.save(); fr = [(np.interp(la, [-55, -40, -18, -5, 2, 8, 15, 20, 24, 32, 40], [-74, -74, -71, -81.5, -79, -83, -94, -105.5, -112, -117.5, -124]), la) for la in range(-55, 34, 3)]; line(c, [(X(*p_)[0] + 6 * math.sin(t * 9 + p_[1]), X(*p_)[1]) for p_ in fr], RED, 20, .9 * K(t, w("o3", "costas") - .2)); line(c, [(X(*p_)[0] + 6 * math.sin(t * 9 + p_[1]), X(*p_)[1]) for p_ in fr], YEL, 7, K(t, w("o3", "costas") - .2)); c.restore()
     for n, lo, la in (("CHILE", -71, -30), ("PERÚ", -75, -10), ("ECUADOR", -78.5, -1), ("MÉXICO", -102, 22)): x, y = X(lo, la); chip(c, n, x + 30, y, 46, YEL, K(t, w("o3", {"CHILE": "Chile", "PERÚ": "Perú", "ECUADOR": "Ecuador", "MÉXICO": "México"}[n]) - .1), "l")
-    chip(c, "COSTAS QUE MIRAN AL OESTE", 1420, 250, 46, RED, K(t, w("o3", "oeste") - .5), "c", WH)
+    big(c, "¿A QUIÉN LE PEGA PRIMERO?", W / 2, 260, 110, YEL, prog(t, S("o3") + .1, S("o3") + .5) * OUT(t, w("o3", "costas") - .3)); chip(c, "COSTAS QUE MIRAN AL OESTE", 1420, 250, 46, RED, K(t, w("o3", "oeste") - .5), "c", WH)
 def o(c, t, A): x, y, v = A("andes"); tag(c, "LOS ANDES", x, y, K(t, w("o4", "Andes") - .2) if v else 0, YEL, -140, -60, 46); big(c, "EL OCÉANO ENTERO", W / 2, 240, 130, SKY, prog(t, w("o4", "entero") - .4, w("o4", "entero")) * OUT(t, w("o4", "energía"))); card(c, 110, 200, 540, 180, "energía para trepar", "KILÓMETROS", RED, K(t, w("o4", "trepar") - .2) * OUT(t, w("o4", "Andes") + 1), None, 100)
 sc3("o4", "mar", lambda r: dict(shot="ola", dur=r(w("o4", "playa") + .4)), o)
 def o(c, t, A): x, y, v = A("balsa"); tag(c, "LAGO TITICACA · 3.800 m", x, y, K(t, w("o6", "Titicaca") - .2) * OUT(t, w("o6", "volcaría") - .2), YEL, -160, -110, 44); chip(c, "COMO SOPA EN UN CAMIÓN", 520, 220, 46, SKY, K(t, w("o6", "sopa") - .5), "c")
@@ -407,7 +409,7 @@ def o(c, t, A): big(c, "YA ESTÁ FRENANDO", W / 2, 230, 140, RED, prog(t, w("t1"
 sc3("t1", "globo", lambda r: dict(spin=.10, lon=-70, luna=[2.7, 24, -.9, .07, 1], cam=[[0, [0, 3, 26], [0, 0, 0], 42], [12, [-2, 5, 40], [6, 0, 0], 42]]), o)
 def o(c, t, A): x, y, v = A("luna"); tag(c, "LA LUNA", x, y, K(t, w("t2", "Luna") - .1) if v else 0, YEL, -130, -130, 48); x, y, v = A("bulto"); tag(c, "BULTO DE AGUA", x, y, K(t, w("t2", "mareas") - .1), SKY, 60, 190, 44); big(c, "FRENO DE BICICLETA", W / 2, 210, 110, RED, prog(t, w("t2", "freno") - .2, w("t2", "freno") + .2)); nota(c, "marea exagerada para que se vea", K(t, w("t2", "mareas")))
 sc3("t2", "globo", lambda r: dict(spin=.12, lon=-70, luna=[2.7, 23, .15, .02, 0], marea=r(w("t2", "gravedad")), adel=.3, flecha=r(w("t2", "girar") - .5), cam=[[0, [4, 10, 40], [6, 0, 0], 42], [12, [4, 15, 34], [6, 0, 0], 42]]), o)
-def o(c, t, A): x, y, v = A("eclipse"); tag(c, "ECLIPSE", x, y, K(t, w("t3", "eclipses") - .2) if v else 0, YEL, -180, 20, 44); card(c, 1370, 600, 460, 180, "Babilonia", "HACE 2.700 AÑOS", YEL, K(t, w("t3", "2.700") - .4), None, 66)
+def o(c, t, A): chip(c, "MIRANDO EL CIELO", W / 2, 200, 54, YEL, K(t, w("t3", "gente") - .1) * OUT(t, w("t3", "Babilonia")), "c"); x, y, v = A("tabla"); tag(c, "TABLILLA DE BARRO", x + 60, y + 190, K(t, w("t3", "tablillas") - .1), SKY, 260, 60, 42); x, y, v = A("eclipse"); tag(c, "ECLIPSE", x, y, K(t, w("t3", "eclipses") - .2) if v else 0, YEL, -180, 20, 44); card(c, 1370, 600, 460, 180, "Babilonia", "HACE 2.700 AÑOS", YEL, K(t, w("t3", "2.700") - .4), None, 66)
 sc3("t3", "obj", lambda r: dict(shot="tablilla"), o)
 @sc2("t4")
 def dosrelojes(c, t):
@@ -420,7 +422,7 @@ def o(c, t, A): x, y, v = A("rayas"); tag(c, "1 RAYITA = 1 DÍA", x, y, K(t, w("
 sc3("t8", "obj", lambda r: dict(shot="coral"), o)
 @sc2("t6", "limon")
 def veinticinco(c, t):
-    T(c, "EL DÍA SE ALARGA", 130, 230, 70, INK, K(t, S("t6")), font=FT, shadow=False); big(c, "2 milisegundos por siglo", 560, 370, 88, YEL, K(t, w("t6", "dos") - .3)); x0, x1, y = 180, 1740, 640; f = ease(prog(t, w("t6", "25") - .4, w("t6", "200") + .4)); line(c, [(x0, y), (x1, y)], INK, 12); line(c, [(x0, y), (x0 + (x1 - x0) * f, y)], RED, 20); [line(c, [(x0 + i * (x1 - x0) / 10, y - 20), (x0 + i * (x1 - x0) / 10, y + 20)], INK, 6) for i in range(11)]
+    cx = 1640; tierra(c, cx, 330, 130, -70 - (t - S("t6")) * 40, OUT(t, w("t6", "organizándote") - .6)) if t < w("t6", "organizándote") - .2 else None; T(c, "EL DÍA SE ALARGA", 130, 230, 70, INK, K(t, S("t6")), font=FT, shadow=False); big(c, "2 milisegundos por siglo", 560, 370, 88, YEL, K(t, w("t6", "dos") - .3)); x0, x1, y = 180, 1740, 640; f = ease(prog(t, w("t6", "25") - .4, w("t6", "200") + .4)); line(c, [(x0, y), (x1, y)], INK, 12); line(c, [(x0, y), (x0 + (x1 - x0) * f, y)], RED, 20); [line(c, [(x0 + i * (x1 - x0) / 10, y - 20), (x0 + i * (x1 - x0) / 10, y + 20)], INK, 6) for i in range(11)]
     T(c, "HOY · 24 h", x0, y + 80, 48, INK, K(t, S("t6") + .5), font=FT, shadow=False); T(c, "25 h", x1, y + 80, 60, RED, K(t, w("t6", "25") - .2), anchor="r", font=FT, shadow=False); xx = x0 + (x1 - x0) * f; person(c, xx, y - 10, 200, SEA, t=t, al=.5 * math.sin(t * 8), ar=-.5 * math.sin(t * 8)); k = K(t, w("t6", "200") - .3); T(c, f"{int(200 * f)} MILLONES DE AÑOS", 960, y + 220, 130, INK, k, anchor="c", font=FT, shadow=False); chip(c, "AGENDAR", 1600, 300, 54, RED, K(t, w("t6", "organizándote") - .3), "c", WH)
 @sc2("t7", cut="circle")
 def segundo(c, t):
@@ -470,6 +472,10 @@ def gps(c, t):
     for i in range(-4, 9): line(c, [(x0 + i * 130 + ox, y0 - 50), (x0 + i * 130 + ox + 60, y0 + h_ + 50)], WH, 30); line(c, [(x0 - 400 + ox, y0 + i * 130 + oy), (x0 + w_ + 400 + ox, y0 + i * 130 + oy - 40)], WH, 30)
     c.save(); c.translate(x0 + w_ / 2 + 330 + ox, y0 + h_ / 2 - 100 + oy); c.scale(1.5, 1); disc(c, 0, 0, 130, SKY); c.restore(); hx, hy = x0 + w_ / 2 + ox, y0 + h_ / 2 + 30 + oy; rr(c, hx - 44, hy - 40, 88, 70, 6, RED, 1, INK, 6); poly(c, [(hx - 62, hy - 36), (hx, hy - 92), (hx + 62, hy - 36)], YEL, 1, INK, 6); c.restore()
     px, py = x0 + w_ / 2, y0 + h_ / 2 + 10 * math.sin(t * 3) * .4; disc(c, px, py, 46 + 60 * ((t * .9) % 1), SEA, .3 * (1 - (t * .9) % 1)); disc(c, px, py, 34, WH); disc(c, px, py, 25, SEA); c.restore()
+    q = K(t, S("s7") + 1.2) * OUT(t, t1 - .3)
+    if q > 0:
+        ex, ey = 1440, 600; tierra(c, ex, ey, 210 * q + .1, -70 - (t - S("s7")) * 26); T(c, "¿CUÁNTO GIRÓ LA TIERRA?", 1440, 250, 62, INK, K(t, w("s7", "giró") - .4) * OUT(t, t1 - .3), anchor="c", font=FT, shadow=False)
+        for i in range(4): g = t * .55 + i * PI2 / 4; sx, sy = ex + 380 * math.cos(g), ey + 150 * math.sin(g) - 40; c.save(); c.translate(sx, sy); c.scale(q, q); rr(c, -22, -22, 44, 44, 6, YEL, 1, INK, 5); [rr(c, s * 58 - 30, -13, 60, 26, 3, SEA, 1, INK, 4) for s in (-1, 1)]; c.restore(); u = (t * 1.2 + i * .25) % 1; (disc(c, sx + (760 - sx) * u, sy + (520 - sy) * u, 9, RED, q * math.sin(u * 3.14)) if i == int(t * .8) % 4 else None)
     T(c, "EN UN SOLO DÍA", 1080, 300, 66, INK, K(t, t1), font=FT, shadow=False); T(c, f"{num(1.8 * f, 1)} km", 1080, 500, 220, RED, K(t, t1), font=FT, shadow=False); T(c, "de error, si nadie lo corrige", 1085, 570, 44, INK, K(t, t1 + .5), shadow=False); T(c, "cuenta de GeoQuark", 1085, 620, 28, INK, K(t, t1 + .8), shadow=False); bubble(c, 1080, 680, "Ha llegado a su destino", K(t, w("s7", "llegado") - .2), CREAM, False, 54, 640); chip(c, "(ES UN LAGO)", 1330, 880, 44, SEA, K(t, w("s7", "lago") - .2), "c", WH)
 def o(c, t, A): chip(c, "SEMBRAR: AL AMANECER", 520, 220, 48, YEL, K(t, w("l10", "sembrar") - .2), "c"); chip(c, "COSECHAR: ANTES DEL MEDIODÍA", 1360, 220, 48, ORG, K(t, w("l10", "cosechar") - .2), "c"); big(c, "AGRICULTURA CONTRARRELOJ", W / 2, 400, 100, RED, prog(t, w("l10", "corriendo") - .5, w("l10", "corriendo") - .1))
 sc3("l10", "obj", lambda r: dict(shot="flores", v=.5, cam=[[0, [-6, 1.2, 5], [0, 1.6, -1], 50], [13, [5, 3.4, 6.5], [0, 1.6, -1], 48]]), o)
@@ -479,7 +485,7 @@ def chimbo(c, t):
     mon = lambda x, y, ang, hh, col: (c.save(), c.translate(x, y), c.rotate(ang), poly(c, [(-70, 12), (0, -hh), (70, 12)], col, 1, INK, 6), poly(c, [(-70 * .34, -hh * .66), (0, -hh), (70 * .34, -hh * .66), (6, -hh * .56), (-8, -hh * .72)], WH), c.restore())
     g = math.radians(-28); ex, ey = a * math.cos(math.pi - g * -1), 0; th = math.radians(152); px, py = a * math.cos(th), -b * math.sin(th); mon(a, 0, math.pi / 2, 105, ORG); mon(px, py, -math.pi / 2 + (math.pi - th) * 1.35, 138, VIO); t1 = w("p5", "centro") - .2; q = ease(prog(t, t1, t1 + .9)); ux, uy = px * 1.27, py * 1.36
     if q > 0: line(c, [(0, 0), (ux * q, uy * q)], VIO, 12, 1, [2, 20]); line(c, [(0, 0), ((a + 105) * q, 0)], YEL, 12, 1, [2, 20])
-    c.restore(); chip(c, "EVEREST", 430, 250, 52, VIO, K(t, w("p5", "Everest") - .2), "c", WH); chip(c, "CHIMBORAZO, ECUADOR", 1560, 400, 46, YEL, K(t, w("p5", "Chimborazo") - .2), "c"); big(c, "+2 km", 1600, 760, 150, YEL, prog(t, w("p5", "gana", 1) - .2, w("p5", "gana", 1) + .2), "desde el centro de la Tierra"); nota(c, "forma y alturas exageradas", K(t, S("p5") + 1))
+    c.restore(); chip(c, "DESDE EL MAR: GANA EL EVEREST", 1430, 190, 42, VIO, K(t, w("p5", "nivel") - .2) * OUT(t, w("p5", "Pero") - .1), "c", WH); chip(c, "DESDE EL CENTRO: OTRA HISTORIA", 1430, 190, 42, YEL, K(t, w("p5", "centro") - .3), "c"); chip(c, "EVEREST", 430, 250, 52, VIO, K(t, w("p5", "Everest") - .2), "c", WH); chip(c, "CHIMBORAZO, ECUADOR", 1560, 400, 46, YEL, K(t, w("p5", "Chimborazo") - .2), "c"); big(c, "+2 km", 1600, 760, 150, YEL, prog(t, w("p5", "gana", 1) - .2, w("p5", "gana", 1) + .2), "desde el centro de la Tierra"); nota(c, "forma y alturas exageradas", K(t, S("p5") + 1))
 def o(c, t, A): cnt(c, t, 430, 360, 170, 40, w("m7", "40") - .6, 1, SKY, pre="−", suf=" cm", lab="por día, en el ecuador (promedio)"); stamp(c, "HOTEL CON VISTA AL BARRO", 1250, 260, prog(t, w("m7", "barro") - .4, w("m7", "barro") - .1), RED, 86, -.04)
 sc3("m7", "mar", lambda r: dict(shot="retira", ido=.5, idoD=r(E("m7")), cam=[[0, [6, 7, 30], [-2, 1, 0], 50], [14, [-2, 5, 25], [8, 0, -2], 50]]), o)
 def o(c, t, A): pinlab([("golfo", "GOLFO DE MÉXICO = LAGO", w("a7", "encerrado") - .2, SKY, 150, -120), ("baja", "BAJA CALIFORNIA", w("a7", "Baja") - .1, YEL, -120, 130)])(c, t, A); big(c, "MÉXICO CRECE", W / 2, 220, 110, YEL, prog(t, w("a7", "Crece") - .1, w("a7", "Crece") + .3) * OUT(t, w("a7", "encerrado") - .3))
