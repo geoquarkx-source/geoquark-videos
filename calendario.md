@@ -15,6 +15,7 @@
 | 2026-12-15 | largo | The Line: qué pasó con la ciudad espejo de 170 km en el desierto (20:24) | — | — | ✅ subido (9MdP29IM_6o), programado 15/12 18:00 ARG |
 | 2026-12-18 | largo | Cómo sería mudarse a Marte (y por qué todavía no podés) (20:13) — produccion/2026-12-16-marte/youtube.json · videos/2026-12-18-marte.mp4 | — | — | ✅ subido (FOlsdzdL0Ek), programado 18/12 18:00 ARG |
 | 2026-12-19 | largo | Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo? (20:03) — produccion/2026-12-18-ormuz/youtube.json · videos/2026-12-19-ormuz.mp4 | — | — | ✅ subido (sdCI4tgLyw4), programado 19/12 18:00 ARG |
+| 2026-12-20 | largo | Si la Tierra dejara de girar, minuto a minuto — produccion/2026-12-19-tierra-frena | — | — | 🎬 EN PRODUCCIÓN desde 19/12 10:20 ARG |
 
 ## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
 1. Bukele en Haití (`videos/2026-12-13-bukele.mp4`) — el más actual, primero.
