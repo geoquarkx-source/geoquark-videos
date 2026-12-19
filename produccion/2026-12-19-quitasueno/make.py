@@ -63,11 +63,11 @@ def slab(ctx, t, a, l1, l2, s1=84, s2=116, c1=SAND, c2=YEL, b=None, h=306, still
     gq.rrect(ctx, x0 - 4, top - 14, w + 52, 24, 12); ctx.set_source_rgba(*YEL, 1); ctx.fill(); ctx.restore()
 def tag(ctx, s, x, y, size, fill, fg=DK):
     """etiqueta = pececito"""
-    ctx.select_font_face(gq.FONT); ctx.set_font_size(size); tw = min(880, ctx.text_extents(s)[4] + size * 1.3); h = size * 1.62; e = h * .55
+    ctx.select_font_face(gq.FONT); ctx.set_font_size(size); tw = min(880, ctx.text_extents(s)[4] + size * 1.75); h = size * 1.62; e = h * .55
     x = min(max(x, tw / 2 + 40 + e), W - 40 - tw / 2); x0, y0 = x - tw / 2, y - h / 2
     for d, c, al, g_ in ((12, (0, .02, .12), .42, 8), (0, WHITE, 1, 8), (0, fill, 1, 0)):
         gq.rrect(ctx, x0 - g_, y0 - g_ + d, tw + 2 * g_, h + 2 * g_, h / 2 + g_); ctx.set_source_rgba(*c, al); ctx.fill(); poly(ctx, [(x0 + h * .30, y + d), (x0 - e - g_ * .7, y0 + 4 - g_ * .8 + d), (x0 - e * .55 - g_ * .5, y + d), (x0 - e - g_ * .7, y0 + h - 4 + g_ * .8 + d)]); ctx.fill()
-    ctx.new_path(); ctx.arc(x0 + tw - h * .30, y - h * .14, h * .085, 0, 6.2832); ctx.set_source_rgba(*DK, 1); ctx.fill(); st(ctx, s, x - size * .1, y + size * 0.36, size, fg, maxw=tw - size * 1.1)
+    ctx.new_path(); ctx.arc(x0 + tw - h * .30, y - h * .14, h * .16, 0, 6.2832); ctx.set_source_rgba(1, 1, 1, 1); ctx.fill_preserve(); ctx.set_source_rgba(*DK, 1); ctx.set_line_width(3); ctx.stroke(); ctx.arc(x0 + tw - h * .27, y - h * .14, h * .08, 0, 6.2832); ctx.fill(); st(ctx, s, x - size * .24, y + size * 0.36, size, fg, maxw=tw - size * 1.1)
 def poptag(ctx, t, a, s, x, y, size, fill, fg=DK, b=1e9):
     if a < t < b: scaled(ctx, x, y, bounce(t, a), lambda: tag(ctx, s, x, y, size, fill, fg))
 def src(ctx, s, k):
@@ -119,7 +119,7 @@ def over1(ctx, t):
     elif t < ROD - .05: slab(ctx, t, COL - .05, "Y ES", "COLOMBIANA...", 88, 140)
     else: slab(ctx, t, ROD - .05, "¡LA RODEA EL MAR", "DE NICARAGUA!", 92, 142, c2=CEL)
     if ROD + .75 < t < S[2] - .3:
-        x, y = at("qs", t); poptag(ctx, t, ROD + .75, "Quitasueño", x - 30, y - 105, 44, YEL); x, y = at("sa", t); poptag(ctx, t, ROD + .95, "San Andrés", x + 60, y + 100, 44, YEL)
+        x, y = at("qs", t); poptag(ctx, t, ROD + .75, "Quitasueño", x - 30, y - 105, 44, YEL); x, y = at("sa", t); poptag(ctx, t, ROD + .95, "San Andrés", x + 60, y + 100, 44, YEL); x, y = at("ni", t); poptag(ctx, t, ROD + 1.1, "Nicaragua", x, 960, 42, CEL)
     src(ctx, "Zona de Nicaragua según el fallo de 2012 (económica exclusiva). Mapa esquemático", popk(t, ROD))
 def over2(ctx, t):
     a = S[2]
@@ -134,15 +134,15 @@ def over3(ctx, t):
     a = S[3]
     if t < ISL - .05: slab(ctx, t, a + .02, "2012:", "LA CORTE DE LA HAYA", 110, 108)
     elif t < YMA - .05: slab(ctx, t, ISL - .05, "LAS ISLAS,", "PARA COLOMBIA", 92, 136)
-    elif t < SET - .05: slab(ctx, t, YMA - .05, "¿Y EL", "MAR?", 92, 176, c2=CEL)
+    elif t < SET - .05: slab(ctx, t, YMA - .05, "¿Y EL", "MAR?", 92, 150, c2=CEL)
     elif t < PAN - .1: slab(ctx, t, SET - .05, "PARA NICARAGUA, UNOS", cnt(t, SET + .1, SET + 1.5, 0, 75000, -2) + " KM²", 84, 150, c2=CEL)
     else: slab(ctx, t, PAN - .1, "¡CASI UN", "PANAMÁ ENTERO!", 92, 138, c2=YEL)
-    poptag(ctx, t, PAN + .8, "misma escala", 540, 1335, 54, SAND)
+    poptag(ctx, t, SET + .5, "zona económica", 540, 1335, 50, CEL, b=PAN - .3); poptag(ctx, t, PAN + .8, "misma escala", 540, 1335, 54, SAND)
     src(ctx, "Soberanía y frontera marítima: fallo del 19/11/2012 (CIJ)" if t < SET - .05 else "≈75.000 km² (EFE) · Panamá: ≈75.300 km² · Zona esquemática", popk(t, a + .3))
 def over4(ctx, t):
     a = S[4]
-    if t < PTS - .1: slab(ctx, t, a + .02, "AHORA, COLOMBIA", "MARCÓ...", 92, 150)
-    elif t < PRE - .05: slab(ctx, t, PTS - .1, "PUNTOS EN EL MAPA", cnt(t, PTS, PTS + 1.2, 0, 174), 84, 180)
+    if t < PTS - .1: slab(ctx, t, a + .02, "AHORA, COLOMBIA", "MARCÓ...", 92, 134)
+    elif t < PRE - .05: slab(ctx, t, PTS - .1, "PUNTOS EN EL MAPA", cnt(t, PTS, PTS + 1.2, 0, 174), 84, 150)
     elif t < CON - .05: slab(ctx, t, PRE - .05, "SU PRESIDENTE ASEGURA:", "+" + cnt(t, V22 - .4, V22 + .9, 0, 22000, -2) + " KM²" if t > V22 - .4 else "“RECUPERADOS”", 84, 150 if t > V22 - .4 else 124)
     elif t < FAL - .05: slab(ctx, t, CON - .05, "NICARAGUA", "CONTESTA:", 92, 146, c2=CEL)
     else: slab(ctx, t, FAL - .05, "¡LOS FALLOS", "SE CUMPLEN!", 92, 146, c2=CEL)
@@ -150,7 +150,7 @@ def over4(ctx, t):
     src(ctx, "Decreto 1852 del 1/12/2026: dice que no es una delimitación entre países" if t < PRE else "Dicho por De la Espriella el 14/12/2026 (EFE)" if t < CON - .05 else "Comunicado de Nicaragua, 15/12/2026, sobre los fallos de 2012 y 2022", popk(t, a + .3))
 def over5(ctx, t):
     a = S[5]
-    if t < ALT - .05: slab(ctx, t, a + .02, "¿Y LO MÁS", "LOCO?", 92, 168)
+    if t < ALT - .05: slab(ctx, t, a + .02, "¿Y LO MÁS", "LOCO?", 92, 150)
     elif t < SUB - .05: slab(ctx, t, ALT - .05, "CON MAREA ALTA ASOMA", "ALREDEDOR DE 1 M", 84, 122)
     elif t < VAL - .05: slab(ctx, t, SUB - .05, "SI EL MAR", "SUBE...", 92, 160, c2=CEL)
     else: slab(ctx, t, VAL - .05, "¿SIGUE", "VALIENDO?", 92, 156)
