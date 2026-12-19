@@ -112,3 +112,11 @@ Arreglá los 3 puntos más flojos y volvé a revisar. Solo se publica con todo e
 - YouTube: 500 suscriptores + 3.000 h de reproducción (o 3 M de vistas de Shorts en 90 días) para el primer nivel; 1.000 + 4.000 h (o 10 M) para el completo. Los videos largos suman horas: priorizar su calidad.
 - Facebook: monetización por invitación; las estrellas se habilitan con 500 seguidores.
 - Instagram: no paga por vistas; crecer para acuerdos con marcas.
+
+## Crecer en seguidores (pedido de Baltasar, 19/12)
+Los reels tienen +1.000 vistas pero casi nadie sigue la cuenta (Instagram: 3 seguidores). Desde ahora:
+- **Pedido de follow fuerte y con motivo** al final de cada reel, dicho y en pantalla (botón "Seguir" animado, grande, 2 s): "Seguí a GeoCuark que mañana sale la parte 2" / "Seguime que todos los días explico un conflicto nuevo". Variarlo.
+- **Series "Parte 1 / Parte 2"**: más o menos 1 de cada 3 reels es parte de una serie. Si un tema da para más (los que superan 1.000 vistas: Malvinas, Amazonas/fronteras, Chile-Argentina, China tecnología), el reel termina con una intriga abierta y "parte 2 mañana". En pantalla arriba: "PARTE 1" / "PARTE 2". La parte 2 sale al día siguiente en la misma franja y empieza con un recap de 3 s. Anotar en calendario.md la serie y qué parte falta, para que la corrida siguiente la haga.
+- Series fijas que se pueden repetir: "Fronteras raras de Latinoamérica", "China ya tiene…", "¿Qué pasaría si…?".
+- El texto del post también pide seguir: "Seguí la cuenta para la parte 2 👉".
+- **Facebook**: Meta no deja responder comentarios por Windsor (falta el permiso pages_manage_engagement). No intentarlo: los responde Baltasar a mano.
