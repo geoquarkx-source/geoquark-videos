@@ -280,3 +280,14 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Fuente en pantalla según lo que se ve: "falta confirmar" aparecía sobre Plutón; separar las fuentes cuando cambia el objeto.
 - Encuadre: hizo falta un segundo render completo (5 min) porque asteroides y canchas quedaban detrás del cartel. La próxima, dibujar en prev.py la zona del cartel (y 165–511) y la de subtítulos (desde 1418).
 - Pendiente: subtítulos que mezclan el final de una oración con el principio de la siguiente ("CHICO. Y PARA VER UNA"); cortar siempre en el punto.
+
+## 2026-12-19 — reel Esequibo, parte 1 (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.602; Danstar 1.414; Bolivia 1.215; San Ramón 1.177; Sea Lion 1.158; sol artificial 1.158; vaca de mar 1.137; Vera Rubin 158 en 12 h (espacio, sin conflicto: lo más bajo de la semana junto con Riemann 119 y Guantánamo 73). → Se confirma: disputa territorial sudamericana + objeto concreto + animal en el cuadro 0. Primera SERIE con "PARTE 1" y primer botón SEGUIR animado: comparar seguidores antes (3) y después.
+- Intriga con un OBJETO (sobre lacrado) que abre, vuelve a mitad del video y se abre: da motivo para quedarse. Reusar en la parte 2.
+- Dos posturas con una balanza que se inclina a cada lado y termina pareja: neutral y clara, reusable.
+- Porcentajes: torta de 10 porciones con banderitas.
+- Comparar superficies: los dos países a la misma escala en el mismo mapa.
+- Carpincho cartero reusable: capy() en esequibo.js (existe en Venezuela y en Guyana).
+- Subtítulos: auto_caps(..., minc=3) corta siempre en el punto; con size=56 entran 24 letras en un renglón.
+- Un solo render 3D completo (6,5 min) gracias a tres hojas de prev.py. Los procesos largos, con setsid nohup y sin sleep largo en el mismo comando (se cortan a los 2 min).
+- Pendiente: 52 s; la parte 2, 7 frases y ≤115 palabras.

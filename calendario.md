@@ -92,7 +92,15 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-19
-- 10:20 ARG — 🟡 EN PRODUCCIÓN: Esequibo, PARTE 1 (serie "Esequibo": la carta secreta y el laudo de 1899; la PARTE 2 sale el 20/12: petróleo, Corte de La Haya y EE.UU.).
+- Reels publicados hoy: 1/5 (Esequibo parte 1).
+- 📌 SERIE PENDIENTE: "Esequibo" — falta la **PARTE 2, para el 20/12 a las 9:41** (petróleo, Corte de La Haya y EE.UU.; NO hacerla hoy). Recap de 3 s con el sobre. Datos base en fuentes/esequibo-parte1.md (verificar y actualizar). Reusar tools/3d/models/esequibo.js (carpincho cartero, mapa, balanza, plataforma).
+- 10:12 ARG — ✅ PUBLICADO reel "Esequibo, PARTE 1: el sobre secreto" (serie; geopolítica latinoamericana de actualidad: ≈160.000 km², dos tercios de Guyana, casi un Uruguay; laudo de París de 1899 con 2 británicos, 2 estadounidenses y 1 ruso; ≈90 % para Londres y sin motivos; memorándum de Mallet-Prevost publicado en 1949, después de su muerte; posturas de Venezuela y Guyana; fallo de la CIJ esperado a comienzos de 2027). 52,1 s.
+  - IG media 18226135348357165 · FB reel 4508681209381372 (post 1528206300373932_122098405581591108) · archivo videos/2026-12-19-esequibo-parte1.mp4
+  - Paleta "correo aéreo" (turquesa, crema, kraft, rojo lacre, azul tinta, mostaza). Apertura: CARPINCHO CARTERO sobre la pieza del Esequibo que se despega + contador 0→160.000 km². Transición: SOBRE de cuatro solapas con sello de lacre; dentro de la frase, banda diagonal de correo aéreo. Carteles = sobre con franjas que avanzan; etiquetas = estampillas. Subtítulos abajo con recuadro mostaza. "PARTE 1" fija arriba. Botón SEGUIR con dedo que lo toca.
+  - 3D nuevo: tools/3d/models/esequibo.js (mapa con pieza y cinchada, reloj de arena, tribunal de París, torta de 10 porciones, pergamino, caja fuerte con almanaque, sobre que se abre, balanza, corte del mar con plataforma) + _esequibo.js. Sin tramos 2D.
+  - Música: base synthwave, seed 301 (synthwave→electro→synthwave→trap). Voz 1.04. Audio mean -16,6 dB / max -0,6 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9, cierre 9 (produccion/2026-12-19-esequibo1/critica.md).
+  - YouTube Short (lo sube Baltasar): título "El sobre secreto detrás de la pelea por el Esequibo ✉️" · descripción en videos/shorts/index.json · copia: videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.mp4
 
 ## 2026-12-18
 ### Largo para el 19/12 — "Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo?" (✅ SUBIDO: sdCI4tgLyw4, programado 19/12 18:00 ARG; terminado 18/12 13:35)
