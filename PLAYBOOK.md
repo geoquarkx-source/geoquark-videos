@@ -120,3 +120,6 @@ Los reels tienen +1.000 vistas pero casi nadie sigue la cuenta (Instagram: 3 seg
 - Series fijas que se pueden repetir: "Fronteras raras de Latinoamérica", "China ya tiene…", "¿Qué pasaría si…?".
 - El texto del post también pide seguir: "Seguí la cuenta para la parte 2 👉".
 - **Facebook**: Meta no deja responder comentarios por Windsor (falta el permiso pages_manage_engagement). No intentarlo: los responde Baltasar a mano.
+
+## Efectos de sonido variados (pedido de Baltasar, 19/12)
+El "shh" (whoosh) igual en cada frase cansa. gq.mix_audio ahora elige solo efectos distintos (swish, click, tick, pop, blip, sparkle, slide, thump, glitch, chime, tape) en ~1 de cada 2 frases, sin repetir el anterior, y uno fuerte (boom, impact, riser corto, sweep_down, gong) en cada inicio de capítulo (pasá chapter_starts en los largos). En sfx manuales no repitas el mismo tipo dos veces seguidas; elegí el efecto según lo que pasa en pantalla (tick para contadores, thump para algo que cae, sparkle para un dato lindo, glitch para algo que falla).

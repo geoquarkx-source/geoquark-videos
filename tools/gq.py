@@ -527,7 +527,18 @@ def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious"
         if n > 0: fx[s0:s0 + n] += x[:n]
     sfx = list(sfx)
     if auto_sfx:
-        sfx += [("whoosh", st0 - 0.25, 0.16 + 0.04 * (i % 3)) for i, st0 in enumerate(tl.starts[1:], 1)]
+        # efectos VARIADOS (pedido de Baltasar 19/12: nada de "shh" igual en cada frase):
+        # ~1 de cada 2 frases lleva efecto, elegido al azar sin repetir el anterior; los capítulos llevan uno fuerte.
+        soft = ["whoosh", "swish", "click", "tick", "pop", "blip", "sparkle", "slide", "thump", "glitch", "chime", "tape"]
+        strong = ["boom", "impact", "riser_short", "sweep_down", "gong"]
+        chs = set(round(c, 1) for c in (chapter_starts or []))
+        last = None
+        for i, st0 in enumerate(tl.starts[1:], 1):
+            if round(st0, 1) in chs or any(abs(st0 - c) < 0.4 for c in (chapter_starts or [])):
+                k = str(rng.choice([x for x in strong if x != last])); sfx.append((k, st0 - 0.3, 0.22)); last = k; continue
+            if rng.random() < 0.5: continue
+            k = str(rng.choice([x for x in soft if x != last])); last = k
+            sfx.append((k, st0 - (0.25 if k in ("whoosh", "swish", "slide", "tape") else 0.02), 0.10 + 0.08 * rng.random()))
         sfx += [("riser", tl.starts[-1] - 1.6, 0.18)]
     for kind, at, amp in sfx:
         if kind == "riser":
@@ -549,6 +560,56 @@ def mix_audio(tl, voicedir, out, sfx=(), music_level=0.9, seed=1, mood="curious"
         elif kind == "ding":
             n = int(1.2 * SR); tp = np.arange(n) / SR
             add(at, amp * np.exp(-tp * 4) * (np.sin(2 * np.pi * 1318 * tp) + 0.5 * np.sin(2 * np.pi * 1976 * tp)))
+        elif kind == "swish":  # barrido corto y agudo, de arriba hacia abajo
+            n = int(0.35 * SR); tp = np.arange(n) / SR; nz = rng.standard_normal(n); o = np.zeros(n)
+            for i, fc in enumerate(np.linspace(5000, 1200, 5)):
+                bb, aa = butter(2, [fc * .8 / (SR / 2), min(.99, fc * 1.2 / (SR / 2))], btype="band")
+                o += lfilter(bb, aa, nz) * np.exp(-((tp / 0.35 - i / 5) ** 2) / 0.015)
+            add(at, o * amp / np.abs(o).max())
+        elif kind == "slide":  # deslizamiento grave, como un objeto que entra
+            n = int(0.6 * SR); tp = np.arange(n) / SR; bb, aa = butter(2, [150 / (SR / 2), 900 / (SR / 2)], btype="band")
+            o = lfilter(bb, aa, rng.standard_normal(n)) * np.sin(np.pi * tp / tp[-1]) ** 2
+            o += 0.3 * np.sin(2 * np.pi * (120 + 200 * tp / tp[-1]) * tp) * np.sin(np.pi * tp / tp[-1])
+            add(at, o * amp / np.abs(o).max())
+        elif kind == "click":
+            n = int(0.05 * SR); tp = np.arange(n) / SR
+            add(at, amp * 0.8 * np.exp(-tp * 120) * (np.sin(2 * np.pi * 2400 * tp) + 0.5 * rng.standard_normal(n)))
+        elif kind == "tick":  # dos tics de reloj
+            for j in (0, 0.12):
+                n = int(0.04 * SR); tp = np.arange(n) / SR; add(at + j, amp * 0.7 * np.exp(-tp * 150) * np.sin(2 * np.pi * 3200 * tp))
+        elif kind == "blip":  # bip digital que sube
+            n = int(0.18 * SR); tp = np.arange(n) / SR
+            add(at, amp * 0.6 * np.exp(-tp * 14) * np.sign(np.sin(2 * np.pi * (600 + 2500 * tp) * tp)) * 0.5)
+        elif kind == "sparkle":  # brillitos (notas agudas rápidas)
+            for j, f in enumerate(rng.choice([1568, 1760, 2093, 2349, 2637], 4)):
+                n = int(0.4 * SR); tp = np.arange(n) / SR; add(at + j * 0.05, amp * 0.5 * np.exp(-tp * 9) * np.sin(2 * np.pi * f * tp))
+        elif kind == "thump":  # golpe suave grave
+            n = int(0.4 * SR); tp = np.arange(n) / SR
+            add(at, amp * 1.2 * np.sin(2 * np.pi * (70 + 90 * np.exp(-tp * 25)) * tp) * np.exp(-tp * 12))
+        elif kind == "glitch":  # pedacitos de ruido cortados
+            for j in range(5):
+                n = int((0.015 + 0.02 * rng.random()) * SR); tp = np.arange(n) / SR
+                add(at + j * 0.035, amp * 0.5 * np.sign(np.sin(2 * np.pi * rng.uniform(300, 3000) * tp)))
+        elif kind == "chime":  # campanita de dos notas
+            for j, f in enumerate((1046, 1568)):
+                n = int(0.9 * SR); tp = np.arange(n) / SR; add(at + j * 0.09, amp * 0.6 * np.exp(-tp * 5) * (np.sin(2 * np.pi * f * tp) + 0.3 * np.sin(2 * np.pi * 2 * f * tp)))
+        elif kind == "tape":  # cinta que frena
+            n = int(0.45 * SR); tp = np.arange(n) / SR; ph = np.cumsum(500 * (1 - tp / tp[-1]) ** 2) / SR
+            add(at, amp * 0.5 * np.sin(2 * np.pi * ph) * (1 - tp / tp[-1]))
+        elif kind == "impact":  # golpe cinematográfico (grave + crack)
+            n = int(1.8 * SR); tp = np.arange(n) / SR
+            x = np.sin(2 * np.pi * (35 + 80 * np.exp(-tp * 10)) * tp) * np.exp(-tp * 2.5)
+            bb, aa = butter(2, 1500 / (SR / 2), btype="high"); cr = lfilter(bb, aa, rng.standard_normal(n)) * np.exp(-tp * 30) * 0.5
+            add(at, amp * (x + cr))
+        elif kind == "riser_short":
+            n = int(0.8 * SR); tp = np.arange(n) / SR; r = (tp / tp[-1]) ** 2
+            add(at - 0.5, amp * 0.6 * r * np.sin(2 * np.pi * (300 + 1200 * r) * tp))
+        elif kind == "sweep_down":  # barrido grave que baja
+            n = int(1.0 * SR); tp = np.arange(n) / SR; ph = np.cumsum(900 * np.exp(-tp * 3) + 60) / SR
+            add(at, amp * 0.6 * np.sin(2 * np.pi * ph) * np.exp(-tp * 2.5))
+        elif kind == "gong":
+            n = int(2.0 * SR); tp = np.arange(n) / SR
+            add(at, amp * 0.5 * np.exp(-tp * 1.8) * sum(np.sin(2 * np.pi * f * tp) / (k + 1) for k, f in enumerate((180, 271, 393, 517))))
         elif kind == "pop":
             n = int(0.15 * SR); tp = np.arange(n) / SR
             add(at, amp * np.exp(-tp * 40) * np.sin(2 * np.pi * (900 - 2000 * tp) * tp))
