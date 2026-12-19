@@ -9,3 +9,4 @@ produccion/*/list.txt
 produccion/*/sheet.jpg
 tools/cache/
 .claude/
+jobs.json*
