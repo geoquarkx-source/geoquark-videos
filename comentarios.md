@@ -5,12 +5,19 @@ Formato: plataforma | id | usuario | fecha | respuesta corta
 ## Instagram
 instagram | 18134793202928506 | max117reach | 2026-12-17 | ("No" en Danstar Argentina-Chile) "gracias por opinar! 🙌 Chile piensa igual que vos por los tratados, y Argentina dice que sí hace falta… re dividido el tema 👀"
 instagram | 18113300594574014 | hector.lapinski | 2026-12-17 | (ironía Chile–Margaret en Danstar) "jajaja picante 😂 esa parte de la historia da para un video entero eh 👀 gracias por pasar!"
+instagram | 18191571397421066 | cebichecarlosbedoya | 2026-12-18 | (isla Santa Rosa, canal más profundo) "justo eso es la clave: el tratado de 1922…"
+instagram | 18133744345880149 | pluuggstar | 2026-12-18 | (Bolivia, lo ganado en la guerra) "gracias por pasar y opinar! Chile dice… y Bolivia que no renuncia al mar…"
 
 ## YouTube
 youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edit😂" en Si la Luna desapareciera) "jajaj 😂 gracias por pasar! ❤️"
 
 ## Facebook (Windsor no permite responder: anotar para el informe)
-(ninguno todavía)
+Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Baltasar diga si se usa. Pendientes sin responder:
+- 122096948979591108_1946842640061441 | 2026-12-18 | Sea Lion: opina que el resto de Sudamérica apoya a Argentina solo por ser vecinos
+- 122096948979591108_1333940955543067 | 2026-12-18 | Sea Lion: "el petróleo está en la plataforma argentina"
+- 122097127551591108_1197126379635609 | 2026-12-18 | Guantánamo: primero la libertad del pueblo cubano
+- 122097127551591108_4542372512692596 | 2026-12-18 | Guantánamo: "que se larguen"
+- 122097127551591108_1185831947362660 | 2026-12-18 | Guantánamo: "No"
 
 ## Registro de corridas
 - 2026-12-13 17:41 ARG: IG (últimos 7 días, caché de ~1,8 h), YouTube y Facebook sin comentarios. Nada para responder.
@@ -34,3 +41,4 @@ youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edi
 - 2026-12-18 12:45 ARG: IG (caché ~15 h) y YouTube sin comentarios nuevos en los últimos 7 días. Respondidos hoy: 0.
 - 2026-12-18 15:41 ARG: corrida sin turno de comentarios (solo 12:41 y 21:41, pedido de Baltasar del 17/12). Respondidos hoy: 0.
 - 2026-12-18 18:45 ARG: IG (caché ~21 h) y YouTube sin comentarios nuevos en los últimos 7 días. Respondidos hoy: 0.
+- 2026-12-18 21:50 ARG: respondidos 2 en IG (no había más). YouTube sin comentarios nuevos. Facebook: 5 anotados. Respondidos hoy: 2. Truco: pedir comment_* junto con media_id y date_from/date_to evita la copia vieja (caché de 12 h) y trae los comentarios nuevos.

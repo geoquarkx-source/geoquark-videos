@@ -100,8 +100,14 @@
 - Voz con pronunciación LATINA (c/z como s; GQ_LANG=es-419): primera vez. Baltasar tiene que decidir si va en todos los videos.
 - Calidad (vuelta 2): todo en 8 o más (critica.md).
 
-- 🔴 EN PRODUCCIÓN (21:47 ARG): Observatorio Vera Rubin (Chile), la cámara digital más grande del mundo — ciencia/tecnología de actualidad.
-- Reels publicados hoy: 4/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa, Falla San Ramón, Bolivia sin mar).
+- Reels publicados hoy: 5/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa, Falla San Ramón, Bolivia sin mar, Vera Rubin).
+- 22:10 ARG — ✅ PUBLICADO reel "Esta cámara ve una pelota de golf a 24 km" (ciencia/tecnología de actualidad latinoamericana: Observatorio Vera Rubin, inaugurado el 11/12/2026 en Cerro Pachón; 3 t, 3.200 MP, 400 televisores por foto, una foto cada 40 s, hasta 7 millones de avisos por noche; casi 50.000 asteroides nuevos; 2025 MN45, 710 m y una vuelta cada 1,88 min; candidato a planeta enano 2026 ED138). 43,1 s.
+  - IG media 17988226997898503 · FB reel 2382336809274907 (post 1528206300373932_122097999735591108) · archivo videos/2026-12-18-rubin.mp4
+  - Paleta "cuarto oscuro" (vino, rojo de luz de seguridad, ámbar, menta, papel fotográfico). Apertura: VIZCACHA GOLFISTA + vuelo de cámara de 24 km hacia atrás hasta el telescopio. Transición: DIAFRAGMA de ocho láminas; dentro de la frase, la PELÍCULA AVANZA un cuadro. Tarjetas = cuadro de película que entra corriendo; etiquetas = rollo de fotos. Subtítulos abajo con recuadro ámbar.
+  - 3D nuevo: tools/3d/models/rubin.js (cumbre con observatorio, Tierra con foco, balanza, pared de 400 teles, cuarto oscuro, sistema solar con 50.000 puntos, asteroide con canchas, Plutón y candidato) + _tierra.js (continentes). Sin tramos 2D.
+  - Música: base electro, seed 291 (electro→synthwave→electro→trap). Voz 1.04. Audio mean -16,0 dB / max -0,5 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9 (produccion/2026-12-18-rubin/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Esta cámara en Chile ve una pelota de golf a 24 km 😳" · descripción en videos/shorts/index.json · copia: videos/shorts/Esta cámara en Chile ve una pelota de golf a 24 km.mp4
 - 19:18 ARG — ✅ PUBLICADO reel "6.000 marinos y 0 km de mar: la Armada de Bolivia" (geopolítica latinoamericana de actualidad: 200 años el 19/11/2026, ≈6.000 efectivos, lago Titicaca a 3.800 m; ≈400 km de costa perdidos en la guerra con Chile que empezó en 1879; 73 % de la carga de Arica es boliviana; playa Bolivia Mar cedida por Perú hasta 2091, sin soberanía y abandonada; Bolivia y Chile buscan volver a tener embajadores, sin ellos desde 1978; las dos posturas). 47,9 s.
   - IG media 17883309489565244 · FB reel 4489340924658983 (post 1528206300373932_122097913629591108) · archivo videos/2026-12-18-bolivia.mp4
   - Paleta "aguayo" (magenta, turquesa, amarillo, naranja, violeta, crema; cielo de altiplano). Apertura: BARCO EN SECO con llama capitana y marinos que marchan + contador 0→6.000. Transición: FRANJAS DE AGUAYO que se entretejen desde los dos lados. Tarjetas = tira tejida con flecos que se desenrolla; etiquetas = banderín con puntada. Subtítulos abajo con recuadro turquesa.

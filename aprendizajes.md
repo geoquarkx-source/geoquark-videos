@@ -268,3 +268,15 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Personajes reusables en bolivia.js: beast(par, s, 'llama' | 'huemul'), ship(), crowd() (marinos que marchan, instanciados).
 - Guion: 7 frases y 47,9 s (antes 52 s). Primera vuelta de 3D ya casi final gracias a dos hojas de prev.py. Probar las tarjetas encima de prev.py hubiera evitado el segundo render.
 - Si la sesión se corta, par3d.py retoma desde los bloques ya hechos; correrlo siempre con nohup.
+
+## 2026-12-18 — reel Vera Rubin (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG): Amazonas 1.260 de alcance / 23,6 s / 30 likes; San Ramón 814 / 20,6 s / 29 likes (ciencia + Sudamérica también funciona); Vaca de mar 1.041 / 16,6 s; Bolivia 321 / 15,9 s en 3 h y media. → Tocaba ciencia: noticia de la semana + Sudamérica + objeto concreto + animal en el cuadro 0.
+- Duración 43,1 s y ~115 palabras: el más corto de la serie 3D (Bolivia, 47,9 s). Medir si sube el tiempo medio relativo.
+- Gancho: en vez de mostrar el telescopio, se muestra lo que VE (una pelota) y la cámara vuela 24 km hacia atrás con contador.
+- Personaje real del lugar (en Cerro Pachón viven vizcachas) que aparece en casi todas las escenas con una acción distinta: da continuidad y humor. Reusable: visc() en rubin.js.
+- Números hechos visibles de verdad: 400 pantallas reales y 50.000 puntos reales, no "muchos".
+- Cortes dentro de la frase: advance() en make.py (la película sube un cuadro). Más variado que el corte seco, sin costo de 3D.
+- _tierra.js: continentes para cualquier globo 3D.
+- Fuente en pantalla según lo que se ve: "falta confirmar" aparecía sobre Plutón; separar las fuentes cuando cambia el objeto.
+- Encuadre: hizo falta un segundo render completo (5 min) porque asteroides y canchas quedaban detrás del cartel. La próxima, dibujar en prev.py la zona del cartel (y 165–511) y la de subtítulos (desde 1418).
+- Pendiente: subtítulos que mezclan el final de una oración con el principio de la siguiente ("CHICO. Y PARA VER UNA"); cortar siempre en el punto.
