@@ -100,6 +100,7 @@
 - Voz con pronunciación LATINA (c/z como s; GQ_LANG=es-419): primera vez. Baltasar tiene que decidir si va en todos los videos.
 - Calidad (vuelta 2): todo en 8 o más (critica.md).
 
+- 🔴 EN PRODUCCIÓN (21:47 ARG): Observatorio Vera Rubin (Chile), la cámara digital más grande del mundo — ciencia/tecnología de actualidad.
 - Reels publicados hoy: 4/10 (Vaca de mar / Hainiu III, Amazonas / isla Santa Rosa, Falla San Ramón, Bolivia sin mar).
 - 19:18 ARG — ✅ PUBLICADO reel "6.000 marinos y 0 km de mar: la Armada de Bolivia" (geopolítica latinoamericana de actualidad: 200 años el 19/11/2026, ≈6.000 efectivos, lago Titicaca a 3.800 m; ≈400 km de costa perdidos en la guerra con Chile que empezó en 1879; 73 % de la carga de Arica es boliviana; playa Bolivia Mar cedida por Perú hasta 2091, sin soberanía y abandonada; Bolivia y Chile buscan volver a tener embajadores, sin ellos desde 1978; las dos posturas). 47,9 s.
   - IG media 17883309489565244 · FB reel 4489340924658983 (post 1528206300373932_122097913629591108) · archivo videos/2026-12-18-bolivia.mp4
