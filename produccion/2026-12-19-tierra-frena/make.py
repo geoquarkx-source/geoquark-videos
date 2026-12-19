@@ -78,6 +78,9 @@ class Frena(l3.Video):
             for q, L in enumerate(W_):
                 k = eout(prog(u, q * .12, .45 + q * .12)); c.save(); c.rectangle(x0 - 20, y0 + q * sz * 1.2 - sz * 1.12, 1200, sz * 1.36); c.clip(); txt(c, L, x0 + (1 - k) * 700, y0 + q * sz * 1.2 - ko * sz * 1.4, sz, WH if q % 2 == 0 else YEL, 1, font=FT, shadow=False); c.restore()
             k = eout(prog(u, .2, .6)) * (1 - ko); yb = y0 + (len(W_) - 1) * sz * 1.2 + 50; c.rectangle(x0, yb, 860 * k, 14); c.set_source_rgba(*RED, k); c.fill(); c.restore()
+    def stamp(self, c, s_, x, y, k, col, size=100, rot=-0.1):
+        if k <= 0: return
+        sc = 1 + 1.4 * (1 - eout(k)); c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc); w_ = tw_(c, s_, size, l2.FA) + size * .6; rr(c, -w_ / 2, -size * 1.0, w_, size * 1.34, 14, INK, .93 * k, col, size * .07); txt(c, s_, 0, size * .10, size, col, k, anchor="c", font=l2.FA, shadow=False); c.restore()
     def state(self, t):
         v, lab = VEL[0][1], VEL[0][2]; v0 = v; t0 = -9
         for q in VEL:
@@ -101,7 +104,7 @@ E = lambda k: V.E(ID[k])
 w = lambda k, word, n=0, d=0.0: V.w(ID[k], word, n, d)
 T, card, chip, tag, stamp = txt, V.card, V.chipx, V.tag, V.stamp
 OUT = lambda t, a, d=.4: 1 - K(t, a, d)
-VEL = sorted([(0, 1670, "HOY"), (S("f2") , 1670, "T − 10 s"), (w("f3", "Cero"), 0, "SEGUNDO 0", .15), (S("w1"), 0, "MINUTO 1"), (S("o1"), 0, "HORA 1"), (S("d1"), 0, "DÍA 1"), (S("s1"), 1670, "REBOBINANDO…", 2.5), (w("s1", "despacio"), 1650, "AÑO 0"), (S("s2"), 1614, "AÑO 1", 1), (w("s2", "quince") - .2, 835, "AÑO 15", 1.5), (w("s6", "cien") - .3, 458, "AÑO 22", .8), (w("s6", "diez") - .3, 46, "AÑO 29", .8), (S("s5"), 0, "AÑO 30", 2), (S("l1"), 0, "UN DÍA = UN AÑO"), (S("m1"), 1670, "VOLVEMOS ATRÁS", 1), (S("m2"), 1670, "AÑO 0"), (S("m3"), 560, "AÑO 20", 5), (S("m4"), 0, "AÑO 30", 3), (S("h5"), 0, "MILES DE AÑOS"), (S("e1"), 1670, "HOY", 1.5), (S("e4"), 0, "SIN GIRO", 4), (S("b1"), 1670, "HOY", 1), (S("r1"), 0, "DESPUÉS DEL FRENO"), (S("r3"), 420, "MILLONES DE AÑOS", 8), (S("r4"), 1670, "HOY", 1), (S("z1"), 1670, "RESUMEN")], key=lambda q: q[0])
+VEL = sorted([(0, 1670, "HOY"), (S("f2") , 1670, "T − 10 s"), (w("f3", "Cero"), 0, "SEGUNDO 0", .15), (S("w1"), 0, "MINUTO 1"), (S("o1"), 0, "HORA 1"), (S("d1"), 0, "DÍA 1"), (S("s1"), 1670, "REBOBINANDO…", 2.5), (w("s1", "despacio"), 1650, "AÑO 0"), (S("s2"), 1614, "AÑO 1", 1), (w("s2", "quince") - .2, 835, "AÑO 15", 1.5), (w("s6", "cien") - .3, 458, "AÑO 22", .8), (w("s6", "diez") - .3, 46, "AÑO 29", .8), (S("s5"), 0, "AÑO 30", 2), (S("l1"), 0, "UN DÍA = UN AÑO"), (S("p1"), 1670, "HOY", 1), (w("p3", "Si"), 0, "SIN GIRO", 1), (S("m1"), 1670, "HOY", 1), (S("m2"), 1670, "AÑO 0"), (S("m3"), 560, "AÑO 20", 5), (S("m4"), 0, "AÑO 30", 3), (S("h5"), 0, "MILES DE AÑOS"), (S("e1"), 1670, "HOY", 1.5), (S("e4"), 0, "SIN GIRO", 4), (S("b1"), 1670, "HOY", 1), (S("r1"), 0, "DESPUÉS DEL FRENO"), (S("r3"), 420, "MILLONES DE AÑOS", 8), (S("r4"), 1670, "HOY", 1), (S("z1"), 1670, "RESUMEN")], key=lambda q: q[0])
 _R = [0.0]
 for _i in range(int(V.total * 10) + 20): _R.append(_R[-1] + .1 * .22 * V.state(_i / 10)[0] / 1670)
 rot_at = lambda t: float(np.interp(t * 10, range(len(_R)), _R))

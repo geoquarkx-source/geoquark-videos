@@ -69,7 +69,7 @@ G = [
 ("m3",None,"Esto lo *calculamos* nosotros, con el relieve real del planeta. Mirá cómo, año a año, el norte y el sur se llenan. Desaparece casi todo *Canadá*. Desaparece buena parte de *Rusia*. Se hunden *Londres* y *Moscú*. La *Antártida* queda bajo el agua."),
 ("m4",None,"Y en el medio, el mar *baja*. Y baja. Miles de metros. Aparecen montañas que nunca vieron el *sol*. Barcos hundidos, cables de internet, cinco siglos de *secretos*. Y muchísima *basura* nuestra."),
 ("m5",None,"Los peces tendrían que nadar hacia los polos. Las *ballenas*, quizás, lo lograrían. Los corales, pegados a la roca… *no*."),
-("m6",None,"¿Y el punto más profundo del mundo, la fosa de las *Marianas*? Ahí quedaría agua. Sería un *lago* larguísimo, de kilómetros de profundidad, rodeado de un desierto de *sal*. Probablemente, el peor lugar para olvidarse el *salvavidas*."),
+("m6",None,"¿Y el punto más profundo del mundo, la fosa de las *Marianas*? Ahí quedaría agua. En el caso más extremo, sería un *lago* larguísimo, de kilómetros de profundidad, rodeado de un desierto de *sal*. Probablemente, el peor lugar para olvidarse el *salvavidas*."),
 # 10
 ("a1","Dos mapas","¿Y cómo queda el mapa? Acá la ciencia tiene una *discusión* interesante. Te muestro *dos* versiones."),
 ("a2",None,"El mapa más famoso lo hizo en {2010|dos mil diez} un experto de *Esri*, una empresa de mapas. Le salieron *dos* océanos, uno en cada polo. Y en el medio, un *supercontinente* que da toda la vuelta al mundo. Podrías ir de *Brasil* a *África*… en bicicleta."),

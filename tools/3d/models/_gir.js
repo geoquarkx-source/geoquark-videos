@@ -32,7 +32,7 @@ export function gir(T, K, scene, cam) {
       float ns(vec3 p){ vec3 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(mix(hs(i),hs(i+vec3(1,0,0)),f.x),mix(hs(i+vec3(0,1,0)),hs(i+vec3(1,1,0)),f.x),f.y),mix(mix(hs(i+vec3(0,0,1)),hs(i+vec3(1,0,1)),f.x),mix(hs(i+vec3(0,1,1)),hs(i+vec3(1,1,1)),f.x),f.y),f.z); }
       void main(){ vec3 N=normalize(vN); float e=texture2D(alt,vU).r; float ex=texture2D(alt,vU+vec2(.0012,0.)).r-texture2D(alt,vU-vec2(.0012,0.)).r; float ey=texture2D(alt,vU+vec2(0.,.0024)).r-texture2D(alt,vU-vec2(0.,.0024)).r;
         float c2=1.-vL.y*vL.y; float lv=C-A*c2; float h=lv-e; float sh=clamp(1.+(ex*-.00042+ey*.00042),.55,1.5); vec3 dc=texture2D(day,vU).rgb; vec3 land=pow(dc,vec3(.82))*1.75; 
-        float dp=clamp(-e/6500.,0.,1.); vec3 bed=mix(vec3(.86,.70,.46),vec3(.52,.33,.27),dp); bed=mix(bed,vec3(.93,.90,.84),smoothstep(.55,.75,ns(vL*26.))*.55); vec3 dry=e<0.?bed*sh:land*mix(1.,sh,.45);
+        float dp=clamp(-e/6500.,0.,1.); vec3 bed=mix(vec3(.86,.70,.46),vec3(.52,.33,.27),dp); bed=mix(bed,vec3(.93,.90,.84),smoothstep(.45,.8,ns(vL*17.)*.6+ns(vL*41.)*.4)*.4); vec3 dry=e<0.?bed*sh:land*mix(1.,sh,.45);
         vec3 wat=mix(vec3(.10,.55,.78),vec3(.015,.10,.36),smoothstep(0.,4200.,h)); float w=smoothstep(-25.,25.,h); vec3 col=mix(dry,wat,w); float edge=smoothstep(160.,0.,abs(h))*step(.5,A/1000.); col=mix(col,vec3(.75,.95,1.),edge*.55);
         float d=dot(N,sun); float li=smoothstep(-.08,.28,d); vec3 V=normalize(cameraPosition-vW); float sp=pow(max(dot(reflect(-sun,N),V),0.),28.)*w*.35;
         float cn=0.; if(cl>.01){ vec3 q=vL*vec3(3.4,6.2,3.4)+vec3(time*.03,0.,0.); cn=ns(q)*.55+ns(q*2.3)*.3+ns(q*5.1)*.15; cn=smoothstep(.54,.74,cn)*cl; }
