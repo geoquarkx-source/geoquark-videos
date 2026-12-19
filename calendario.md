@@ -94,6 +94,7 @@
 
 ## 2026-12-19
 - Reels publicados hoy: 1/5 (Esequibo parte 1).
+- 12:52 ARG — 🎬 EN PRODUCCIÓN: reel "El límite que Argentina y Chile firmaron y nunca trazaron (Campo de Hielo Sur)" (geopolítica de actualidad). Carpeta produccion/2026-12-19-hielo.
 - 📌 SERIE PENDIENTE: "Esequibo" — falta la **PARTE 2, para el 20/12 a las 9:41** (petróleo, Corte de La Haya y EE.UU.; NO hacerla hoy). Recap de 3 s con el sobre. Datos base en fuentes/esequibo-parte1.md (verificar y actualizar). Reusar tools/3d/models/esequibo.js (carpincho cartero, mapa, balanza, plataforma).
 - 10:12 ARG — ✅ PUBLICADO reel "Esequibo, PARTE 1: el sobre secreto" (serie; geopolítica latinoamericana de actualidad: ≈160.000 km², dos tercios de Guyana, casi un Uruguay; laudo de París de 1899 con 2 británicos, 2 estadounidenses y 1 ruso; ≈90 % para Londres y sin motivos; memorándum de Mallet-Prevost publicado en 1949, después de su muerte; posturas de Venezuela y Guyana; fallo de la CIJ esperado a comienzos de 2027). 52,1 s.
   - IG media 18226135348357165 · FB reel 4508681209381372 (post 1528206300373932_122098405581591108) · archivo videos/2026-12-19-esequibo-parte1.mp4

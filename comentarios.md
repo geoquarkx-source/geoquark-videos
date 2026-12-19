@@ -42,3 +42,4 @@ Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Bal
 - 2026-12-18 15:41 ARG: corrida sin turno de comentarios (solo 12:41 y 21:41, pedido de Baltasar del 17/12). Respondidos hoy: 0.
 - 2026-12-18 18:45 ARG: IG (caché ~21 h) y YouTube sin comentarios nuevos en los últimos 7 días. Respondidos hoy: 0.
 - 2026-12-18 21:50 ARG: respondidos 2 en IG (no había más). YouTube sin comentarios nuevos. Facebook: 5 anotados. Respondidos hoy: 2. Truco: pedir comment_* junto con media_id y date_from/date_to evita la copia vieja (caché de 12 h) y trae los comentarios nuevos.
+- 2026-12-19 12:45 ARG: IG y YouTube sin comentarios nuevos (los 5 de la semana ya tienen respuesta). Respondidos hoy: 0.
