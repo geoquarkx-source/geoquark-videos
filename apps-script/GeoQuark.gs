@@ -175,10 +175,10 @@ function enviarInforme() {
     '<tr><th></th><th>Hoy</th></tr>' +
     '<tr><td>YouTube suscriptores</td><td>' + fmt_(yt.subs) + dif('subs') + '</td></tr>' +
     '<tr><td>YouTube vistas totales</td><td>' + fmt_(yt.views) + dif('ytViews') + '</td></tr>' +
-    '<tr><td>YouTube horas vistas (12 meses)</td><td>' + fmt_(yt.horas) + dif('horas') + '</td></tr>' +
-    '<tr><td>Vistas de Shorts (90 días)</td><td>' + fmt_(yt.shorts90) + dif('shorts90') + '</td></tr>' +
-    '<tr><td>Instagram seguidores</td><td>' + (igFollowers == null ? 'sin datos' : fmt_(igFollowers) + dif('ig')) + '</td></tr>' +
-    '<tr><td>Facebook seguidores</td><td>' + (fbFollowers == null ? 'sin datos' : fmt_(fbFollowers) + dif('fb')) + '</td></tr></table>';
+    '<tr><td>YouTube horas vistas (12 meses)</td><td>' + (yt.horas == null ? 'sin datos (falta agregar el servicio YouTube Analytics API)' : fmt_(yt.horas) + dif('horas')) + '</td></tr>' +
+    '<tr><td>Vistas de Shorts (90 días)</td><td>' + (yt.shorts90 == null ? 'sin datos' : fmt_(yt.shorts90) + dif('shorts90')) + '</td></tr>' +
+    '<tr><td>Instagram seguidores</td><td>' + (igFollowers == null ? 'sin datos (falta WINDSOR_KEY)' : fmt_(igFollowers) + dif('ig')) + '</td></tr>' +
+    '<tr><td>Facebook seguidores</td><td>' + (fbFollowers == null ? 'sin datos (falta WINDSOR_KEY)' : fmt_(fbFollowers) + dif('fb')) + '</td></tr></table>';
   h += '<h3>Lo que mejor anduvo</h3>';
   h += '<p><b>YouTube</b></p><ol>' + yt.top.map(v => '<li>' + esc_(v.t) + ' — ' + fmt_(v.v) + ' vistas, ' + fmt_(v.l) + ' likes</li>').join('') + '</ol>';
   if (ig) h += '<p><b>Instagram (7 días)</b></p><ol>' + ig.filter(r => r.media_caption).sort((a, b) => b.media_views - a.media_views).slice(0, 5).map(r => '<li>' + esc_(r.media_caption.split('\n')[0].slice(0, 80)) + ' — ' + fmt_(r.media_views) + ' vistas, ' + fmt_(r.media_like_count) + ' likes</li>').join('') + '</ol>';
@@ -196,7 +196,7 @@ function enviarInforme() {
 
 function statsYouTube_() {
   const ch = YouTube.Channels.list('statistics,contentDetails', { mine: true }).items[0];
-  const out = { subs: +ch.statistics.subscriberCount, views: +ch.statistics.viewCount, horas: 0, shorts90: 0, top: [] };
+  const out = { subs: +ch.statistics.subscriberCount, views: +ch.statistics.viewCount, horas: null, shorts90: null, top: [] };
   const ids = []; let tok = '';
   do {
     const r = YouTube.PlaylistItems.list('contentDetails', { playlistId: ch.contentDetails.relatedPlaylists.uploads, maxResults: 50, pageToken: tok });
@@ -210,10 +210,16 @@ function statsYouTube_() {
     const ini12 = Utilities.formatDate(new Date(Date.now() - 365 * 864e5), TZ, 'yyyy-MM-dd');
     const ini90 = Utilities.formatDate(new Date(Date.now() - 90 * 864e5), TZ, 'yyyy-MM-dd');
     const a = YouTubeAnalytics.Reports.query({ ids: 'channel==MINE', startDate: ini12, endDate: fin, metrics: 'estimatedMinutesWatched' });
-    out.horas = a.rows ? Math.round(a.rows[0][0] / 60) : 0;
-    const b = YouTubeAnalytics.Reports.query({ ids: 'channel==MINE', startDate: ini90, endDate: fin, metrics: 'views', dimensions: 'creatorContentType' });
-    (b.rows || []).forEach(r => { if (String(r[0]).toLowerCase() === 'shorts') out.shorts90 = r[1]; });
-  } catch (e) { Logger.log('Analytics: ' + e); }
+    out.horas = a.rows && a.rows.length ? Math.round(a.rows[0][0] / 60) : 0;
+    out.shorts90 = 0;
+    try {
+      const b = YouTubeAnalytics.Reports.query({ ids: 'channel==MINE', startDate: ini90, endDate: fin, metrics: 'views', dimensions: 'creatorContentType' });
+      (b.rows || []).forEach(r => { if (String(r[0]).toLowerCase() === 'shorts') out.shorts90 += +r[1]; });
+    } catch (e2) {
+      // si la dimensión no está disponible: vistas de los videos de menos de 3 min no se pueden separar → se informa sin datos
+      out.shorts90 = null; Logger.log('Shorts: ' + e2);
+    }
+  } catch (e) { Logger.log('Analytics: ' + e); out.errAnalytics = String(e); }
   return out;
 }
 
