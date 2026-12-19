@@ -14,7 +14,7 @@ durs = gq.tts(SPOKEN, os.path.join(OUT, "aud"))
 tl, P, X = build(durs); S, D, TOTAL = tl.starts, tl.durs, tl.total
 globals().update(X)
 NS = len(S)
-caps = gq.Captions(tl, rk.auto_caps(DISPLAY, maxc=21, nums=NUMS), HL, y=1585, size=64, box=RED)
+caps = gq.Captions(tl, rk.auto_caps(DISPLAY, maxc=24, nums=NUMS, minc=3), HL, y=1580, size=56, box=MUST)
 def warp_caps(anch):
     for i, lst in anch.items():
         it = [k for k, x in enumerate(caps.items) if x[4] == i]; xs, ys = [S[i]], [S[i]]
@@ -123,7 +123,7 @@ def over1(ctx, t):
     a = S[1]
     if t < URU - .05: slab(ctx, t, a + .02, "EL PAÍS: GUYANA", "LA ZONA: ESEQUIBO", 88, 104)
     elif t < SUY - .1: slab(ctx, t, URU - .05, "CASI UN", "URUGUAY ENTERO", 92, 118, side=-1)
-    elif t < FAL - .05: slab(ctx, t, SUY - .1, "VENEZUELA DICE:", "“ES MÍO”", 88, 142)
+    elif t < FAL - .05: slab(ctx, t, SUY - .1, "VENEZUELA DICE", "QUE ES SUYO", 88, 132)
     else: slab(ctx, t, FAL - .05, "EL FALLO PUEDE SALIR", "EN SEMANAS", 80, 138, side=-1); poptag(ctx, t, FAL + .5, "Corte Internacional de Justicia", 540, 1335, 54, MINT)
     for q, n, l, c, f, e in ((a + .35, "gy", "Guyana", GREEN, WHITE, URU - .1), (ZON + .45, "es", "Esequibo", RED, WHITE, URU - .1), (URU + .55, "uru", "Uruguay", MINT, INK, SUY - .12)):
         if q < t < e: x, y, v = SC.anchor(t, n); poptag(ctx, t, q, l, x + (40 if n == "gy" else 0), y + (90 if n == "es" else 60 if n == "gy" else 0), 46, c, f)
@@ -138,7 +138,7 @@ def over2(ctx, t):
     src(ctx, "A Venezuela la representaban abogados estadounidenses · Personajes inventados" if t > NIN else "Tribunal Arbitral de París: 2 británicos, 2 estadounidenses y un presidente ruso", popk(t, a + .3))
 def over3(ctx, t):
     a = S[3]
-    if t < MOT - .05: slab(ctx, t, a + .02, "PARA LONDRES, CASI", "EL " + cnt(t, NOV - .3, NOV + .7, 0, 90) + " %", 84, 160)
+    if t < MOT - .05: slab(ctx, t, a + .02, "PARA LONDRES, CASI", "EL " + cnt(t, NOV - .7, NOV + .15, 0, 90) + " %", 84, 160)
     elif t < NOE - .05: slab(ctx, t, MOT - .05, "¿EL MOTIVO?", None, 128, c1=RED, side=-1)
     else: slab(ctx, t, NOE - .05, "¿EL MOTIVO?", "NO LO EXPLICARON", 88, 106)
     poptag(ctx, t, NOV + 1.0, "Venezuela: la boca del Orinoco", 540, 1335, 50, MUST, b=MOT - .1)
@@ -157,7 +157,7 @@ def over5(ctx, t):
     elif t < PVE - .1: slab(ctx, t, CRE - .05, "“CREO QUE HUBO", "UN TRATO”", 88, 142, side=-1); poptag(ctx, t, CRE + 1.45, "Londres + Rusia", 540, 1335, 66, MUST)
     elif t < PGY - .05: slab(ctx, t, PVE - .1, "PARA VENEZUELA", "ANULA TODO", 88, 132, c2=(.80, .50, .02))
     elif t < ACE - .05: slab(ctx, t, PGY - .05, "PARA GUYANA", "NO PRUEBA NADA", 88, 116, c2=GREEN, side=-1)
-    else: slab(ctx, t, ACE - .05, "LA ACEPTÓ", cnt(t, ACE + .1, SES + .3, 0, 60) + " AÑOS", 92, 150, c2=GREEN)
+    else: slab(ctx, t, ACE - .05, "ACEPTÓ ESA FRONTERA", cnt(t, ACE + .1, SES + .3, 0, 60) + " AÑOS", 92, 150, c2=GREEN)
     if t > PVE + .1:
         for n, l, c, f in (("pl", "Venezuela", MUST, INK), ("pr", "Guyana", GREEN, WHITE)): x, y, v = SC.anchor(t, n); poptag(ctx, t, PVE + .25, l, min(max(x, 170), 910), max(1150, y + 330), 46, c, f)
     src(ctx, "Era la creencia del autor: no mostró pruebas directas (AJIL, 1949 y 1950)" if t < PVE - .1 else "“Ni una pizca de evidencia” del trato, dijo la defensa de Guyana (La Haya, mayo 2026)" if t > PGY else "Venezuela: el laudo es nulo y vale el Acuerdo de Ginebra de 1966", popk(t, a + .3))

@@ -7,7 +7,7 @@ from gq import ease, eout, prog, text, WHITE
 W, H = 1080, 1920
 
 
-def auto_caps(display, maxc=26, nums=None):
+def auto_caps(display, maxc=26, nums=None, minc=10):
     """display: una línea de subtítulo por frase. Corta en trozos de ~maxc caracteres.
     nums: {"1.670": "mil seiscientos setenta"} para que los números se cronometren como se dicen."""
     nums = nums or {}
@@ -18,7 +18,7 @@ def auto_caps(display, maxc=26, nums=None):
             if cur and len(" ".join(cur + [w])) > maxc:
                 chunks.append(" ".join(cur)); cur = []
             cur.append(w)
-            if w[-1] in ".?!:" and len(" ".join(cur)) > 10:
+            if w[-1] in ".?!:" and len(" ".join(cur)) > minc:
                 chunks.append(" ".join(cur)); cur = []
         if cur: chunks.append(" ".join(cur))
         row = []
