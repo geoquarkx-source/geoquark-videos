@@ -91,6 +91,9 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2026-12-19
+- 10:20 ARG — 🟡 EN PRODUCCIÓN: Esequibo, PARTE 1 (serie "Esequibo": la carta secreta y el laudo de 1899; la PARTE 2 sale el 20/12: petróleo, Corte de La Haya y EE.UU.).
+
 ## 2026-12-18
 ### Largo para el 19/12 — "Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo?" (✅ SUBIDO: sdCI4tgLyw4, programado 19/12 18:00 ARG; terminado 18/12 13:35)
 - Archivo videos/2026-12-19-ormuz.mp4 (20:03, 1280x720, 89 MB, audio −17,3 dB / −0,2 dB) · youtube.json y miniatura.jpg en produccion/2026-12-18-ormuz · categoría 25 · fuentes/ormuz.md.
