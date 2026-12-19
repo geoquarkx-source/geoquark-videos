@@ -129,7 +129,7 @@ def over3(ctx, t):
     a = S[3]
     if t < COM - .15: slab(ctx, t, a + .02, "SACA UNA FOTO", "CADA 40 SEGUNDOS", 88, 100); s_ = "Una imagen cada 40 s, unas 1.000 por noche, durante 10 años (Univ. de Washington)"
     elif t < MIL - .15:
-        slab(ctx, t, COM - .15, "¿ALGO SE MOVIÓ?" if t < AVI - .05 else "¿ALGO SE MOVIÓ?", "COMPARA..." if t < AVI - .05 else "¡AVISA!", 92, 130, side=-1); poptag(ctx, t, MOV + .5, "¡este punto no estaba ahí!", 560, 1150, 52, MINT); s_ = "Esquema: un asteroide cambia de lugar entre una foto y la otra"
+        slab(ctx, t, COM - .15, "¿ALGO SE MOVIÓ?" if t < AVI - .05 else "¿ALGO SE MOVIÓ?", "COMPARA..." if t < AVI - .05 else "¡AVISA!", 92, 130, side=-1); poptag(ctx, t, MOV + .5, "¡este punto no estaba ahí!", 540, 1345, 52, MINT); s_ = "Esquema: un asteroide cambia de lugar entre una foto y la otra"
     else: slab(ctx, t, MIL - .15, "AVISOS POR NOCHE: HASTA", cnt(t, MIL, MIL + 1.2, 0, 7_000_000, -4), 66, 146); s_ = "Hasta 7 millones de alertas por noche (Universidad de Washington, 30/6/2026)"
     src(ctx, s_, popk(t, a + .3))
 def over4(ctx, t):
@@ -150,7 +150,7 @@ def over5(ctx, t):
     if t > POS + .6:
         x, y, v = SC.anchor(t, "plu"); poptag(ctx, t, POS + .6, "Plutón", x, max(y - 60, 600), 46, CREAM)
         x, y, v = SC.anchor(t, "cand"); poptag(ctx, t, POS + .75, "2026 ED138", x, max(y - 60, 600), 46, MINT)
-    src(ctx, "Candidato, falta confirmar · A 46 veces la distancia Tierra–Sol (Astronomy, oct. 2026)", popk(t, a + .3))
+    src(ctx, "Candidato, falta confirmar · A 46 veces la distancia Tierra–Sol (Astronomy, oct. 2026)" if t > APA else "Plutón: a unas 40 veces la distancia Tierra–Sol, en promedio", popk(t, a + .3))
 def over6(ctx, t):
     a = S[6]
     if t < QUE - .1: slab(ctx, t, a + .02, "SI UNO VIENE", "PARA ACÁ...", 92, 130)
