@@ -128,7 +128,7 @@ def over1(ctx, t):
     poptag(ctx, t, a + .4, "Chile", 250, 700, 46, CH, b=TRA + .1); poptag(ctx, t, a + .55, "Argentina", 760, 820, 46, AR, b=TRA + .1)
     poptag(ctx, t, REC + .45, "Chile", 190, 1300, 44, CH); poptag(ctx, t, REC + .55, "Argentina", 850, 1300, 44, AR)
     for n, l, dx, q in (("pn", "Fitz Roy", 30, SIN + .1), ("ps", "Murallón", -190, SIN + .3)):
-        if t > q: x, y = at(n, t); poptag(ctx, t, q, l, x + dx, y + (-64 if n == "pn" else 30), 42, WHITE)
+        if t > q: x, y = at(n, t); poptag(ctx, t, q, l, x + dx, y + (120 if n == "pn" else 30), 42, WHITE)
     src(ctx, "Campo de Hielo Sur (Chile) o Hielos Continentales (Argentina) · Hielo esquemático" if t < TRA else "Acuerdo de 1998: entre 49°10' y 49°47'30\" de latitud sur", popk(t, a + .3))
 def over2(ctx, t):
     a = S[2]
@@ -155,7 +155,7 @@ def over4(ctx, t):
 def over5(ctx, t):
     a = S[5]
     if t < TRE - .05: slab(ctx, t, a + .02, "¿Y LO MÁS", "LOCO?", 92, 168)
-    elif t < ENT - .05: slab(ctx, t, TRE - .05, "3 DE CADA 4", "TURISTAS", 130, 140, c1=LEM, c2=SNOW, side=-1)
+    elif t < ENT - .05: slab(ctx, t, TRE - .05, "3 DE CADA 4 TURISTAS", "EN ESA ZONA...", 104, 132, c1=LEM, c2=SNOW, side=-1)
     else: slab(ctx, t, ENT - .05, "ENTRAN POR PASOS", "NO HABILITADOS", 88, 118)
     if t > ENT + .15:
         for i in (1, 2, 3):

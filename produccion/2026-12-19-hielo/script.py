@@ -4,7 +4,7 @@ SPOKEN = [
     "¿Por qué importa? Ese hielo es agua dulce. Y en algunos glaciares mide mil seiscientos metros: ¡cinco rascacielos apilados!",
     "Firmaron un acuerdo en mil novecientos noventa y ocho. Pero antes de la línea, había que hacer un mapa juntos. Pasaron veintiocho años... ¡y sigue sin línea!",
     "Ahora hay tensión. Chile reclamó porque militares argentinos e italianos entrenaron en esa zona. Argentina informó que fue en su parque nacional.",
-    "¿Y lo más loco? Según Chile, tres de cada cuatro turistas que llegan desde Argentina ¡entran por pasos no habilitados!",
+    "¿Y lo más loco? Según Chile, tres de cada cuatro turistas que llegan ahí desde Argentina ¡entran por pasos no habilitados!",
     "¿Vos dónde pondrías la línea? Te leo abajo. Y seguí a GeoCuark: ¡todos los días explico un conflicto!",
 ]
 DISPLAY = [
@@ -13,7 +13,7 @@ DISPLAY = [
     "¿Por qué importa? Ese hielo es agua dulce. Y en algunos glaciares mide 1.600 metros: ¡cinco rascacielos apilados!",
     "Firmaron un acuerdo en 1998. Pero antes de la línea, había que hacer un mapa juntos. Pasaron 28 años... ¡y sigue sin línea!",
     "Ahora hay tensión. Chile reclamó porque militares argentinos e italianos entrenaron en esa zona. Argentina informó que fue en su parque nacional.",
-    "¿Y lo más loco? Según Chile, 3 de cada 4 turistas que llegan desde Argentina ¡entran por pasos no habilitados!",
+    "¿Y lo más loco? Según Chile, 3 de cada 4 turistas que llegan ahí desde Argentina ¡entran por pasos no habilitados!",
     "¿Vos dónde pondrías la línea? Te leo abajo. Y seguí a GeoQuark: ¡todos los días explico un conflicto!",
 ]
 NUMS = {"65": "sesenta y cinco", "1.600": "mil seiscientos", "1998": "mil novecientos noventa y ocho", "28": "veintiocho", "3 de cada 4": "tres de cada cuatro"}
