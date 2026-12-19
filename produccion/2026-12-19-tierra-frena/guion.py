@@ -24,6 +24,7 @@ G = [
 ("w1","El primer minuto","Primer *minuto*. Si algo quedó en pie, ahora le llega el *aire*."),
 ("w2",None,"La ráfaga más fuerte medida en la superficie, sin contar tornados, fue en Australia, en {1996|mil novecientos noventa y seis}: {408|cuatrocientos ocho} kilómetros por hora. Este viento sería *cuatro* veces más rápido. Y golpearía unas *dieciséis* veces más fuerte."),
 ("w3",None,"Entre los {42|cuarenta y dos} grados norte y los {42|cuarenta y dos} grados sur, el viento rompe la barrera del *sonido*. ¿Quién vive en esa franja? Ocho de cada *diez* personas. Y casi *toda* América Latina."),
+("w7",None,"Y no sería en silencio. Cuando algo rompe la barrera del sonido, se escucha un *estampido*. Un avión caza puede hacer temblar ventanas. Imaginá ese estampido en todas las calles, de Santiago a Tijuana… al mismo *tiempo*."),
 ("w4",None,"¿Alguien se salva? Sí. Cuanto más cerca del *polo*, menos velocidad. En la base del Polo Sur, los científicos quizás pensarían: “qué raro, se cortó *internet*”."),
 ("w5",None,"Y también algunos bajo tierra. En un túnel de *metro* bien profundo, lejos de las entradas, podrías sobrevivir al viento. El problema es qué vas a encontrar cuando *subas*."),
 ("w6",None,"Lo peor del viento cerca del suelo duraría unos *minutos*. Pero en esos minutos, se barre lo que la humanidad construyó en diez mil *años*."),
@@ -34,6 +35,7 @@ G = [
 ("o4",None,"Un tsunami normal es una ola. Esto es el océano *entero*. Con esa velocidad, el agua tendría energía para trepar *kilómetros*. La cordillera de los *Andes* pasaría a ser… una playa."),
 ("o6",None,"Y los *lagos*, igual. El Titicaca, a casi cuatro mil metros de altura, se volcaría hacia el este como un plato de *sopa* en un camión."),
 ("o5",None,"Y del otro lado pasa lo contrario. En *Brasil*, el mar se retira. Se va, corriendo, hacia *África*. Por un rato, desde Río, verías el *fondo* del Atlántico."),
+("o7",None,"¿Y si estás en un barco, en medio del mar? Al principio, casi nada: el barco, el agua y el aire siguen *juntos*. Te das cuenta recién cuando aparece la *costa* en el horizonte. Y la costa… viene hacia *vos*."),
 # 5
 ("d1","El primer día","Primer *día*. El viento afloja. Y aparece un enemigo que nadie esperaba: el *calor*."),
 ("d2",None,"La energía no desaparece. Cuando algo frena, se *calienta*. Frotate las manos: es eso. Ahora imaginá frotar *toda* la atmósfera contra el planeta."),
@@ -46,6 +48,7 @@ G = [
 ("s2",None,"El primer año, el día dura casi una hora más. ¡Qué bien! Una hora más para *dormir*. A los quince años, el día dura *cuarenta y ocho* horas. Y tu jefe ya tiene *ideas*."),
 ("s6",None,"El calendario se vuelve loco. Hoy el año tiene {365|trescientos sesenta y cinco} días. Con la Tierra a media velocidad, tendría la *mitad*. Después, *cien*. Después, *diez*. Buena noticia: cumplís años cada *poquitos* días. Mala noticia: los *lunes* duran una semana."),
 ("s3",None,"Tu cuerpo, en cambio, no negocia. Tiene un reloj interno de unas *veinticuatro* horas. Los que pasan el invierno en la Antártida lo conocen bien: *cuatro* meses seguidos sin ver el sol, y el sueño se vuelve un *desastre*."),
+("s7",None,"¿Y quién lo notaría primero? Tu *teléfono*. El GPS necesita saber cuánto giró la Tierra, con muchísima precisión. Si nadie lo corrigiera, en un solo día el mapa te pondría a más de un *kilómetro* de tu casa. “Ha llegado a su destino”, dice. Y es un *lago*."),
 ("s4",None,"Las plantas también usan reloj. Las aves, los corales, las abejas. Toda la vida de la Tierra aprendió a bailar con *una* música. Y alguien la está poniendo en *cámara lenta*."),
 ("s5",None,"Año treinta. El giro llega a *cero*. ¿Y ahora? ¿Se termina el *día*? No. Pasa algo mucho más *raro*."),
 # 7
@@ -57,10 +60,12 @@ G = [
 ("l5",None,"Hay un lugar que ya vive algo parecido: la *Luna*. Su día dura unos {29|veintinueve} días nuestros. Al sol, {120|ciento veinte} grados. A la sombra, {130|ciento treinta} bajo *cero*. La Tierra no llegaría a tanto, porque el aire y el mar *reparten* el calor. Pero la idea es esa."),
 ("l6",None,"¿Dónde vivir, entonces? En el *atardecer*. La franja entre el día y la noche, ni horno ni congelador. Y acá viene mi dato favorito: en el ecuador, esa franja se movería a menos de {5|cinco} kilómetros por *hora*."),
 ("l7",None,"Es decir… podrías seguirla *caminando*. Una civilización entera, con ruedas en las casas, persiguiendo un atardecer *eterno*. Eso sí: sin *siesta*."),
+("l10",None,"¿Y qué comerías? Las plantas necesitan luz, pero no un *horno*. Habría que sembrar justo en la franja del amanecer, y cosechar antes de que llegue el mediodía. Sería la primera agricultura del mundo… que se hace *corriendo*."),
 ("l9",None,"Y de noche, otra rareza: las *estrellas* se quedan quietas. Hoy parecen girar, pero la que gira sos *vos*. Sin giro, verías las mismas estrellas sobre tu techo noche tras noche… bueno, en la misma y *única* noche."),
 # 8
 ("p1","La panza de la Tierra","Ahora subite a una *balanza*. Porque al frenar, vos también *cambiás*."),
 ("p2",None,"La Tierra no es una bola perfecta. Como gira, se *ensancha* en el medio, como una masa de pizza en el aire. Tiene *panza*: en el ecuador mide unos {43|cuarenta y tres} kilómetros más de ancho que de polo a polo."),
+("p5",None,"Por esa panza, el *Everest* tiene un rival inesperado. Si medís desde el nivel del mar, gana él. Pero si medís desde el *centro* de la Tierra, la cumbre más lejana es el *Chimborazo*, en Ecuador. Le gana por unos dos kilómetros, porque está parado arriba de la *panza*."),
 ("p3",None,"Y ese giro te empuja un poquito hacia *afuera*, como en una calesita. Si se detiene, ese empujón *desaparece*. Una persona de cien kilos, en Quito, pasaría a pesar unos {350|trescientos cincuenta} *gramos* más. Sin comer *nada*. Una injusticia."),
 ("p4",None,"Para vos, son unos gramos. Para el *océano*, es una orden de *mudanza*."),
 # 9
@@ -68,6 +73,7 @@ G = [
 ("m2",None,"Si el giro se va, no hay nada que la sostenga. Y el agua hace lo que hace siempre: ir hacia *abajo*. Y ahora, *abajo*… son los *polos*."),
 ("m3",None,"Esto lo *calculamos* nosotros, con el relieve real del planeta. Mirá cómo, año a año, el norte y el sur se llenan. Desaparece casi todo *Canadá*. Desaparece buena parte de *Rusia*. Se hunden *Londres* y *Moscú*. La *Antártida* queda bajo el agua."),
 ("m4",None,"Y en el medio, el mar *baja*. Y baja. Miles de metros. Aparecen montañas que nunca vieron el *sol*. Barcos hundidos, cables de internet, cinco siglos de *secretos*. Y muchísima *basura* nuestra."),
+("m7",None,"¿A qué velocidad? Si el freno dura treinta años, en el ecuador el mar bajaría, en promedio, casi {40|cuarenta} centímetros por *día*. Cada mañana, la playa un poquito más *lejos*. Los hoteles con vista al mar venderían… vista al *barro*."),
 ("m5",None,"Los peces tendrían que nadar hacia los polos. Las *ballenas*, quizás, lo lograrían. Los corales, pegados a la roca… *no*."),
 ("m6",None,"¿Y el punto más profundo del mundo, la fosa de las *Marianas*? Ahí quedaría agua. En el caso más extremo, sería un *lago* larguísimo, de kilómetros de profundidad, rodeado de un desierto de *sal*. Probablemente, el peor lugar para olvidarse el *salvavidas*."),
 # 10
@@ -76,11 +82,13 @@ G = [
 ("a3",None,"Pero nosotros agregamos un detalle: la panza de roca también tiene *gravedad*, y retiene parte del agua. Con esa cuenta, el anillo sale *roto*. Continentes más grandes, y lagunas de agua *salada* en el medio."),
 ("a4",None,"Las dos son aproximaciones. Pero en los dos mapas pasa lo *mismo* con nosotros. *Ushuaia* y *Punta Arenas*: más de tres mil metros bajo el agua. *Puerto Montt*, también hundida."),
 ("a5",None,"*Buenos Aires* y *Montevideo* se salvan, pero se quedan sin *costa*: el mar se va lejísimos. El Caribe se achica. Y *Cuba* deja de ser una isla para tocar el *continente*."),
+("a7",None,"¿Y *México*? Crece por los dos lados. El Golfo de México queda encerrado, como un *lago* gigante. Y Baja California deja de ser una península, porque el mar que la separa casi *desaparece*."),
 ("a6",None,"¿Y Bolivia? Bolivia seguiría sin *mar*. Lo siento. Pero a casi todos sus vecinos la playa también les quedaría *lejísimos*."),
 # 11
 ("h1","Sin aire","Ahora, un problema que casi nadie cuenta. Si el mar se va a los polos… el *aire* se va con él."),
 ("h2",None,"La altura no se mide desde tu casa. Se mide desde el *mar*. Y si el mar bajó miles de metros, tu ciudad, sin moverse, quedó arriba de una *montaña*."),
 ("h3",None,"Según nuestra cuenta, en *Lima* respirarías como hoy en *La Paz*. En *Ciudad de México*, como en el campamento base del *Everest*. Y *Quito* y *Bogotá* estarían cerca de los {7.000|siete mil} metros: casi la *zona de la muerte* de los alpinistas."),
+("h6",None,"Los *ríos* también se vuelven locos. El Amazonas llegaría a su desembocadura, y el mar ya no estaría *ahí*. Tendría que seguir viaje, cuesta abajo, por lo que antes era el fondo del *Atlántico*."),
 ("h4",None,"¿Y cuál sería el mejor lugar para vivir? Uno que no quede ni hundido, ni *altísimo*. Más o menos a la altura de *España*, del centro de *Argentina* o del sur de *Australia*. El precio del terreno ahí… mejor *ni preguntar*."),
 ("h5",None,"¿Y sería para siempre? No. La *roca* también se mueve, aunque parezca quieta. Con miles de años, la panza se iría *aplastando*, entre terremotos, y parte del mar *volvería*. El planeta tarda, pero se *acomoda*."),
 # 12
@@ -88,11 +96,13 @@ G = [
 ("e2",None,"Ese hierro se mueve, y el giro de la Tierra lo *ordena* en remolinos. Así funciona como un *generador* gigante, que fabrica un escudo magnético alrededor del planeta."),
 ("e3",None,"El escudo desvía buena parte del viento *solar*: partículas que llegan a más de un millón de kilómetros por hora. Las *auroras* son eso: el escudo, *trabajando*."),
 ("e4",None,"Sin giro, lo más probable es que el generador se *apague*. No de un día para otro: tardaría *miles* de años. Pero al final, quedaríamos con mucha menos *protección*."),
+("e8",None,"Ojo: no nos freiríamos en una semana. El *aire* también protege, y el campo magnético ya se debilitó muchas veces en la historia de la Tierra. Pero los *satélites*, las redes eléctricas y los astronautas la pasarían bastante *peor*."),
 ("e7",None,"Y hay animales que usan ese campo para no *perderse*: aves, tortugas marinas, salmones. Llevan una especie de *brújula* en el cuerpo. Para ellos, sería como si de golpe le borraran los carteles a *todas* las rutas."),
 ("e5",None,"¿Hay un ejemplo? *Venus*. Tarda {243|doscientos cuarenta y tres} días en dar una vuelta, más que su propio *año*. Y no tiene un escudo como el nuestro. Los científicos todavía discuten cuánto tiene que ver el *giro*."),
 ("e6",None,"No todo es malo: sin giro, no habría *huracanes*. Necesitan ese giro para formar el *remolino*. En cambio, las antenas de *televisión* satelital se vuelven de adorno: están apuntadas a un punto fijo del cielo. Y ese punto… ahora se *mueve*."),
 # 13
 ("b1","¿Puede pasar?","Bueno, respirá. Vamos a la pregunta *importante*. ¿Puede *pasar*?"),
+("b8",None,"De golpe, no. No hay terremoto, ni volcán, ni bomba que pueda *pararla*. Ni todas las armas nucleares del mundo juntas. Sería como una *hormiga* empujando un tren. Con mucha actitud, eso *sí*."),
 ("b2",None,"Frenar la Tierra de golpe es casi *imposible*. Harían falta alrededor de un *millón* de asteroides como el de los dinosaurios. Todos pegando del lado *correcto*. Y si caen un millón de esos, el giro sería el menor de tus *problemas*."),
 ("b3",None,"Otra forma de verlo: en ese giro hay guardada tanta energía, que la humanidad tardaría *cientos de millones* de años en gastarla. Es la batería más grande que tenemos *cerca*. Y está abajo de tu *cama*."),
 ("b7",None,"¿Y con *cohetes*? Alguien hizo la cuenta, en la revista Scientific American: más o menos un *millón* de cohetes grandes, empujando sin parar, durante unos *millones* de años. Suerte con la factura del *combustible*."),
@@ -102,6 +112,7 @@ G = [
 # 14
 ("t1","Ya está frenando","Y acá llega la sorpresa que te prometí. La Tierra *ya* está frenando. Hace miles de millones de años. Y sabemos quién tiene la *culpa*."),
 ("t2",None,"Mirá para arriba. Es la *Luna*. Su gravedad levanta las mareas. Y la Tierra, al girar por debajo de ese bulto de agua, *roza*. Es como un freno de bicicleta, muy, muy *suave*."),
+("t10",None,"Y ese freno tiene un *precio*. Lo que la Tierra pierde de giro, la Luna lo gana en *distancia*: se aleja casi cuatro centímetros por año. Lo medimos con rayos láser, que rebotan en espejos que dejaron los astronautas. Se va a la velocidad a la que te crecen las *uñas*."),
 ("t3",None,"¿Cómo lo sabemos? Por gente que miraba el *cielo*. Los astrónomos de *Babilonia* anotaron eclipses en tablillas de barro, hace {2.700|dos mil setecientos} años."),
 ("t4",None,"Si la Tierra girara siempre igual, esos eclipses tendrían que haber pasado a otra *hora*. La diferencia es de más de *cinco* horas. El reloj perfecto… se fue *atrasando*."),
 ("t5",None,"Y antes iba mucho más *rápido*. Durante una época remota, de unos mil millones de años, el día duraba *diecinueve* horas. Y para los últimos dinosaurios, veintitrés y *media*. Así que cuando decís “no me alcanza el día”… ellos tenían *menos*."),

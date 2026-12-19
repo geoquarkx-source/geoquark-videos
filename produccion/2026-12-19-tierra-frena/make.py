@@ -81,6 +81,7 @@ class Frena(l3.Video):
     def stamp(self, c, s_, x, y, k, col, size=100, rot=-0.1):
         if k <= 0: return
         sc = 1 + 1.4 * (1 - eout(k)); c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc); w_ = tw_(c, s_, size, l2.FA) + size * .6; rr(c, -w_ / 2, -size * 1.0, w_, size * 1.34, 14, INK, .93 * k, col, size * .07); txt(c, s_, 0, size * .10, size, col, k, anchor="c", font=l2.FA, shadow=False); c.restore()
+    def card(self, c, x, y, w_, hh, lab, val, col, k, unit=None, vs=60): super().card(c, x, y, w_, hh, lab, val, col, k, unit, min(vs, (hh - (54 if unit else 34) - 50) * (1.0 if unit else .92)))
     def state(self, t):
         v, lab = VEL[0][1], VEL[0][2]; v0 = v; t0 = -9
         for q in VEL:
