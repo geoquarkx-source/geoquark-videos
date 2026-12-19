@@ -10,3 +10,5 @@ produccion/*/sheet.jpg
 tools/cache/
 .claude/
 jobs.json*
+*.mbtree
+*2pass*

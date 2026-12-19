@@ -65,3 +65,8 @@
 - Reels con escenas ya hechas (tools/3d/models/orm_*.js, pasar a vertical): "Barcos fantasma: el petrolero que apaga su señal", "Una mina de US$ 1.500 contra un barco de US$ 90 millones", "El señuelo que engaña a las minas", "El Golfo Pérsico se podía cruzar caminando", "1.200 piscinas de petróleo por día", "Por qué te afecta si tu país no le compra al Golfo (la subasta)".
 - Ormuz, parte 2: si hay acuerdo EE.UU.–Irán, si Irán vota la ley para quedarse con el 20 % de la carga, o cuando abra el segundo tubo de Emiratos (2027).
 - Próximo largo: toca tecnología o ciencia (centros de datos de IA, computación cuántica, aviación del futuro) o "¿qué pasaría si...?".
+
+## Ideas nacidas del largo de la Tierra sin giro (19/12)
+- Reels con escenas ya hechas (tools/3d/models/gir_*.js, pasar a vertical): "Si el mar se mudara a los polos: qué ciudades se hunden" (con el globo real), "El Chimborazo le gana al Everest", "Podrías seguir el atardecer caminando", "La Luna nos está frenando", "Los dinosaurios tenían días más cortos", "Adiós al segundo extra (mayo de 2027)", "En un avión, al principio ni te enterás".
+- Largo futuro: "Si la Luna desapareciera" en versión larga (el Short hizo 1.224 vistas). El globo real con nivel del mar calculado sirve también para "si se derritiera todo el hielo".
+- Próximo largo: toca tecnología, aviación, megaproyecto o geopolítica (no "¿qué pasaría si...?").

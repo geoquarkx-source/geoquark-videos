@@ -291,3 +291,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Subtítulos: auto_caps(..., minc=3) corta siempre en el punto; con size=56 entran 24 letras en un renglón.
 - Un solo render 3D completo (6,5 min) gracias a tres hojas de prev.py. Los procesos largos, con setsid nohup y sin sleep largo en el mismo comando (se cortan a los 2 min).
 - Pendiente: 52 s; la parte 2, 7 frases y ≤115 palabras.
+
+## 2026-12-19 — video largo "Si la Tierra dejara de girar" (para el 20/12): qué mejoró respecto de Ormuz
+- IMÁGENES REALES SIN BLOQUEO: la red no deja bajar de NASA, pero sí de PyPI y npm. El paquete `basemap-data` (PyPI) trae Blue Marble y ETOPO1, y `three-globe` (npm) trae luces nocturnas y topografía. Ya están en tools/3d/tex/ (tierra_dia.jpg, tierra_noche.jpg, tierra_altura.png: metros = (R*256+G)/2 − 12000). Usarlas siempre que haya un globo.
+- gir_globo.js: globo realista reusable (día/noche, nubes, ciudades con `pins`, viento, Luna y mareas, campo magnético, núcleo, satélites, órbita, asteroides, y nivel del mar por latitud con `amp`). dibujos.py → `mapa(...)`: el mismo mapa real en 2D con zoom.
+- Guion con CLAVES en vez de números (("w3","sección","texto")): agregar frases no obliga a renumerar; una segunda toma de la misma frase se pide con ("w3","palabra"). Las escenas van en escenas.py aparte del motor (make.py). Copiar esta estructura.
+- `make.py chk` dibuja todo cada 2 cuadros y encuentra errores en 10 s; `full.py` hace hojas de 2 cuadros por escena con los tiempos reales.
+- La voz real dura ~25 % menos que la estimación del modo DRY: escribir ~3.500 palabras para llegar a 20–21 min.
+- Tiempos (2 CPU): voz 25 min, 3D 16,4 min de video en 64 min, composición 7 min, compresión final 15 min. Total ~2 h 45.
+- Cuidado con los dibujos de manos: dedos sueltos pueden parecer un gesto ofensivo. Revisar siempre.
+- Las tarjetas de longform3 tienen rótulos chicos: este make.py trae una versión más legible (método card); usarla en los próximos.
