@@ -1,0 +1,13 @@
+# Quitasueño / Colombia–Nicaragua (19/12/2026)
+- QS 32: "minuscule feature, barely 1 sqm in dimension", sobre el agua en marea alta, con derecho a 12 millas de mar territorial; Quitasueño y Serrana quedan como enclaves; soberanía colombiana sobre las islas: resumen del fallo de la CIJ del 19/11/2012 — https://icj-cij.org/node/103952
+- Altura con marea alta: ≈1,2 m (informe Smith) o ≈0,7 m (modelo Admiralty), párrs. 31 y 37 — https://api.icj-cij.org/sites/default/files/case-related/124/124-20121119-JUD-01-00-EN.pdf
+- Cálculo: π × (12 × 1,852 km)² = 1.552 km². La línea usa además bajos cercanos, o sea que es "al menos" eso. Bogotá D.C. ≈1.600 km² (1.587–1.636 según la fuente): "casi".
+- 75.000 km² bajo derechos de Nicaragua (zona económica exclusiva, no territorio), 22.000 km² según el presidente De la Espriella, que no aclaró de quién eran: EFE 15/12/2026 — https://www.infobae.com/america/agencias/2026/12/15/de-la-espriella-afirma-que-colombia-ha-ganado-22000-km2-de-mar-territorial-con-un-decreto/
+- Panamá ≈75.300 km² (conocimiento general, dato estable).
+- Ruptura del 14/12/2026 con Nicaragua y Cuba; "va contra los tiranos": El Colombiano — https://www.elcolombiano.com/colombia/de-la-espriella-rompe-relaciones-con-las-dictaduras-de-cuba-y-nicaragua-OK44829513 · cronología: https://100noticias.tv/politica/150801-nicaragua-responde-ruptura-colombia-fallo-haya/
+- Nicaragua: "la intención de eludir obligaciones jurídicas", exige cumplir los fallos de 2012 y 2022: Forbes Centroamérica 15/12/2026 — https://forbescentroamerica.com/2026/12/15/nicaragua-exige-a-colombia-cumplir-el-fallo-de-la-haya-sobre-la-frontera-maritima-en-el-caribe
+- Colombia rechaza esa lectura: romper relaciones no implica desconocer compromisos: Infobae 18/12/2026 — https://www.infobae.com/colombia/2026/12/18/cancilleria-de-colombia-rechazo-los-senalamientos-de-nicaragua-y-califico-a-daniel-ortega-como-la-expresion-irreductible-de-un-tirano/
+- Decreto 1852 del 1/12/2026, 174 puntos, no es delimitación: La Prensa (opinión) 9/12/2026 — https://www.laprensani.com/2026/12/09/opinion/3821578-fallo-haya-decreto-colombia-nicaragua · El Tiempo (claves del decreto).
+- En 2023 la CIJ rechazó extender la plataforma de Nicaragua más allá de 200 millas (no usado).
+- Mapa: Natural Earth 1:10m; zona marítima esquemática con los puntos 1–9 del fallo.
+- 174 puntos y alcance del decreto confirmados también en Cancillería, Dimar y Minuto60 (dic. 2026).
