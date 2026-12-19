@@ -312,3 +312,14 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Personajes reusables en hielo.js: fox() (zorro con gorro y antiparras) y hiker() (andinista o soldado con esquíes); también fitz(), qmark(), snow() con hueco.
 - Para esperar un render, no usar pgrep -f dentro de bash -c: se encuentra a sí mismo y espera de más.
 - Pendiente: 50,5 s; la próxima, ≤45 s.
+
+## 2026-12-19 — reel Quitasueño (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.724; Danstar 1.414; Bolivia 1.256; San Ramón 1.185; Campo de Hielo Sur 1.173 en 2 h y media; Esequibo parte 1, 163 en 5 h y media; Vera Rubin 193. → La frontera con un dato absurdo arranca rápido; la serie "PARTE 1" con un tema histórico, no. Por eso este reel fue suelto y con el dato absurdo en la primera frase.
+- Contraste de tamaños en el gancho: 1 m² contra una ciudad entera. Medir contra Hielo Sur.
+- Comparar superficies: un país conocido vuela en el mapa y encaja a la misma escala (GEO + ExtrudeGeometry). Reusar para "X km²".
+- Ruptura diplomática = teléfono de latas con el hilo que se corta. Se entiende sin sonido y no toma partido.
+- Personajes reusables en quitasueno.js: crab() y bird() (guardabarranco); también sea() (mar animado), palm(), islet(), board() (cartel con bandera).
+- Distinguir siempre zona económica de territorio: aclararlo en la etiqueta y en el texto.
+- Todo en unos 35 minutos: un render completo (6 min) y dos parches de 40 s. patch3d.py necesita la ruta COMPLETA de la carpeta de caché; si falla, no seguir con make.py stills, porque vuelve a renderizar todo.
+- En textos con tilde dentro de texturas 3D, dejar lugar arriba: la tilde de PANAMÁ se cortaba.
+- Pendiente: 50,3 s; la próxima, 6 frases y ≤45 s.
