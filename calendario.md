@@ -94,6 +94,7 @@
 
 ## 2026-12-19
 - Reels publicados hoy: 2/5 (Esequibo parte 1, Campo de Hielo Sur).
+- 15:46 ARG — 🎬 EN PRODUCCIÓN: Colombia rompe con Nicaragua / San Andrés y la roca de Quitasueño.
 - 13:11 ARG — ✅ PUBLICADO reel "La frontera entre Argentina y Chile tiene un agujero" (geopolítica latinoamericana de actualidad: ≈65 km sin trazar entre el Fitz Roy y el Murallón; rectángulo del acuerdo de 1998; mapa conjunto 1:50.000 pendiente; 28 años; hielo de hasta 1.600 m; reclamo formal de Chile confirmado el 9/12/2026 por un ejercicio argentino-italiano de 2025; postura argentina: Parque Nacional Los Glaciares; 75 % de los turistas por pasos no habilitados, según Conaf). Video suelto, sin parte 2. 50,5 s.
   - IG media 18399837631230576 · FB reel 2409153909872678 (post 1528206300373932_122098531101591108) · archivo videos/2026-12-19-hielo.mp4
   - Paleta "refugio al amanecer" (ciruela, nieve lila, naranja frontera, limón, celeste hielo, rosa). Apertura: ZORRO CULPEO que pinta la frontera y frena al borde de un HUECO rectangular. Transición: AVALANCHA; dentro de la frase, la LÍNEA NARANJA cruza la pantalla. Carteles = placa de refugio con nieve y carámbanos que gotean; etiquetas = flecha de sendero. Subtítulos abajo con recuadro celeste. Botón SEGUIR con dedo + "1 conflicto nuevo por día".
