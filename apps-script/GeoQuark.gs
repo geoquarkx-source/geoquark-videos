@@ -25,7 +25,7 @@ const EMAIL = 'Baltasarmcaspani@gmail.com';
 const RAW = 'https://raw.githubusercontent.com/geoquarkx-source/geoquark-videos/main/';
 const PRIMERA_HORA = 11, ULTIMA_HORA = 22;
 const SUBIR_SOLO = true;            // false = solo te manda el mail para subirlos a mano
-const MAX_POR_DIA = 5;              // la API de YouTube permite ~6 subidas por día gratis
+const MAX_POR_DIA = 6;              // la API de YouTube permite ~6 subidas por día gratis (cupo de 10.000 unidades)
 const HORAS_PUBLICACION = [12, 14, 17, 19, 21];
 
 function shortsDelDia() {
@@ -39,6 +39,22 @@ function shortsDelDia() {
 
 function probarSubida() { subirShorts_(1, true); }
 
+// Sube TODOS los Shorts que faltan, hasta que se termine el cupo diario de YouTube (~6 por día).
+// Los que no entran hoy los sigue subiendo solo shortsDelDia() los días siguientes.
+function subirTodos() { subirShorts_(100, false); }
+
+// Hora de publicación más tardía que ya está programada en el canal (para no pisar horarios)
+function ultimoProgramado_() {
+  const ch = YouTube.Channels.list('contentDetails', { mine: true }).items[0];
+  const r = YouTube.PlaylistItems.list('contentDetails', { playlistId: ch.contentDetails.relatedPlaylists.uploads, maxResults: 50 });
+  const ids = r.items.map(it => it.contentDetails.videoId);
+  let max = 0;
+  if (ids.length) YouTube.Videos.list('status', { id: ids.join(',') }).items.forEach(v => {
+    if (v.status.publishAt) max = Math.max(max, new Date(v.status.publishAt).getTime());
+  });
+  return max;
+}
+
 function subirShorts_(cuantos, prueba) {
   const lista = JSON.parse(UrlFetchApp.fetch(RAW + 'videos/shorts/index.json?t=' + Date.now()).getContentText());
   const subidos = titulosEnYouTube_();
@@ -46,8 +62,10 @@ function subirShorts_(cuantos, prueba) {
     .sort((a, b) => (b.prioridad - a.prioridad) || (b.fecha < a.fecha ? -1 : 1)).slice(0, cuantos);
   if (!pend.length) return;
   const ahora = new Date(), hechos = [], errores = [];
-  let slot = 0;
+  let slot = 0, cupoAgotado = false;
+  const desde = Math.max(ahora.getTime() + 20 * 60 * 1000, prueba ? 0 : ultimoProgramado_() + 60 * 1000);
   pend.forEach(v => {
+    if (cupoAgotado) return;
     // horario: la próxima hora libre de HORAS_PUBLICACION (si ya pasaron todas, mañana)
     let cuando;
     if (prueba) cuando = new Date(ahora.getTime() + 60 * 60 * 1000);
@@ -56,7 +74,7 @@ function subirShorts_(cuantos, prueba) {
         const d = Math.floor(slot / HORAS_PUBLICACION.length), h = HORAS_PUBLICACION[slot % HORAS_PUBLICACION.length];
         const f = Utilities.formatDate(new Date(ahora.getTime() + d * 864e5), TZ, 'yyyy-MM-dd');
         cuando = new Date(f + 'T' + ('0' + h).slice(-2) + ':00:00-03:00'); slot++;
-        if (cuando.getTime() > ahora.getTime() + 20 * 60 * 1000) break;
+        if (cuando.getTime() > desde) break;
       }
     }
     try {
@@ -69,10 +87,14 @@ function subirShorts_(cuantos, prueba) {
       }, 'snippet,status', blob);
       try { YouTube.Thumbnails.set(v.miniatura ? r.id : null, UrlFetchApp.fetch(RAW + encodeURI(v.miniatura)).getBlob()); } catch (e) {}
       hechos.push('✅ ' + v.titulo + ' → ' + Utilities.formatDate(cuando, TZ, 'dd/MM HH:mm') + ' · https://youtu.be/' + r.id);
-    } catch (e) { errores.push('❌ ' + v.titulo + ': ' + e); }
+    } catch (e) {
+      if (/quota/i.test(String(e))) { cupoAgotado = true; return; }
+      errores.push('❌ ' + v.titulo + ': ' + e);
+    }
   });
   MailApp.sendEmail(EMAIL, 'GeoQuark · Shorts programados en YouTube (' + hechos.length + ')',
-    (hechos.join('\n') || 'Ninguno') + (errores.length ? '\n\nErrores:\n' + errores.join('\n') : '') +
+    (hechos.join('\n') || 'Ninguno') +
+    (cupoAgotado ? '\n\nSe terminó el cupo diario de YouTube: los que faltan se suben solos mañana a las 10.' : '') + (errores.length ? '\n\nErrores:\n' + errores.join('\n') : '') +
     '\n\nNo tenés que hacer nada. (Si en YouTube Studio aparecen "Bloqueados", avisale a Claude.)');
   if (!hechos.length && errores.length) throw new Error(errores[0]);
 }
