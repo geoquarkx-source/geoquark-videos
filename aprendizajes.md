@@ -323,3 +323,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Todo en unos 35 minutos: un render completo (6 min) y dos parches de 40 s. patch3d.py necesita la ruta COMPLETA de la carpeta de caché; si falla, no seguir con make.py stills, porque vuelve a renderizar todo.
 - En textos con tilde dentro de texturas 3D, dejar lugar arriba: la tilde de PANAMÁ se cortaba.
 - Pendiente: 50,3 s; la próxima, 6 frases y ≤45 s.
+
+## 2026-12-19 — reel Itaipú (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.727; Danstar 1.417; Bolivia 1.273; Campo de Hielo Sur 1.217; Quitasueño 276 en 2 h y media; Esequibo parte 1, 169 en 8 h y media. → Primer reel centrado en Paraguay, con la fórmula frontera + dato absurdo + noticia de la semana. Medir.
+- Gancho de misterio: el objeto de la pelea (la catarata) desaparece en pantalla antes de los 5 s.
+- Precio contado con algo de todos los días: una ducha de 10 minutos = una moneda y media. Reusable para cualquier precio de energía (kWh × 0,92).
+- Cantidades reales: 380 torres, 20 turbinas (10 y 10), 10 focos. Las comparaciones de volumen, con vasos iguales y alturas proporcionales.
+- Personajes reusables en itaipu.js: yac() (yacaré con sombrero pirí), tuc() (tucán con gorra), sold() (soldadito) y act() (una sola función de animación para todos).
+- Etiquetas: no ponerlas en y=1335 si el objeto importante está ahí; en vasos y columnas van arriba, en y=650. Segundo renglón con tilde: tamaño máximo 148.
+- par3d.py tardó 7 min; patch3d.py puede correr dos veces en paralelo sobre la misma carpeta si los tramos no mueven etiquetas. Todo en unos 35 minutos.
+- Pendiente: 48,9 s; seguir bajando a 45 s o menos. YouTube: medir si el título con "quedó bajo el agua" funciona.
