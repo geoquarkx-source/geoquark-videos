@@ -1,0 +1,3 @@
+for a in 0 20 40; do python3 full.py /tmp/claude-0/-home-claude-geoquark-videos/793d4b5b-66ee-5c89-8400-b7972fff819b/scratchpad/f$a.jpg $a $((a+20)) ; done > /tmp/claude-0/-home-claude-geoquark-videos/793d4b5b-66ee-5c89-8400-b7972fff819b/scratchpad/fa.log 2>&1 &
+for a in 60 80 100 120; do python3 full.py /tmp/claude-0/-home-claude-geoquark-videos/793d4b5b-66ee-5c89-8400-b7972fff819b/scratchpad/f$a.jpg $a $((a+20)) ; done > /tmp/claude-0/-home-claude-geoquark-videos/793d4b5b-66ee-5c89-8400-b7972fff819b/scratchpad/fb.log 2>&1 &
+wait; echo listo > /tmp/claude-0/-home-claude-geoquark-videos/793d4b5b-66ee-5c89-8400-b7972fff819b/scratchpad/hojas.ok
