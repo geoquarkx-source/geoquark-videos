@@ -15,7 +15,7 @@
 | 2026-12-15 | largo | The Line: qué pasó con la ciudad espejo de 170 km en el desierto (20:24) | — | — | ✅ subido (9MdP29IM_6o), programado 15/12 18:00 ARG |
 | 2026-12-18 | largo | Cómo sería mudarse a Marte (y por qué todavía no podés) (20:13) — produccion/2026-12-16-marte/youtube.json · videos/2026-12-18-marte.mp4 | — | — | ✅ subido (FOlsdzdL0Ek), programado 18/12 18:00 ARG |
 | 2026-12-19 | largo | Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo? (20:03) — produccion/2026-12-18-ormuz/youtube.json · videos/2026-12-19-ormuz.mp4 | — | — | ✅ subido (sdCI4tgLyw4), programado 19/12 18:00 ARG |
-| 2026-12-20 | largo | ¿Qué pasaría si la Tierra dejara de girar? Minuto a minuto (20:17) — produccion/2026-12-19-tierra-frena/youtube.json · videos/2026-12-20-tierra-sin-giro.mp4 | — | — | ✅ LISTO PARA SUBIR (terminado 19/12) |
+| 2026-12-20 | largo | ¿Qué pasaría si la Tierra dejara de girar? Minuto a minuto (20:17) — produccion/2026-12-19-tierra-frena/youtube.json · videos/2026-12-20-tierra-sin-giro.mp4 | — | — | ✅ subido (8YuabIAWE7g), programado 20/12 18:00 ARG |
 
 ## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
 1. Bukele en Haití (`videos/2026-12-13-bukele.mp4`) — el más actual, primero.
@@ -132,7 +132,7 @@
   - YouTube Short (lo sube Baltasar): título "El sobre secreto detrás de la pelea por el Esequibo ✉️" · descripción en videos/shorts/index.json · copia: videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.mp4
 
 ## 2026-12-19 (largo)
-### Largo para el 20/12 — "¿Qué pasaría si la Tierra dejara de girar? Minuto a minuto" (✅ LISTO PARA SUBIR)
+### Largo para el 20/12 — "¿Qué pasaría si la Tierra dejara de girar? Minuto a minuto" (✅ SUBIDO: 8YuabIAWE7g, programado 20/12 18:00 ARG; terminado 19/12)
 - Archivo videos/2026-12-20-tierra-sin-giro.mp4 (20:17, 1280x720) · youtube.json y miniatura.jpg en produccion/2026-12-19-tierra-frena · categoría 28 · fuentes/tierra-frena.md.
 - Tipo: "¿QUÉ PASARÍA SI...?" + ciencia (el anterior fue geopolítica). Elegido porque los Shorts de este tipo son de los más vistos en YouTube (Tierra sin giro 1.316, Luna 1.224). 114 frases, 15 capítulos, 132 escenas, 16,4 min de 3D.
 - Identidad visual "VELOCÍMETRO DEL PLANETA": cobalto noche, rosa eléctrico, limón, celeste y blanco; títulos en Anton con un reloj que se frena; arriba a la derecha velocidad de giro + reloj del experimento; abajo una Tierrita que gira. (NO repetir en los próximos 3 largos.)
