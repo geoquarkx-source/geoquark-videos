@@ -128,7 +128,7 @@ def over1(ctx, t):
     else: slab(ctx, t, AHO - .05, "¡Y AHORA SUMA", "+" + cnt(t, DIE - .3, DIE + .3, 0, 16) + " KM!", 92, 160, c2=SKY)
     if t > YA:
         for i, (n, s, c) in enumerate([("m0", "9,5 km", YEL), ("m1", "13,2 km", YEL), ("m2", "3,8 km", YEL)]):
-            x, y = at(n, t); poptag(ctx, t, YA + .3 + i * .2, s, x - 215, y - 10, 44, c, b=AHO)
+            x, y = at(n, t); poptag(ctx, t, YA + .3 + i * .2, s, x - 205, y - 10, 46, c, b=AHO)
         for i, (n, s) in enumerate([("m3", "+2 km"), ("m4", "+2,2 km"), ("m5", "+12 km")]):
             x, y = at(n, t); poptag(ctx, t, AHO + .15 + i * .18, s, x + 190, y - 10, 46, SKY)
     src(ctx, "Mongabay, 1/4/2026 · Ancho: 3 metros" if t < YA - .05 else "Zanjas y camellones de tierra · Marcas fuera de escala · The Clinic y 24 Horas, 9/12/2026", popk(t, a + .4))
@@ -142,7 +142,7 @@ def over2(ctx, t):
     else: slab(ctx, t, VIC - .05, "¡Y QUE PUEDE", "ATRAPAR VICUÑAS!", 92, 126)
     if t < CRI - .1:
         x, y = at("t1", t); poptag(ctx, t, ING + .1, "8.127", x, y + 70, 74, CREAM)
-        if t > BAJ: x, y = at("t2", t); v = cnt(t, BAJ, BAJ + .55, 8127, 1144); poptag(ctx, t, BAJ, v, x, 1362, 74, CREAM)
+        x, y = at("t2", t); poptag(ctx, t, ING + .25, "?", x, y + 70, 74, CREAM, b=BAJ - .05); poptag(ctx, t, BAJ + .5, "1.144", x, 610, 80, CREAM)
     src(ctx, "Según el Gobierno: 8 meses de 2026 contra los mismos de 2025 (24 Horas, 9/12)" if t < CRI - .05 else "Académicos de la U. Alberto Hurtado: bajó por la coordinación policial (La Tercera, 27/3)" if t < VIC - .05 else "Riesgo señalado por especialistas en fauna (Mongabay, 1/4/2026)", popk(t, a + .3))
 def over3(ctx, t):
     a = S[3]
