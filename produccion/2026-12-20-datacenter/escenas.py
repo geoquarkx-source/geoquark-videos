@@ -18,9 +18,11 @@ def bar(c, x, y, ww, hh, f, col, lab, val, k, lz=44, vz=70):
 
 # ============================ INTRO
 def gancho(c, t, A):
-    k = OUT(t, w("i1", "contesta") - .1, .35)
-    if k > 0: big(c, "¿A DÓNDE VIAJA", 1330, 330, 112, INK, k); big(c, "TU PREGUNTA?", 1330, 500, 128, YEL, k)
-sc3("i1", "viaje", lambda r: dict(shot="mano", sale=r(w("i1", "enviar") - .1), cam=[[0, [-.6, 2.7, 7.9], [1.9, 1.6, 0], 42], [9, [1.2, 2.5, 8.0], [1.9, 1.65, 0], 42]]), ov(("big", "¿MAGIA?", w("i1", "magia"), Y_, dict(x=1330, y=420, size=170)), f=gancho))
+    k = OUT(t, w("i1", "Tocás") - .15, .25); z = 1 + .03 * math.sin(t * 3)
+    if k > 0: c.save(); c.translate(W / 2, 260); c.scale(z, z); big(c, "¿A DÓNDE VIAJA", 0, -20, 120, INK, k); big(c, "TU PREGUNTA?", 0, 170, 150, YEL, k); c.restore()
+sc3("i1", "viaje", one("fibra", cam=[[0, [.9, .5, 4.6], [0, .35, 0], 58], [4, [-.8, .7, 5.6], [0, .5, 0], 58]]), gancho)
+sc3(("i1", "Tocás"), "viaje", lambda r: dict(shot="mano", sale=r(w("i1", "enviar") - .1), cam=[[0, [-1.6, 2.7, 7.2], [.5, 1.6, 0], 42], [3.4, [1.6, 2.5, 7.4], [1.1, 1.65, 0], 42]]), ov(("chip", "2 segundos", w("i1", "segundos") - .2, Y_, dict(x=1450, y=330, size=80))), cut="whip")
+sc3(("i1", "inteligencia"), "red", lambda r: dict(shot="cinta", w=[[.15 + i * .42, q] for i, q in enumerate(["Podés", "hacer", "una", "tortilla", "con", "papas"])], cam=[[0, [-3, 3.4, 10.4], [-.4, 1.9, 0], 46], [4, [1, 3.2, 9.6], [.2, 2, 0], 46]]), ov(("big", "¿MAGIA?", w("i1", "magia"), Y_, dict(size=170, y=270))), cut="zoom")
 sc3("i2", "viaje", one("mar"), ov(("big", "UN OCÉANO", w("i2", "océano"), Y_)), cut="zoom")
 sc3(("i2", "entró"), "edif", one("fuera", cam=[[0, [8, 2.4, 24], [8, 2, 6], 46], [2, [8.2, 1.7, 13], [8.3, 1.3, 5], 46]]), cut="whip")
 sc3(("i2", "pasó"), "rack", one("camioneta"), ov(("tag", "cam", "CAMIONETA", w("i2", "camioneta"), O_), ("tag", "rack", "UN ARMARIO", w("i2", "pasó") + .4, Y_, dict(dx=-90))), cut="up")
@@ -157,7 +159,7 @@ def a4(c, t):
     for i in range(12): rr(c, 60, 160 + i * 46, 780 - (i * 83) % 260, 16, 8, STEEL, .6)
     c.identity_matrix(); c.scale(l3.OW / W, l3.OH / H); x, y = 1180 + 70 * math.sin(t * .8), 590 + 30 * math.cos(t); line(c, [(x + 90, y + 90), (x + 240, y + 240)], INK, 44); disc(c, x, y, 170, INK); disc(c, x, y, 146, ICE, 1); T(c, "letra", x, y - 2, 70, INK, 1, anchor="c", font=FT, shadow=False); T(c, "chica", x, y + 64, 70, INK, 1, anchor="c", font=FT, shadow=False)
     for j, (s_, q, col) in enumerate([("dato de la propia empresa", "propia", YEL), ("nadie de afuera lo auditó", "auditó", ORG), ("no incluye fabricar los chips", "fabricar", RED), ("una tarea larga gasta mucho más", "larga", VIO)]): chip(c, s_, 110, 210 + j * 130, 54, col, K(t, w("a4", q) - .3), "l")
-sc3("a5", "obj", one("piscinas", sale=.15), ov(("cnt", 1451, w("a5", "1.451"), G_, dict(suf=" centros", lab="Estados Unidos, 2024", hasta=w("a5", "Más"), size=110)), ("cnt", 157, w("a5", "ciento"), B_, dict(suf=" piscinas por día", lab="394 millones de litros, con sus centrales", size=110)), ("nota", "S. Ren, UC Riverside · estudio sin revisión por pares, dic. 2026")))
+sc3("a5", "obj", one("piscinas", sale=.15, cam=[[0, [-8, 5, 24], [-2, 0, 10], 46], [4, [-18, 14, 34], [-2, 0, 2], 48], [10, [4, 30, 38], [0, 0, 0], 48], [16, [22, 12, 30], [2, 0, 2], 46]]), ov(("cnt", 1451, w("a5", "1.451"), G_, dict(suf=" centros", lab="Estados Unidos, 2024", hasta=w("a5", "Más"), size=110)), ("cnt", 157, w("a5", "ciento"), B_, dict(suf=" piscinas por día", lab="394 millones de litros, con sus centrales", size=110)), ("nota", "S. Ren, UC Riverside · estudio sin revisión por pares, dic. 2026")))
 @sc2("a6", "agua")
 def a6(c, t):
     for j, (n, q, col, gr) in enumerate([("ZONA LLUVIOSA", "lluviosa", BLUE, TEAL), ("ZONA SECA", "seca", ORG, h(0xd9a45a))]):
@@ -202,7 +204,7 @@ def w5(c, t):
         if k > .01: c.save(); c.translate(400 + j * 560, 500); c.scale(k, k); rr(c, -220, -230, 440, 460, 50, col); (rr(c, -130, -130, 260, 190, 20, WH), disc(c, 60, -80, 28, YEL), poly(c, [(-120, 50), (-40, -50), (20, 20), (60, -20), (120, 50)], GRD)) if j == 0 else (poly(c, [(-140, -60), (0, -150), (140, -60)], WH), [rr(c, -110 + i * 80, -40, 44, 100, 4, WH) for i in range(3)], rr(c, -140, 66, 280, 26, 4, WH)) if j == 1 else (rr(c, -150, -120, 300, 190, 20, WH), poly(c, [(-36, -75), (-36, 25), (56, -25)], VIO)); T(c, s_, 0, 180, 60, WH, 1, anchor="c", font=FT, shadow=False); c.restore()
 @sc2("w6", "menta")
 def w6(c, t):
-    x0, y0, ww, hh = 190, 800, 1180, 560; a = w("w6", "2030") - .6; f = ease(prog(t, S("w6") + .2, a + 1.2)); Y = lambda v: y0 - v / 1000 * hh; panel(c, 110, 160, 1330, 710, 1); [line(c, [(x0, Y(v)), (x0 + ww, Y(v))], STEEL, 3, .5) for v in (250, 500, 750, 1000)]
+    x0, y0, ww, hh = 190, 800, 1180, 560; a = w("w6", "2030") - .6; f = .5 * ease(prog(t, S("w6") - .2, S("w6") + 1.3)) + .5 * ease(prog(t, S("w6") + 2.2, a + 1.2)); Y = lambda v: y0 - v / 1000 * hh; panel(c, 110, 160, 1330, 710, 1); [line(c, [(x0, Y(v)), (x0 + ww, Y(v))], STEEL, 3, .5) for v in (250, 500, 750, 1000)]
     ys = [(2020, 270), (2022, 330), (2024, 415), (2025, 485), (2026, 560), (2028, 745), (2030, 950)]; X = lambda yr: x0 + (yr - 2020) / 10 * ww; pts = []
     for q in range(101): yr = 2020 + q / 10 * f; pts.append((X(yr), Y(float(np.interp(yr, *zip(*ys))))))
     poly(c, pts + [(pts[-1][0], y0), (x0, y0)], YEL, .5); past = [p_ for p_ in pts if p_[0] <= X(2025) + 1]; line(c, past, GRD, 14); (line(c, [p_ for p_ in pts if p_[0] >= X(2025) - 1], ORG, 14, 1, [26, 24]) if f > .5 else None); disc(c, *pts[-1], 20, INK); [T(c, str(yr), X(yr), y0 + 50, 38, INK, 1, anchor="c", shadow=False) for yr in (2020, 2025, 2030)]
@@ -239,11 +241,11 @@ sc3("v4", "obj", one("factura", s="FACTURA"), ov(("cnt", 29400, w("v4", "29.000"
 sc3("v5", "obj", one("factura", s="FACTURA", pasa=at("v5", "ayuda"), cam=[[0, [3.4, 3.2, 8.8], [0, 2.2, 0], 46], [12, [-4, 3.4, 9], [0, 2.2, 0], 46]]), ov(("tag", "dc", "TAMBIÉN PAGA", w("v5", "pagar"), G_, dict(dx=-60, hasta=w("v5", "Georgia"))), ("big", "−8,50 US$ por mes", w("v5", "aliviar"), G_, dict(size=100, sub="Georgia, 2029–2031, según el acuerdo", hasta=w("v5", "Depende"))), ("stamp", "DEPENDE DEL CONTRATO", w("v5", "contrato") - .4, O_, dict(size=96))))
 @sc2("v6", "marfil")
 def v6(c, t):
-    a = w("v6", "41") - .4; z = w("v6", "cuarenta") - .7 if 0 else V.w(ID["v6"], "cuarenta", 0) - .9; T(c, "3 DE NOVIEMBRE DE 2026", 110, 175, 56, GRD, K(t, S("v6")), font=FT, shadow=False)
+    a0 = S("v6") + .2; a = w("v6", "41") - .4; z = w("v6", "cuarenta") - .7 if 0 else V.w(ID["v6"], "cuarenta", 0) - .9; T(c, "3 DE NOVIEMBRE DE 2026", 110, 175, 56, GRD, K(t, S("v6")), font=FT, shadow=False)
     for i in range(41):
-        x, y = 150 + (i % 14) * 120, 300 + (i // 14) * 190; k = B(t, a + i * .03, .3)
+        x, y = 150 + (i % 14) * 120, 300 + (i // 14) * 190; k = B(t, a0 + i * .085, .3)
         if k <= .01: continue
-        m = B(t, z + i * .018, .25); no = i == 40; c.save(); c.translate(x, y); c.scale(k, k); rr(c, -46, -20, 92, 84, 12, GRA); rr(c, -54, -34, 108, 24, 10, INK); rr(c, -28, -27, 56, 8, 4, WH); pp = -62 + 26 * ease(prog(t, a + i * .03 + .3, a + i * .03 + .8)); c.restore()
+        m = B(t, z + i * .018, .25); no = i == 40; c.save(); c.translate(x, y); c.scale(k, k); rr(c, -46, -20, 92, 84, 12, GRA); rr(c, -54, -34, 108, 24, 10, INK); rr(c, -28, -27, 56, 8, 4, WH); pp = -62 + 26 * ease(prog(t, a0 + i * .085 + .3, a0 + i * .085 + .8)); c.restore()
         if m > .01: c.save(); c.translate(x, y + 24); c.scale(m, m); disc(c, 0, 0, 33, ORG if not no else BLUE); line(c, [(-14, 0), (-4, 12), (16, -12)], WH, 9); c.restore()
     cnt(c, t, 1560, 215, 80, 41, a + .4, 1, GRA, suf=" votaciones"); big(c, "EN 40 GANÓ LIMITARLOS", W / 2, 560, 120, ORG, K(t, V.w(ID["v6"], "cuarenta", 0) - .1)); nota(c, "resultados no oficiales · Ballotpedia")
 sc3("v7", "esp", lambda r: dict(shot="globo", lon=-98, giro=.0, pins=dict(vir=PN["vir"] + [.1, 0xff5a1f], tex=PN["tex"] + [.2, 0xff5a1f], ore=PN["ore"] + [.3, 0xff5a1f]), cam=[[0, [0, 14, 27], [0, 3, 0], 40], [r(w("v7", "mapa")), [0, 12, 26], [0, 2, 0], 40], [r(w("v7", "dónde")) + .4, [9, -7, 24], [2, -2, 0], 40]]), ov(("big", "¿DÓNDE?", w("v7", "dónde") - .2, Y_, dict(size=170))))
@@ -254,6 +256,7 @@ sc3("l1", "esp", lambda r: dict(shot="globo", lon=-72, giro=0, ps=1.3, pins={k: 
 @sc2("l1b", "marfil")
 def l1b(c, t):
     X = mapa(c, 0, -62, -14, 11.6, 1, (0, 0, 1060, H)); g = cairo.LinearGradient(860, 0, 1060, 0); g.add_color_stop_rgba(0, *CREAM, 0); g.add_color_stop_rgba(1, *h(0xfaf2e0), 1); c.set_source(g); c.rectangle(860, 0, 210, H); c.fill()
+    big(c, "¿QUIÉN VA PRIMERO?", 1450, 500, 74, YEL, K(t, S("l1b")) * OUT(t, w("l1b", "Brasil") - .5))
     for j, (n, v, lo, la, q, col, d) in enumerate([("Brasil", 37.3, -50, -14, "Brasil", TEAL, 0), ("Chile", 11.6, -71, -33, "Chile", ORG, 0), ("México", 11.6, -101, 21, "México", BLUE, 0), ("Argentina", 8.2, -64, -36, "Argentina", YEL, 0), ("Colombia", 7.1, -74, 4, "Colombia", VIO, 0)]):
         t0 = w("l1b", q) - .2; k = B(t, t0, .5)
         if k < .01: continue
@@ -272,7 +275,7 @@ sc3("m1", "obj", one("pelea"), ov(("tag", "tel", "TU TELÉFONO", w("m1", "teléf
 sc3("m2", "obj", one("pelea", gana=at("m2", "compran", -.2), cam=[[0, [1, 2.4, 5], [0, 1.6, 0], 42], [8, [4, 3, 8.6], [.6, 1.7, 0], 44]]), ov(("tag", "mem", "MEMORIA", w("m2", "memoria"), G_, dict(dy=-200, size=56, hasta=w("m2", "compran"))), ("big", "COMPRAN POR ADELANTADO", w("m2", "adelantado") - .3, O_, dict(size=84))))
 @sc2("m3", "menta")
 def m3(c, t):
-    a = w("m3", "quince") - .5
+    a = w("m3", "quince") - .5; big(c, "4.000 MODELOS", W / 2, 260, 110, YEL, K(t, w("m3", "cuatro") - .2) * OUT(t, a - .1))
     for j in range(5):
         k = B(t, S("m3") + .2 + j * .12, .4)
         if k > .01: x = 290 + j * 330; hh = 430; c.save(); c.translate(x, 560); c.scale(k, k); c.rotate(.04 * math.sin(t * 2 + j)); rr(c, -108, -hh / 2 + 10, 232, hh, 36, INK, .2); rr(c, -116, -hh / 2, 232, hh, 36, GRA); rr(c, -102, -hh / 2 + 16, 204, hh - 32, 24, [ICE, YEL, MINT, PINK, CREAM][j]); up = eout(prog(t, a + j * .12, a + j * .12 + .5)); rr(c, -92, -30, 184, 84, 18, WH); T(c, f"{int(200 + 30 * up)}", 0, 30, 62, RED if up > .5 else INK, 1, anchor="c", font=FT, shadow=False); (arrow(c, 0, 140, 0, 90, RED, 14) if up > .5 else None); c.restore()
@@ -319,7 +322,7 @@ def t3(c, t):
             if j == 0: glow(c, x, 470, 0, 220, YEL, .8 * k); disc(c, x, 470, 110, YEL, k); rr(c, x - 48, 570, 96, 74, 14, STEEL, k); [line(c, [(x - 46, 590 + i * 20), (x + 46, 590 + i * 20)], GRA, 6, k) for i in range(3)]
             else: rr(c, x - 190, 470, 380, 120, 40, RED, k); rr(c, x - 110, 390, 220, 110, 40, RED, k); rr(c, x - 90, 408, 180, 70, 22, ICE, k); [(disc(c, x + q_ * 110, 596, 46, INK, k), disc(c, x + q_ * 110, 596, 20, STEEL, k)) for q_ in (-1, 1)]
             T(c, s_, x, 750, 56, INK, k, anchor="c", font=FT, shadow=False)
-    big(c, "MÁS BARATO = SE USA MÁS", W / 2, 210, 86, YEL, K(t, w("t3", "barato") - .2) * OUT(t, a - .4)); big(c, "¿SE ARREGLA SOLO?", W / 2, 480, 120, TEAL, K(t, S("t3")) * OUT(t, w("t3", "Cuando") - .2))
+    big(c, "MÁS BARATO = SE USA MÁS", W / 2, 210, 86, YEL, K(t, w("t3", "Cuando")) * OUT(t, a - .4)); big(c, "¿SE ARREGLA SOLO?", W / 2, 480, 120, TEAL, K(t, S("t3")) * OUT(t, w("t3", "Cuando") - .2))
     if t > a - .2:
         for i in range(10): preg(c, 250 + (i % 5) * 350, 400 + (i // 5) * 270, 190 * B(t, a + i * .09, .35) + .5, t + i, [YEL, ORG, TEAL, BLUE, PINK][i % 5])
         big(c, "× 10", W / 2, 230, 150, RED, K(t, w("t3", "diez") - .1))

@@ -357,3 +357,18 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - El golpe final de una frase necesita al menos 0,9 s antes de la transición: se adelantó el VETO y se agregó una pausa de 0,5 s.
 - Todo en unos 30 minutos: dos renders 3D completos (6,5 min cada uno) y 2 min de armado.
 - Pendiente: 48,8 s; la próxima, 6 frases y ≤45 s.
+
+## 2026-12-20 — video largo "Centros de datos de IA" (para el 21/12): qué mejoró respecto de la Tierra sin giro
+- Estadísticas al momento (YouTube): Bukele 1.366 vistas, Tierra sin giro (Short) 1.313, Luna desaparece 1.223, Ormuz 966; los largos casi no tienen vistas todavía (carrera a la Luna 30, The Line 2). → Para los largos, la miniatura y el título importan más que nada: probar título con pregunta cotidiana y miniatura con personaje grande.
+- PROTAGONISTA 3D en todo el video: la Pregunta (O.preg() en _dc.js: walk, wave, fly, idle, susto). Da hilo, humor y escala. Para otros temas, inventar un personaje propio del tema.
+- CONTADOR REAL desde el play (consumo mundial ÷ segundos): promesa al principio y respuesta al final. Reusar con cualquier dato por año (barriles, nacimientos, basura).
+- Fondo CLARO de maqueta: se diferencia de los largos anteriores y todo se lee mejor con placas de color (big, chip, card, tag y cnt de este make.py; color de texto automático con fgof()).
+- `ov(...)`: las superposiciones se escriben como una lista de tuplas con la palabra exacta; 100 escenas en un solo archivo corto. `one(shot, ...)` + `at(clave, palabra)` para los parámetros 3D. Copiar esto.
+- Comparaciones 3D reusables en dc_obj.js: jacuzzi, asado, playa, botella, manta corta, piscinas, vasos, tele, microondas, bici/camión, enchufe, fila, soga, pelea, vías, termo, ducha, gato, acuífero, patagonia, factura, billetes. Edificios y energía en dc_edif.js (turbinas, nuclear, solar y eólica, torre de enfriamiento, barrio, obra, Finlandia).
+- prev.py con 20–30 tomas a 640x360 (menos de 1 minuto) antes de escribir las escenas: solo hicieron falta retoques chicos.
+- Tiempos (2 CPU): voz 25 min, 3D 41 min, composición 6 min, compresión 13 min. Total 2 h.
+- Para agregar una toma cuando ya está todo renderizado: renombrar scenes/sNN.mp4 y renderizar solo las que cambian y la siguiente.
+- Para esperar un proceso: pgrep -f "[m]ake.py" (con corchetes); si no, se encuentra a sí mismo.
+- La fuente Space Grotesk no tiene flechas (→ ↑). Fuentes propias en tools/assets/fonts (setup.sh las instala).
+- Primer cuadro: el protagonista en movimiento + título, nunca un objeto quieto.
+- Pendiente: más movimiento de personas (los personajes casi no caminan) y no repetir el barrio y el edificio con aire más de 3 veces.
