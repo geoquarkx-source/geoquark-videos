@@ -347,3 +347,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Un "riser_short" antes de los 0,5 s rompe mix_audio (empieza antes de cero): usarlo desde el segundo 1.
 - Todo en unos 30 minutos: render 3D completo (7,5 min), dos parches en paralelo (2 min) y armado (2 min).
 - Pendiente: 47,8 s; la próxima, ≤45 s.
+
+## 2026-12-20 — reel Esequibo, parte 2 (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.731; Danstar 1.427; Itaipú 1.286; Bolivia 1.276; Campo de Hielo Sur 1.221; San Ramón 1.185; Quitasueño 1.172; Telescopio chino 635 en 11 h y media; Esequibo parte 1, 223. → Cuatro de los cinco reels de frontera o conflicto del 18 y 19/12 pasaron los 1.100; los que no llegan son los históricos y los de ciencia pura.
+- Como la parte 1 rindió poco, la parte 2 abre con un dato nuevo que se entiende sola (1 barril por habitante + "le sugirieron ceder un pedazo") y el recap va DESPUÉS del gancho, en 4 s. Comparar contra la parte 1 para decidir si las series convienen.
+- "X por habitante" se muestra como un objeto que cae para cada muñequito. Reusable para deuda, armas, vacas, energía.
+- Personajes y objetos reusables en esequibo2.js: person() (vecino con brazos), barrel(), sign() (cartel con palo), tijeras, sello, mazo y herradura del Consejo de Seguridad.
+- Si el gancho tiene un mapa de pie, dejarlo debajo de y=560: el cartel lo tapaba.
+- El golpe final de una frase necesita al menos 0,9 s antes de la transición: se adelantó el VETO y se agregó una pausa de 0,5 s.
+- Todo en unos 30 minutos: dos renders 3D completos (6,5 min cada uno) y 2 min de armado.
+- Pendiente: 48,8 s; la próxima, 6 frases y ≤45 s.

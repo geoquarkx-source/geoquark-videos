@@ -93,8 +93,15 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-20
-- Reels publicados hoy: 0/5.
-- 09:45 ARG — 🎬 EN PRODUCCIÓN: reel "Esequibo, PARTE 2" (petróleo, Corte de La Haya y EE.UU.). Carpeta produccion/2026-12-20-esequibo2.
+- Reels publicados hoy: 1/5 (Esequibo parte 2).
+- 📌 SERIE "Esequibo": partes 1 y 2 publicadas. La **PARTE 3 se hace recién cuando la Corte de La Haya dicte el fallo** (sin fecha oficial; se espera entre ahora y comienzos de 2027). No hay otra serie pendiente para mañana.
+- 10:08 ARG — ✅ PUBLICADO reel "Esequibo, PARTE 2" (serie; geopolítica latinoamericana de actualidad: Guyana saca casi 1 barril por día por habitante; más de 60 piscinas olímpicas por día; parte del bloque, frente a la zona en disputa; Reuters: un funcionario de EE.UU. sugirió ceder una parte y Washington aclaró que su postura no cambió; Corte de La Haya con las dos posturas; Consejo de Seguridad y veto). 48,8 s.
+  - IG media 18236522998328199 · FB reel 1078903008554813 (post 1528206300373932_122099433021591108) · archivo videos/2026-12-20-esequibo-parte2.mp4
+  - Paleta "cereza y chocolate" (cereza, chocolate, rosa chicle, vainilla, ámbar, agua). Apertura: VECINOS con los brazos en alto y un barril que cae para cada uno + TIJERAS que cortan el mapa. Transición: BARRILES gigantes que ruedan con petróleo y gotas de color; dentro de la frase, TIJERETAZO en diagonal. Carteles = chapa de barril que chorrea; etiquetas = barrilito. Subtítulos abajo con recuadro rosa. "PARTE 2" fija arriba.
+  - 3D nuevo: tools/3d/models/esequibo2.js (vecinos y barriles, tijeras, bloque petrolero con plataforma, 63 piscinas que se llenan, reunión con alarma, sello, palacio con mazo, Consejo de Seguridad con barrera). Sin tramos 2D.
+  - Música: base afro, seed 351 (afro→synthwave→afro→trap). Voz 1.04. Audio mean -16,4 dB / max -0,7 dB.
+  - Calidad (vuelta 2): todo 9, sonido 8 (produccion/2026-12-20-esequibo2/critica.md).
+  - YouTube Short (lo sube Baltasar; conviene pronto, antes del fallo): título "Le sugirieron a este país ceder un pedazo de su territorio 🛢️" · descripción en videos/shorts/index.json · copia: videos/shorts/Le sugirieron a este país ceder un pedazo de su territorio.mp4
 
 ## 2026-12-19
 - 22:10 ARG — ✅ PUBLICADO reel "¿Por qué frenaron este telescopio?" (CART, San Juan, Argentina; ciencia/tecnología + pelea EE.UU.–China: plato de 40 m = 3 canchas de básquet, 90 % hecho, parado desde junio de 2025; zapatillas y afeitadoras sin declarar en el embarque retenido; sospecha de un comité del Congreso de EE.UU. y respuesta de China y la UNSJ; explicación del Gobierno; propuesta FARO: más países y China del 60 al 50 % del tiempo). Video suelto; el cierre anuncia la parte 2 del Esequibo. 47,8 s.
@@ -126,7 +133,7 @@
   - Música: base trap, seed 311 (trap→afro→trap→cinematic). Voz 1.04. Audio mean -16,3 dB / max -0,5 dB.
   - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 9, variedad 9, ilustrativo 9, sonido 8, exactitud 9, cierre 9 (produccion/2026-12-19-hielo/critica.md).
   - YouTube Short (lo sube Baltasar): título "La frontera entre Argentina y Chile tiene un agujero 🧊" · descripción en videos/shorts/index.json · copia: videos/shorts/La frontera entre Argentina y Chile tiene un agujero.mp4
-- 📌 SERIE PENDIENTE: "Esequibo" — falta la **PARTE 2, para el 20/12 a las 9:41** (petróleo, Corte de La Haya y EE.UU.; NO hacerla hoy). Recap de 3 s con el sobre. Datos base en fuentes/esequibo-parte1.md (verificar y actualizar). Reusar tools/3d/models/esequibo.js (carpincho cartero, mapa, balanza, plataforma).
+- (✅ hecha el 20/12) Serie "Esequibo" — la PARTE 2 era para el 20/12 a las 9:41 (petróleo, Corte de La Haya y EE.UU.; NO hacerla hoy). Recap de 3 s con el sobre. Datos base en fuentes/esequibo-parte1.md (verificar y actualizar). Reusar tools/3d/models/esequibo.js (carpincho cartero, mapa, balanza, plataforma).
 - 10:12 ARG — ✅ PUBLICADO reel "Esequibo, PARTE 1: el sobre secreto" (serie; geopolítica latinoamericana de actualidad: ≈160.000 km², dos tercios de Guyana, casi un Uruguay; laudo de París de 1899 con 2 británicos, 2 estadounidenses y 1 ruso; ≈90 % para Londres y sin motivos; memorándum de Mallet-Prevost publicado en 1949, después de su muerte; posturas de Venezuela y Guyana; fallo de la CIJ esperado a comienzos de 2027). 52,1 s.
   - IG media 18226135348357165 · FB reel 4508681209381372 (post 1528206300373932_122098405581591108) · archivo videos/2026-12-19-esequibo-parte1.mp4
   - Paleta "correo aéreo" (turquesa, crema, kraft, rojo lacre, azul tinta, mostaza). Apertura: CARPINCHO CARTERO sobre la pieza del Esequibo que se despega + contador 0→160.000 km². Transición: SOBRE de cuatro solapas con sello de lacre; dentro de la frase, banda diagonal de correo aéreo. Carteles = sobre con franjas que avanzan; etiquetas = estampillas. Subtítulos abajo con recuadro mostaza. "PARTE 1" fija arriba. Botón SEGUIR con dedo que lo toca.
