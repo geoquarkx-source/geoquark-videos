@@ -93,6 +93,7 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-19
+- 21:50 ARG — 🎬 EN PRODUCCIÓN: reel "El telescopio chino frenado en San Juan, Argentina" (CART; ciencia/tecnología + EE.UU.–China). Carpeta produccion/2026-12-19-telescopio.
 - 19:15 ARG — ✅ PUBLICADO reel "La catarata que 2 países se peleaban quedó bajo el agua" (Itaipú; geopolítica latinoamericana de actualidad, primer reel centrado en Paraguay: Saltos del Guairá, más del doble de agua que el Niágara, soldados en 1965, tapados en 14 días en 1982; 380 torres Eiffel; 87 % de la luz de Paraguay; acuerdo de tarifa que vence el 31/12/2026 con las dos posturas; 29 % cedido en 2025 a US$ 15,5/MWh de compensación = 1,5 centavos por una ducha). Video suelto. 48,9 s.
   - IG media 18591137551072883 · FB reel 2319027945366054 (post 1528206300373932_122098778751591108) · archivo videos/2026-12-19-itaipu.mp4
   - Paleta "selva y tierra colorada" (verde selva, tierra roja, papaya, rosa lapacho, amarillo eléctrico, agua). Apertura: YACARÉ y TUCÁN tironean una soga frente a siete saltos. Transición: HOJAS gigantes desde los costados; dentro de la frase, RAYO en zigzag. Carteles = compuerta con cortina de agua y hojas; etiquetas = foco. Subtítulos abajo con recuadro lima.
