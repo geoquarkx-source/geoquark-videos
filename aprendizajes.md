@@ -409,3 +409,10 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Cifras que no coinciden entre fuentes (60/65/70 % de dependencia): "más de la mitad".
 - Todo en unos 35 minutos: voz 1 min, 3D 5 min con 4 procesos, dos parches 2 min, render 2 min, armado 1 min.
 - 44 s con 7 frases y ~105 palabras: objetivo cumplido (≤45 s).
+
+## 2026-12-20 — REVISIÓN SEMANAL n.º 1 (14–20/12)
+- Detalle y reglas nuevas en PLAYBOOK.md ("Aprendizajes de la semana 14–20/12/2026"); prioridades al principio de temas.md; datos crudos en stats/2026-12-20/.
+- Reels del 14 al 20/12 (26): IG 19.931 vistas (mediana 1.098 por reel, contra 314 del 13/12) · FB 38.756 reproducciones (mediana 316, contra 228). Tiempo medio IG 18,3 s (12,2 el 13/12), FB 10,5 s (7,4).
+- Seguidores: IG 3 · FB 39 (5 al empezar la semana) · YouTube 27.
+- YouTube: 24 Shorts = 18.865 vistas; 5 largos = 39 vistas y 81 minutos. Los largos no despegan.
+- Herramientas nuevas: tools/semana.py (ranking semanal desde los JSON de Windsor) y tools/gancho.py (hoja de los primeros 3 s con checklist; probado con Zanja y Riemann).

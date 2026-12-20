@@ -123,3 +123,29 @@ Los reels tienen +1.000 vistas pero casi nadie sigue la cuenta (Instagram: 3 seg
 
 ## Efectos de sonido variados (pedido de Baltasar, 19/12)
 El "shh" (whoosh) igual en cada frase cansa. gq.mix_audio ahora elige solo efectos distintos (swish, click, tick, pop, blip, sparkle, slide, thump, glitch, chime, tape) en ~1 de cada 2 frases, sin repetir el anterior, y uno fuerte (boom, impact, riser corto, sweep_down, gong) en cada inicio de capítulo (pasá chapter_starts en los largos). En sfx manuales no repitas el mismo tipo dos veces seguidas; elegí el efecto según lo que pasa en pantalla (tick para contadores, thump para algo que cae, sparkle para un dato lindo, glitch para algo que falla).
+
+## Aprendizajes de la semana 14–20/12/2026 (revisión semanal n.º 1, datos de Windsor del 20/12)
+Datos guardados en `stats/2026-12-20/` (se analizan con `python3 tools/semana.py stats/2026-12-20`). Muestra chica (35 reels, 5 largos): son tendencias, no leyes.
+
+**Lo que dicen los números**
+- Instagram es "todo o nada": los reels quedan en ~1.100–1.750 vistas o se frenan en ~100–250. Lo que más los separa es el **skip rate** (cuánta gente lo pasa en el primer segundo): 0,30 de media en los que pasan las 1.000 vistas contra 0,42 en los que se frenan (correlación −0,53). El tiempo medio también ayuda (+0,54).
+- **Geopolítica latinoamericana con conflicto y nombre propio** es lo que rinde: 14 reels de fronteras/conflictos en LatAm, mediana de 1.220 vistas en IG; los de ciencia pura, mediana de 272; los "¿qué pasaría si…?" del primer día, 223 (salvo Túnel).
+- Facebook explota con muy pocos temas y le da igual la ciencia: los 5 que pasaron las 3.000 reproducciones (Amazonas 8.805, Guantánamo 7.248, Sea Lion 6.581, Bolivia 6.042, Zanja 3.476) son todos **"un país contra otro" + algo injusto, prohibido o absurdo** (cárcel, alquiler sin cobrar, armada sin mar, zanja, un río que se va). Su tiempo medio fue de 16,7 s contra 9 s de los demás. Esos 5 trajeron casi todos los seguidores de la página (5 → 39 en la semana).
+- Los reels de ciencia en Facebook se miran 4–7 s: no despegan nunca ahí.
+- La hora de publicación no mostró diferencias claras (hay buenos y malos en todas las franjas); no tocarla.
+- YouTube: los Shorts sacan ~1.000 vistas cada uno (96 % por el feed de Shorts), sin importar el tema. **Los 5 videos largos suman 39 vistas y 81 minutos vistos en total**: hoy no reciben impresiones. Con 2–30 vistas no hay retención que analizar (Marte: 2 vistas; la persona media vio el 10 %).
+- Los Shorts que más suscriptores trajeron fueron los del 13/12 con título corto y fuerte (Luna desaparece: 8).
+- Los 3 reels de Facebook del 13/12 a la noche (Cables, Taiwán, Agujero negro) y Hidrovía tienen 1–2 reproducciones: probablemente fallaron al publicarse. Revisar siempre que el reel de Facebook tenga reproducciones a las 2 h; si tiene 0–2, avisarle a Baltasar en el mail.
+
+**Qué se vio en los cuadros (3 mejores contra 3 peores)**
+- Mejores (Amazonas, Sea Lion, Bolivia): en el cuadro 0 hay UN objeto grande que ya se entiende (delfín en el río, plataforma petrolera, llama en un barco), el cartel nombra el conflicto en 5–6 palabras ("20 AÑOS DE CÁRCEL POR ESTO", "6.000 MARINOS ¿Y SIN MAR?") y a los 3 s aparece el país o el número.
+- Peores (Riemann e IA, Vera Rubin, Esequibo parte 1): fórmulas y texto chico de fondo, personajes de espaldas y el cuadro quieto 2 s (Riemann); una pelota de golf y un conejo que no dicen de qué se trata (Rubin: el telescopio recién aparece a los 3 s); "este país" sin decir cuál + "PARTE 1" encima del gancho (Esequibo 1, que quedó en 233 contra 1.216 de la parte 2).
+
+**Reglas desde el 21/12**
+1. **Más**: 3 de cada 5 reels del día son geopolítica latinoamericana con un "contra" claro (país vs. país, gobierno vs. empresa, ley vs. alguien) y algo injusto/prohibido/absurdo en la primera frase. Ver la lista priorizada al principio de `temas.md`.
+2. **Ciencia solo con conflicto o con Latinoamérica**: nada de ciencia "pura" (matemática, astronomía sin país). Si es ciencia, que tenga un rival (China vs. Japón, EE.UU. vs. China) o que pase en Latinoamérica (telescopio chino en San Juan rindió 1.054; Vera Rubin, 230).
+3. **Cuadro 0**: nombrar el país o el lugar en el cartel (no "este país"), un único objeto protagonista grande y moviéndose desde el cuadro 0, nada de fórmulas ni texto chico de fondo. Antes de publicar, correr `python3 tools/gancho.py videos/<reel>.mp4` y revisar la hoja con su checklist de 5 puntos (se suma a la nota de "Gancho" de la crítica).
+4. **"PARTE 1" no va en el gancho**: el cartel de serie aparece después de los 3 s (o chiquito en una esquina). La parte 1 tiene que funcionar como video suelto. Seguir haciendo partes 2 solo de los temas que pasaron las 1.000 vistas.
+5. **Dejar de hacer**: "¿qué pasaría si…?" de física genérica como reel (salvo que traiga un número enorme y cotidiano, como Túnel), temas sin país (Riemann, Rubin) y reels de "cómo funciona" sin conflicto.
+6. **Largos de YouTube** (sin cambiar el horario ni la frecuencia): que el tema sea la versión larga de un reel que ya funcionó (fronteras raras de Latinoamérica, Malvinas/Sea Lion, Bolivia y el mar, Amazonas), con título que nombre países y un conflicto ("Las 7 fronteras más raras de Sudamérica", "Por qué Bolivia todavía tiene Armada"). En la descripción de cada Short del mismo tema, poner el link al largo, y sugerirle a Baltasar en el mail que vincule el Short al largo con "Video relacionado" desde YouTube Studio (no se hace por API).
+7. Duración: seguir en ≤45 s; los reels que funcionaron tenían 44–48 s, así que la duración no es el problema, el gancho sí.

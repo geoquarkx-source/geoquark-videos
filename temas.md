@@ -1,5 +1,20 @@
 # Cola de temas (investigar siempre antes de usar: los datos cambian)
 
+## ⭐ PRIORIDAD (revisión semanal del 20/12: elegir de acá 3 de cada 5 reels)
+Lo que rindió: geopolítica latinoamericana con un "contra" claro y algo injusto, prohibido o absurdo (Amazonas, Sea Lion, Guantánamo, Bolivia, Zanja: 3.000–8.800 en Facebook y 1.150–1.750 en Instagram). Parecidos, en orden:
+1. Magallanes: la región de Chile que recibe casi todo cruzando Argentina (verificar el dato del gobernador).
+2. Los campos de minas que quedan en las fronteras de Latinoamérica (CNN, oct. 2026; hermano de la Zanja).
+3. Malvinas 1982: el papel de Chile (pedido en un comentario de IG; las dos miradas).
+4. Puerto de Chancay: EE.UU. y China se pelean por un puerto de Perú (verificar diciembre de 2026).
+5. Rincón de Artigas, parte 2 / Isla Brasilera (ya prevista para el 21/12).
+6. Perú y Bolivia: el nuevo paso fronterizo en la Amazonía y la cumbre del 22/12 (verificar).
+7. Estación espacial china de Neuquén (hermano del telescopio de San Juan, que rindió 1.054).
+8. Itaipú, parte 2: el Anexo C vence el 31/12/2026 (fecha concreta = noticia).
+9. Esequibo, parte 3: apenas salga el fallo de la Corte.
+10. Fronteras raras de Latinoamérica (serie fija): enclaves, islas compartidas, límites sin trazar.
+Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 si hubo captura; tierras raras de Brasil/Chile; Google en Uruguay; el cartel de US$ 25.000 millones en la Patagonia). Bajar de prioridad: matemática, astronomía sin país, "¿qué pasaría si…?" de física genérica.
+Largos de YouTube: versión larga de los reels que funcionaron (ej. "Las fronteras más raras de Sudamérica", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
+
 ## Geopolítica
 - Taiwán y los chips: TSMC ~70 % del mercado de fabricación por encargo (2025, TrendForce); Taiwán ~90 % de los chips lógicos más avanzados. Fábricas nuevas en EE.UU., Japón y Alemania. Tensión China–EE.UU. (contar ambas posturas).
 - Bukele en Haití, parte 2: por qué Haití llegó a esta crisis de pandillas (contexto histórico, fuerza de la ONU).
