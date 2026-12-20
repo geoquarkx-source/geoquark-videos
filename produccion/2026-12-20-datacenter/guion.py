@@ -76,7 +76,7 @@ G = [
 ("r5",None,"Otros van por lo *nuclear*. ¿Te suena Three Mile *Island*? Ahí pasó, en {1979|mil novecientos setenta y nueve}, el accidente nuclear más famoso de Estados Unidos. El reactor *vecino*, el que no se dañó, va a volver a encenderse. ¿Para quién? Para *Microsoft*. Apuntan a {2027|dos mil veintisiete}."),
 ("r5b",None,"¿Y el *sol*? ¿Y el *viento*? También. Son lo más rápido de instalar en muchos lugares. El problema es que estos edificios no *duermen*. A las tres de la mañana, sin sol, siguen pidiendo lo *mismo*. Por eso los acompañan con baterías… o con *gas*."),
 ("r6",None,"Y hay sustos. En julio de este año, en *Virginia*, falló una línea eléctrica. Y cerca de {3.800|tres mil ochocientos} megavatios de centros de datos se *desconectaron* solos, casi a la vez, para protegerse."),
-("r7",None,"Imaginá que en una pulseada, el otro te suelta la mano de *golpe*. Eso sintió la *red*. Los operadores tardaron *nueve* minutos en estabilizarla. No hubo apagón. Pero ya están cambiando las *reglas*."),
+("r7",None,"Imaginá que estás tirando de una *soga*, y del otro lado la sueltan de *golpe*. Eso sintió la *red*. Los operadores tardaron *nueve* minutos en estabilizarla. No hubo apagón. Pero ya están cambiando las *reglas*."),
 ("r8",None,"Y cuando hay que agrandar la red, aparece la pregunta *incómoda*. ¿Quién la *paga*?"),
 # 9
 ("v1","¿Lo querés de vecino?","Imaginá que golpean tu puerta. Quieren construir uno… a *tres* cuadras. ¿Qué *firmás*?"),
