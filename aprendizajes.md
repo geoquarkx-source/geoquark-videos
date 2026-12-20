@@ -396,3 +396,16 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Un terreno celeste entre dos ríos parece un lago: usar amarillo o verde.
 - Todo en unos 30 minutos: 3D completo 7 min, tres parches de 1 min, armado 2 min.
 - Pendiente: 47,4 s; la próxima, 6 frases y ≤45 s.
+
+## 2026-12-20 — reel Tierras raras de Japón (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.753; Zanja 1.311; Itaipú 1.297; Rincón de Artigas parte 1, 1.286 en 3 h (la parte 1 del Esequibo quedó en 233: el tema importa más que el formato de serie); Bolivia 1.277; Hielo Sur 1.223; Esequibo parte 2, 1.213; San Ramón 1.187; Quitasueño 1.181; Vaca de mar 1.141; Telescopio 1.046; Vera Rubin 230. → Se probó ciencia/tecnología CON conflicto (Japón vs. China) y número fuerte (6.000 m), como la vaca de mar (1.141). Medir contra los de frontera.
+- Starship vuelo 16 despegaba justo a la hora de esta corrida: no se hizo sin el resultado. Queda en temas.md para el 21/12.
+- Un mismo PERSONAJE (tanuki marinero) en los seis decorados da hilo; el rival (panda) aparece solo donde actúa China. critter() en tierrasraras.js arma los dos con el mismo esqueleto.
+- Profundidad: escena en CORTE con el caño de 40 unidades, marcas cada 1.000 m pintadas en el fondo y la cámara que baja; el contador del cartel acompaña la bajada.
+- Porcentaje "de cada 10": lingotes en una cinta que se vuelven rojos uno por uno (tick por lingote).
+- Mapa de cualquier región en minutos: geopandas naturalearth_lowres (viene instalado) → recortar con box() → _region.js; extruir por país con colores propios.
+- Transición de color plano = pantalla vacía: toda transición que tapa necesita patrón o bandas (seigaiha en la ola).
+- Un objeto 3D cerca del borde del encuadre vertical queda cortado: en vertical el ancho útil es ±(distancia × 0,26) a cada lado del centro.
+- Cifras que no coinciden entre fuentes (60/65/70 % de dependencia): "más de la mitad".
+- Todo en unos 35 minutos: voz 1 min, 3D 5 min con 4 procesos, dos parches 2 min, render 2 min, armado 1 min.
+- 44 s con 7 frases y ~105 palabras: objetivo cumplido (≤45 s).
