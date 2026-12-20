@@ -108,6 +108,7 @@
   - Música: base trap, seed 371 (trap→synthwave→trap→afro). Voz 1.04. Audio mean -16,4 dB / max -0,5 dB.
   - Calidad (vuelta 2): todo 9, sonido 8 (produccion/2026-12-20-artigas/critica.md).
   - YouTube Short (lo sube Baltasar): título "Uruguay dice que esta tierra de Brasil es suya 👀" · descripción en videos/shorts/index.json · copia: videos/shorts/Uruguay dice que esta tierra de Brasil es suya.mp4
+- 18:50 ARG — 🎬 EN PRODUCCIÓN: reel "Japón saca barro de 6.000 m para no depender de China" (tierras raras de Minamitorishima; ciencia/tecnología + geopolítica). Carpeta produccion/2026-12-20-tierras-raras.
 - 📌 SERIE "Uruguay–Brasil": falta la **PARTE 2, para el 21/12 (15:41; NO hacerla hoy)**: Isla Brasilera, la isla donde vivió un solo hombre (1964–2011), reclamada por Uruguay, en la triple frontera con Argentina. Abrir con ese dato, que se entienda solo, y el recap de 3 s DESPUÉS del gancho. Datos base en fuentes/rincon-artigas.md (buscar fuente directa del habitante). Reusar artigas.js (isla con niebla, ñandú, mapa).
 - Reels publicados hoy: 3/5 (Esequibo parte 2, Zanja de Chile, Rincón de Artigas parte 1). De los 2 que faltan, conviene 1 de ciencia/tecnología.
 - 📌 SERIE "Esequibo": partes 1 y 2 publicadas. La **PARTE 3 se hace recién cuando la Corte de La Haya dicte el fallo** (sin fecha oficial; se espera entre ahora y comienzos de 2027). 
