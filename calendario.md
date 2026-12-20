@@ -92,6 +92,10 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2026-12-20
+- Reels publicados hoy: 0/5.
+- 09:45 ARG — 🎬 EN PRODUCCIÓN: reel "Esequibo, PARTE 2" (petróleo, Corte de La Haya y EE.UU.). Carpeta produccion/2026-12-20-esequibo2.
+
 ## 2026-12-19
 - 22:10 ARG — ✅ PUBLICADO reel "¿Por qué frenaron este telescopio?" (CART, San Juan, Argentina; ciencia/tecnología + pelea EE.UU.–China: plato de 40 m = 3 canchas de básquet, 90 % hecho, parado desde junio de 2025; zapatillas y afeitadoras sin declarar en el embarque retenido; sospecha de un comité del Congreso de EE.UU. y respuesta de China y la UNSJ; explicación del Gobierno; propuesta FARO: más países y China del 60 al 50 % del tiempo). Video suelto; el cierre anuncia la parte 2 del Esequibo. 47,8 s.
   - IG media 18117648491242620 · FB reel 2788760008187730 (post 1528206300373932_122098877955591108) · archivo videos/2026-12-19-telescopio.mp4
