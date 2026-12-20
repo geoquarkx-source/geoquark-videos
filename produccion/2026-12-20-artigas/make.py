@@ -131,7 +131,7 @@ def part(ctx, t):
     """PARTE 1 fija arriba"""
     ctx.save(); ctx.translate(540, 152); ctx.rotate(-.02); gq.rrect(ctx, -178, -42, 356, 86, 43); ctx.set_source_rgba(*RED, 1); ctx.fill_preserve(); ctx.set_source_rgba(*CREAM, 1); ctx.set_line_width(8); ctx.stroke(); st(ctx, "PARTE 1", 0, 22, 58, CREAM); ctx.restore()
 def over0(ctx, t):
-    if t < PRO - .05: slab(ctx, t, -1, "BRASIL LEVANTÓ UN", "PARQUE GIGANTE", 92, 146, still=True)
+    if t < PRO - .05: slab(ctx, t, -1, "PARQUE GIGANTE,", "FRONTERA EN DISPUTA", 100, 130, still=True)
     elif t < URU - .05: slab(ctx, t, PRO - .05, "¿EL", "PROBLEMA?", 92, 160, c2=YEL)
     elif t < SUY - .05: slab(ctx, t, URU - .05, "URUGUAY DICE QUE", "PARTE DE LA TIERRA...", 92, 126, c2=SKY)
     else: slab(ctx, t, SUY - .05, "PARTE DE LA TIERRA", "¡ES SUYA!", 92, 172, c2=SKY)
@@ -140,12 +140,12 @@ def over1(ctx, t):
     a = S[1]
     if t < KM - .05: slab(ctx, t, a + .02, "ES EL RINCÓN", "DE ARTIGAS", 92, 156)
     elif t < BUE - .05: slab(ctx, t, KM - .05, "¡MIDE", cnt(t, KM, KM + 1.6, 0, 237) + " KM²!", 92, 170)
-    else: slab(ctx, t, BUE - .05, "¡MÁS GRANDE QUE", "BUENOS AIRES!", 92, 144, c2=YEL)
+    else: slab(ctx, t, BUE - .05, "¡MÁS QUE LA CIUDAD DE", "BUENOS AIRES!", 92, 144, c2=YEL)
     if t < KM - .3:
         x, y = at("uy", t); poptag(ctx, t, a + .25, "URUGUAY", x, min(y, 1340), 50, SKY, b=P["tri"] + .35)
         x, y = at("br", t); poptag(ctx, t, a + .35, "BRASIL", x, max(y, 640), 50, GRN, CREAM, b=P["tri"] + .35)
     if t > BUE + .3:
-        x, y = at("c1", t); poptag(ctx, t, BUE + .3, "237 km²", 800, y + 30, 58, LIME); x, y = at("c2", t); poptag(ctx, t, BUE + .45, "204 km²", 800, min(y - 20, 1350), 58, YEL)
+        poptag(ctx, t, BUE + .3, "237 km²", 835, 830, 60, LIME); poptag(ctx, t, BUE + .45, "204 km²", 835, 1325, 60, YEL)
     src(ctx, "Tamaño real en el mapa · Superficie: El Observador, 12/5/2026" if t < BUE - .05 else "Ciudad de Buenos Aires: Estadística y Censos (GCBA) · Misma escala, formas esquemáticas", popk(t, a + .4))
 def over2(ctx, t):
     a = S[2]
