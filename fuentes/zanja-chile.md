@@ -1,0 +1,10 @@
+# Fuentes — Chile: la zanja en la frontera con Perú y Bolivia (20/12/2026)
+- Segunda etapa del Plan Escudo Fronterizo, anunciada el 9/12/2026: 16,2 km más (zanja y camellón: Antofagasta 12, Tarapacá 2,2 de camellones, Arica y Parinacota 2). Primera etapa: más de 26,5 km (9,5 Arica · 13,2 Tarapacá · 3,8 Antofagasta). "Seguirá creciendo durante 2027". — The Clinic y 24 Horas, 9/12/2026. https://www.theclinic.cl/2026/12/09/gobierno-inicia-segunda-etapa-del-plan-escudo-fronterizo-contempla-162-kilometros-de-zanjas-en-arica-tarapaca-y-antofagasta · https://www.24horas.cl/actualidad/nacional/16-kilometros-de-nuevas-zanjas-y-camellones-en-el-norte-gobierno-escudo-fronterizo
+- Ingresos irregulares: 8.127 → 1.144 (−85,92 %), primeros ocho meses contra el mismo período de 2025; cifra del Gobierno (mismas notas).
+- Hasta 3 m de profundidad y 3 m de ancho; riesgo para vicuñas, suris, pumas, etc. ("trampa mortal", Solange Vargas, U. de Atacama). — Mongabay, 1/4/2026 (vía Terram). https://es.mongabay.com/2026/04/zanjas-kast-animales-humedales-altiplano-riesgo-plan-fronterizo-chile/ · 3 m también en Infodefensa, 23/4/2026.
+- Críticos: las barreras no frenan la migración; la baja se debe a coordinación policial y políticas integrales. — M. Rodríguez y T. Pascual, U. Alberto Hurtado / La Tercera, 27/3/2026.
+- Perú: zanja de ~200 m (2 × 2 m) en Santa Rosa, Tacna, para ampliar la plataforma de camiones; sin relación con la migración. — Gobierno Regional de Tacna, CNN Chile y Andina, marzo de 2026.
+- Minas: 177.725 antipersonales destruidas en todo Chile, fin del desminado 27/2/2020. — Convención de Ottawa, comunicado del 3/3/2020. Quedan zonas señalizadas con minas antitanque; una camioneta explotó en septiembre de 2026 a 280 m del límite con Perú (no se cuenta en el video porque hubo un muerto). — El Dínamo, 14/9/2026.
+- Frontera: ~170 km con Perú + ~860 km con Bolivia = ~1.030 km. — CIPER, 31/10/2025.
+- Cuenta propia: (26,5 + 16,2) ÷ 1.030 = 4,1 % ≈ 1 de cada 25 km.
+- Posturas de los vecinos (no entran en el guion): Perú dice que no le corresponde opinar mientras sea en territorio chileno (RPP); Bolivia dice respetar el plan (CNN Chile).
