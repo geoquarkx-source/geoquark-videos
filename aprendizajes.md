@@ -333,3 +333,17 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Etiquetas: no ponerlas en y=1335 si el objeto importante está ahí; en vasos y columnas van arriba, en y=650. Segundo renglón con tilde: tamaño máximo 148.
 - par3d.py tardó 7 min; patch3d.py puede correr dos veces en paralelo sobre la misma carpeta si los tramos no mueven etiquetas. Todo en unos 35 minutos.
 - Pendiente: 48,9 s; seguir bajando a 45 s o menos. YouTube: medir si el título con "quedó bajo el agua" funciona.
+
+## 2026-12-19 — reel Telescopio chino en San Juan (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.728; Danstar 1.420; Bolivia 1.276; Campo de Hielo Sur 1.220; San Ramón 1.185; Quitasueño 540 en 6 h; Itaipú 470 en 2 h y media (arranque más rápido que Quitasueño); Vera Rubin 228; Esequibo parte 1, 170. → Tocaba ciencia/tecnología: se eligió una con conflicto latinoamericano y un detalle absurdo, no espacio "puro". Comparar contra Vera Rubin, que también era un telescopio.
+- Un objeto técnico con CARA (ojos con párpados y nariz en el plato) sirve de protagonista todo el video: tele() + face() en telescopio.js. Un sombrero de espía y un birrete cuentan las dos posturas sin opinar.
+- El follow tiene un motivo concreto: "mañana, la parte 2 del Esequibo" (hay que cumplirlo el 20/12 a las 9:41).
+- Comparar superficies con canchas: 3 canchas de básquet ≈ un plato de 40 m (1.260 contra 1.257 m²).
+- Cuando una frase es la versión de una parte, el cartel también lo dice ("según el Gobierno, un tema de papeles").
+- Cifras que no coinciden entre medios (US$ 32 M o US$ 350 M): no se usaron.
+- La última búsqueda encontró la propuesta FARO (octubre–noviembre), que cambió el final del guion.
+- Personajes reusables: gua() (guanaco aduanero o universitario), pan() (panda con casco), agu() (águila con corbata); objetos: shoe(), razor(), plate(), crate().
+- Encuadre: dejar libre y<515 (cartel) y y=1418–1462 (fuente) para textos 3D; lo marcan los recuadros de prev.py.
+- Un "riser_short" antes de los 0,5 s rompe mix_audio (empieza antes de cero): usarlo desde el segundo 1.
+- Todo en unos 30 minutos: render 3D completo (7,5 min), dos parches en paralelo (2 min) y armado (2 min).
+- Pendiente: 47,8 s; la próxima, ≤45 s.
