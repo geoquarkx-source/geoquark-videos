@@ -384,3 +384,15 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Mapas: para que entre todo entre el cartel y los subtítulos (515–1400), alejar la cámara a ~30 de alto.
 - Voz en 1 min 20 s, 3D completo en 8 min, dos parches en 4 min, armado en 2 min. Corrida completa: 35 minutos.
 - Pendiente: 46,4 s; seguir bajando a 45 s o menos.
+
+
+## 2026-12-20 — reel Rincón de Artigas, parte 1 (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.747; Danstar 1.433; Itaipú 1.294; Zanja 1.280 en 2 h y media (arranque récord); Bolivia 1.277; Campo de Hielo Sur 1.223; Esequibo parte 2, 1.207; Quitasueño 1.181; Telescopio 997; Vera Rubin y Starship 230. → Los de frontera siguen en 1.100–1.750. Primer reel centrado en Uruguay y primera serie en la que la parte 2 cambia de lugar (una isla) en vez de seguir el mismo caso: medir si la parte 1 rinde más que la del Esequibo (233).
+- La parte 2 se muestra en los últimos 2 s (la niebla se abre y aparece la isla): el motivo para seguir se ve, no solo se dice.
+- Un error de mapas se explica con dos arroyos, el mismo cartel en los dos y mojones que saltan de uno al otro. Reusable para cualquier límite mal marcado.
+- Cuando la fuente no dice cuántos molinos están en la zona en disputa, guion y cartel dicen "parte de esa tierra" y la fuente aclara que 72 es el parque completo.
+- El primer cartel tiene que nombrar el conflicto ("frontera en disputa"), no solo el objeto.
+- Personajes y objetos reusables en artigas.js: nan() (ñandú con boina, corre y duerme), turb() (aerogenerador), fan() (vecino con boina y pañuelo), sheep(), house(), almanaque con años que corren, libro con candado, niebla.
+- Un terreno celeste entre dos ríos parece un lago: usar amarillo o verde.
+- Todo en unos 30 minutos: 3D completo 7 min, tres parches de 1 min, armado 2 min.
+- Pendiente: 47,4 s; la próxima, 6 frases y ≤45 s.
