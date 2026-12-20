@@ -101,6 +101,7 @@
   - Música: base electro, seed 361 (electro→cinematic→electro→synthwave). Voz 1.04. Audio mean -16,5 dB / max -0,5 dB.
   - Calidad (vuelta 2): todo 9, sonido 8 (produccion/2026-12-20-zanja/critica.md).
   - YouTube Short (lo sube Baltasar): título "Chile cava una zanja en la frontera… ¿y Perú también? 🚧" · descripción en videos/shorts/index.json · copia: videos/shorts/Chile cava una zanja en la frontera y Perú también cavó una.mp4
+- 15:50 ARG — 🟡 EN PRODUCCIÓN reel "Brasil puso un parque eólico en tierra que Uruguay reclama" (Rincón de Artigas). Video suelto, serie fija "Fronteras raras".
 - Reels publicados hoy: 2/5 (Esequibo parte 2, Zanja de Chile).
 - 📌 SERIE "Esequibo": partes 1 y 2 publicadas. La **PARTE 3 se hace recién cuando la Corte de La Haya dicte el fallo** (sin fecha oficial; se espera entre ahora y comienzos de 2027). No hay otra serie pendiente para mañana.
 - 10:08 ARG — ✅ PUBLICADO reel "Esequibo, PARTE 2" (serie; geopolítica latinoamericana de actualidad: Guyana saca casi 1 barril por día por habitante; más de 60 piscinas olímpicas por día; parte del bloque, frente a la zona en disputa; Reuters: un funcionario de EE.UU. sugirió ceder una parte y Washington aclaró que su postura no cambió; Corte de La Haya con las dos posturas; Consejo de Seguridad y veto). 48,8 s.
