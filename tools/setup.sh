@@ -12,4 +12,6 @@ fc-list | grep -q "Inter Display" || echo "AVISO: falta la fuente Inter Display"
 HERE="$(cd "$(dirname "$0")" && pwd)"
 ( cd "$HERE/3d" && [ -d node_modules/three ] || npm i --silent >/dev/null 2>&1 )
 [ -x /usr/bin/google-chrome ] || echo "AVISO: falta Chrome para el 3D"
+# fuentes propias del repo (tools/assets/fonts)
+mkdir -p ~/.local/share/fonts && cp -n "$HERE"/assets/fonts/*.ttf ~/.local/share/fonts/ 2>/dev/null; fc-cache -f >/dev/null 2>&1 || true
 echo "listo"

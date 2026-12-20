@@ -119,7 +119,7 @@ G = [
 ("t4",None,"Segunda: el calor se puede *regalar*. En *Finlandia* ya están listas las máquinas para llevar el calor de los centros de datos a las *casas*. Cubriría el {40|cuarenta} por ciento de la calefacción de una zona con *doscientos cincuenta mil* usuarios."),
 ("t5",None,"O sea: alguien hace una pregunta tonta en *Lima*… y en Finlandia, una abuela tiene la ducha *caliente*. Bueno, casi. Pero la idea es *hermosa*."),
 ("t6",None,"Y tercera: a veces, la {IA|i a} *ahorra*. El centro europeo del clima tiene un modelo que hace el pronóstico con unas *mil* veces menos energía que el método tradicional. No todo es pedirle fotos de *gatos* astronautas."),
-("t6b",None,"¿Y vos podés hacer algo? *Poco*, seamos sinceros. Esto no se arregla apagando el teléfono. Se arregla con datos *públicos*: cuánta agua, cuánta luz, de dónde sale. Hoy, en muchos lugares… ni el *intendente* lo sabe."),
+("t6b",None,"¿Y vos podés hacer algo? *Poco*, seamos sinceros. Esto no se arregla apagando el teléfono. Se arregla con datos *públicos*: cuánta agua, cuánta luz, de dónde sale. Hoy, muchas veces… esos números ni se *publican*."),
 ("t7",None,"Y ahora sí. Tu pregunta ya tiene *respuesta*. Es hora de *volver*."),
 # 14
 ("z0","El viaje de vuelta","Chip. Armario. Cable. *Océano*. Antena. Y ahí está, en tu mano: “Podés hacer una *tortilla*”. Todo eso… para una tortilla."),
