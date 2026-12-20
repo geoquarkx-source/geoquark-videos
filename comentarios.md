@@ -10,6 +10,9 @@ instagram | 18133744345880149 | pluuggstar | 2026-12-18 | (Bolivia, lo ganado en
 
 ## YouTube
 youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edit😂" en Si la Luna desapareciera) "jajaj 😂 gracias por pasar! ❤️"
+youtube | Ugwl7ugWxpmqVxiVTyV4AaABAg | @1x4milanesa4 | 2026-12-20 | (mano en el plasma, sol artificial) "jajaja mejor ni probar 😂… si algo lo toca, se enfría y se apaga 🔥"
+youtube | UgxY-YgjNDzZKbLGOvV4AaABAg | @luisdelare1031 | 2026-12-20 | (Groenlandia, "lo quiero") "buen punto el de ponerlos todos juntos… gracias por comentar! 🙌"
+youtube | Ugxe1axUbbjXt3m2HNJ4AaABAg | @urbanpeople8589 | 2026-12-20 | ("Gran información") "gracias!! qué bueno que te sirvió ❤️"
 
 ## Facebook (Windsor no permite responder: anotar para el informe)
 Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Baltasar diga si se usa. Pendientes sin responder:
@@ -44,3 +47,4 @@ Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Bal
 - 2026-12-18 21:50 ARG: respondidos 2 en IG (no había más). YouTube sin comentarios nuevos. Facebook: 5 anotados. Respondidos hoy: 2. Truco: pedir comment_* junto con media_id y date_from/date_to evita la copia vieja (caché de 12 h) y trae los comentarios nuevos.
 - 2026-12-19 12:45 ARG: IG y YouTube sin comentarios nuevos (los 5 de la semana ya tienen respuesta). Respondidos hoy: 0.
 - 2026-12-19 21:50 ARG: IG y YouTube sin comentarios nuevos (los 5 de la semana ya tienen respuesta). Respondidos hoy: 0.
+- 2026-12-20 12:50 ARG: respondidos 3 en YouTube (no había más); IG sin comentarios nuevos. Respondidos hoy: 3.

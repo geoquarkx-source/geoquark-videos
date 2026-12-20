@@ -94,8 +94,14 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-20
-- 12:55 ARG — 🎬 EN PRODUCCIÓN: reel "Chile cava una zanja en la frontera con Perú y Bolivia" (geopolítica latinoamericana de actualidad). Carpeta produccion/2026-12-20-zanja.
-- Reels publicados hoy: 1/5 (Esequibo parte 2).
+- 13:16 ARG — ✅ PUBLICADO reel "Chile cava una zanja en la frontera con Perú y Bolivia" (geopolítica latinoamericana de actualidad: segunda etapa del Plan Escudo Fronterizo desde el 9/12; hasta 3 m de hondo; 26,5 + 16,2 km; ingresos irregulares 8.127 → 1.144 según el Gobierno; críticas: no frena la migración y puede atrapar vicuñas; zanja peruana para camiones en Tacna; minas: antipersonales fuera en 2020, quedan antitanque; 4 % de ≈1.030 km). Video suelto. 46,4 s.
+  - IG media 18167318374499993 · FB reel 1670698974511804 (post 1528206300373932_122099583537591108) · archivo videos/2026-12-20-zanja.mp4
+  - Paleta "obra en el altiplano" (azul noche, amarillo maquinaria, naranja baliza, celeste, tierra, crema). Apertura: EXCAVADORA cavando en un corte del terreno + vicuña con casco que se asoma. Transición: PALA gigante que empuja una ola de tierra; dentro de la frase, CINTAS DE PELIGRO en diagonal. Carteles = valla de obra con franjas que corren y balizas; etiquetas = cartel vial con bulones. Subtítulos abajo con recuadro amarillo.
+  - 3D nuevo: tools/3d/models/zanja.js + _zanja.js (zanja con regla, mapa con la frontera en 25 tramos iguales, columnas con vicuña ascensor, zanja desde arriba, camiones en Tacna, corte con minas). Sin tramos 2D.
+  - Música: base electro, seed 361 (electro→cinematic→electro→synthwave). Voz 1.04. Audio mean -16,5 dB / max -0,5 dB.
+  - Calidad (vuelta 2): todo 9, sonido 8 (produccion/2026-12-20-zanja/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Chile cava una zanja en la frontera… ¿y Perú también? 🚧" · descripción en videos/shorts/index.json · copia: videos/shorts/Chile cava una zanja en la frontera y Perú también cavó una.mp4
+- Reels publicados hoy: 2/5 (Esequibo parte 2, Zanja de Chile).
 - 📌 SERIE "Esequibo": partes 1 y 2 publicadas. La **PARTE 3 se hace recién cuando la Corte de La Haya dicte el fallo** (sin fecha oficial; se espera entre ahora y comienzos de 2027). No hay otra serie pendiente para mañana.
 - 10:08 ARG — ✅ PUBLICADO reel "Esequibo, PARTE 2" (serie; geopolítica latinoamericana de actualidad: Guyana saca casi 1 barril por día por habitante; más de 60 piscinas olímpicas por día; parte del bloque, frente a la zona en disputa; Reuters: un funcionario de EE.UU. sugirió ceder una parte y Washington aclaró que su postura no cambió; Corte de La Haya con las dos posturas; Consejo de Seguridad y veto). 48,8 s.
   - IG media 18236522998328199 · FB reel 1078903008554813 (post 1528206300373932_122099433021591108) · archivo videos/2026-12-20-esequibo-parte2.mp4

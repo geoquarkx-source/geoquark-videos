@@ -372,3 +372,15 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - La fuente Space Grotesk no tiene flechas (→ ↑). Fuentes propias en tools/assets/fonts (setup.sh las instala).
 - Primer cuadro: el protagonista en movimiento + título, nunca un objeto quieto.
 - Pendiente: más movimiento de personas (los personajes casi no caminan) y no repetir el barrio y el edificio con aire más de 3 veces.
+
+## 2026-12-20 — reel Zanja de Chile (qué mejoró respecto del anterior)
+- Estadísticas al momento (IG, vistas): Amazonas 1.743; Danstar 1.430; Itaipú 1.290; Bolivia 1.277; Campo de Hielo Sur 1.223; Quitasueño 1.180; Esequibo parte 2, 1.150 en menos de 3 h (la parte 1 quedó en 233); Telescopio 852; Vera Rubin 230. → Una parte 2 funciona si abre con un dato nuevo que se entiende sola. Frontera + obra en marcha + noticia del mes: se eligió la zanja.
+- Giro doble: "Perú también cavó una" (humor) y "antes había minas" (sorpresa), y el dato que da escala (4 %) queda para el final.
+- Porcentaje de una frontera: partirla en 25 tramos iguales y encender 1. Reusable (BOR y CUT en _zanja.js).
+- Baja de una cifra: la mascota parada arriba de la columna baja como en un ascensor.
+- Nunca poner en pantalla un número provisorio en la columna equivocada (2026 mostraba 8.127 antes de bajar): usar "?".
+- Personajes y objetos reusables en zanja.js: vic() (vicuña con casco y ojos que se agrandan), exc() (excavadora con ciclo de cavar), truck(), strata() (corte del terreno), person() con casco.
+- patch3d.py NO actualiza las etiquetas si cambia la cámara: correr después anchors.py (2 min, render chico 108x192).
+- Mapas: para que entre todo entre el cartel y los subtítulos (515–1400), alejar la cámara a ~30 de alto.
+- Voz en 1 min 20 s, 3D completo en 8 min, dos parches en 4 min, armado en 2 min. Corrida completa: 35 minutos.
+- Pendiente: 46,4 s; seguir bajando a 45 s o menos.
