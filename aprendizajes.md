@@ -446,3 +446,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - VOZ EN PARALELO: gq.tts usa un solo núcleo (100 %). voz2.py llena la caché aud/bytext de atrás hacia adelante en el otro núcleo: la voz tardó la mitad.
 - Exactitud: revisar cada frase contra el texto completo de la fuente, no solo contra el resumen: "sin tratado, sin firma" era falso (el tratado de 1973 ya preveía la unión de Martín García y Timoteo Domínguez).
 - Bandera de Ecuador SIEMPRE con escudo (sin él es la de Colombia).
+
+## 2026-12-21 — reel Chile y Malvinas (qué mejoró respecto del anterior)
+- Tema sacado de un comentario de IG (pedido del 17/12) y con dos países que ya rindieron (Malvinas 1.158, Danstar 1.414): "un contra" (Chile neutral que ayuda a Inglaterra) + algo prohibido/absurdo (aviones pintados con colores de otro país). Medir si un tema pedido por la audiencia trae más comentarios.
+- Exactitud en historia sensible: cada afirmación atribuida en voz o en la etiqueta de fuente (Edwards, Matthei, Balza, Thatcher); se descartó el "radar apagado el 8 de junio" porque solo aparece en resúmenes sin fuente directa.
+- Personaje nuevo: cóndor con binoculares (alas = esferas aplastadas; las alas en caja se veían como tablas). Avión de juguete con librea intercambiable (u.liv('uk'|'cl')) + lluvia de pintura en tres colores = efecto "lo pintaron" en un cuadro.
+- Transición nueva TACHONES (franjas negras de documento censurado desde lados alternos) y cartel EXPEDIENTE con sello que golpea.
+- Mapa: Malvinas de cono_sur.json (sealion) a _malchi.js en un paso; el radar chico del mapa sin su cono 3D (u.beam.visible = s > .5) y un sector plano que barre.
+- Parche de cámara sin re-render completo: patch3d.py con dos tramos (gancho y carta) en ~2 min.
+- Tiempos con 2 núcleos: voz 1 min, 3D completo 5 min con 4 procesos, parche 2 min, render 3 min, armado 1 min. 44,2 s con 7 frases y ~120 palabras.
+- Comentarios 21/12 12:41: 3 respondidos; salteados 2 con insultos.

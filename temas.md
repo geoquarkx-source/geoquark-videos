@@ -4,10 +4,10 @@
 Lo que rindió: geopolítica latinoamericana con un "contra" claro y algo injusto, prohibido o absurdo (Amazonas, Sea Lion, Guantánamo, Bolivia, Zanja: 3.000–8.800 en Facebook y 1.150–1.750 en Instagram). Parecidos, en orden:
 1. (✅ hecho el 20/12 como "rehenes mutuos" Chile–Argentina) Parte 2 posible: si avanza el túnel de Magallanes o la ruta "Chile x Chile", o si hay otro corte en Punta Delgada. Reusar rehenes.js.
 2. Los campos de minas que quedan en las fronteras de Latinoamérica (CNN, oct. 2026; hermano de la Zanja).
-3. Malvinas 1982: el papel de Chile (pedido en un comentario de IG; las dos miradas).
+3. (✅ hecho el 21/12 como video suelto) Malvinas 1982: el papel de Chile. Parte 2 posible: el Beagle 1978 / Operación Soberanía en reel, o qué recibió Chile a cambio (Hunter, Canberra). Reusar chilemalv.js.
 4. Puerto de Chancay: EE.UU. y China se pelean por un puerto de Perú (verificar diciembre de 2026).
 5. Rincón de Artigas, parte 2 / Isla Brasilera (ya prevista para el 21/12).
-6. Perú y Bolivia: el nuevo paso fronterizo en la Amazonía y la cumbre del 22/12 (verificar).
+6. Perú y Bolivia: el nuevo paso fronterizo en la Amazonía y la cumbre del 22/12 (verificar). Gancho posible: los Convenios de Ilo (Bolivia Mar, 24/1/1992) los firmaron Alberto Fujimori y Jaime Paz Zamora, los padres de los presidentes que se reúnen ahora (Correo del Sur 2/8/2026); Perú ofreció Ilo, Matarani, Callao y Chancay el 27/11. OJO: Bolivia Mar ya salió en el reel de Bolivia (18/12) y en el largo de fronteras: usarlo solo como dato.
 7. (✅ hecho el 21/12 como PARTE 1 de "China en Sudamérica") Estación espacial china de Neuquén. PARTE 2 = puerto de Chancay (22/12, 9:41).
 8. Itaipú, parte 2: el Anexo C vence el 31/12/2026 (fecha concreta = noticia).
 9. Esequibo, parte 3: apenas salga el fallo de la Corte.
@@ -31,7 +31,7 @@ Largos de YouTube: versión larga de los reels que funcionaron (ej. "Las fronter
 
 - (17/12) Guantánamo, parte 2 (hecho el 17/12): retomar si llegan las tropas o si cambia algo entre EE.UU. y Cuba. Reusar guantanamo.js.
 - (19/12) Esequibo, parte 3: apenas salga el fallo. Antes decía: la CIJ dictaría sentencia entre ahora y enero de 2027 (muy buen tema apenas salga el fallo).
-- (17/12) Malvinas 1982: el papel de Chile (nace de un comentario de IG sobre "Margaret"; contar con las dos miradas).
+- (✅ 21/12) Malvinas 1982: el papel de Chile.
 - (17/12) Ormuz: minas y petroleros incendiados (Just Security 17/12); falla San Ramón bajo Santiago de Chile (EFE 17/12).
 
 - (18/12) Santa Rosa / Leticia, parte 2 (hecho el 18/12): retomar cuando se haga la cumbre Colombia–Perú (aplazada, sin fecha). Reusar amazonas.js.
