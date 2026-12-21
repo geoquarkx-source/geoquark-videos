@@ -1,0 +1,9 @@
+# La antena china de Neuquén — guion visual (serie "China en Sudamérica", PARTE 1)
+Paleta "estepa de noche y radar": índigo, violeta, durazno de atardecer, arena de estepa, verde radar fosforescente, rojo señal, dorado. Carteles = PANTALLA DE RADAR (vidrio verde oscuro con barrido, mini radar girando y barras de señal). Etiquetas = PIN DE SEÑAL (píldora con punto rojo y arcos). Transición: BARRIDO DE RADAR (haz verde que gira 360° y tapa/destapa con la grilla). Dentro de la frase: GLITCH de señal. Subtítulos abajo con recuadro verde. "CHINA EN SUDAMÉRICA · PARTE 1" chiquito arriba recién a los 3,3 s.
+0. Cuadro 0: antena de 35 m girando sobre la estepa al anochecer (anillos de señal verdes) + PICHE con auriculares arriba de una piedra, mirando a cámara; cartel "EN LA PATAGONIA ARGENTINA, CHINA TIENE ESTA ANTENA"; pin "NEUQUÉN". A los 3,5 s, glitch y plano general: regla amarilla y edificio de 12 pisos que crecen al lado (contador 0→35 m). "EE.UU. advierte": cámara cerca, los anillos se vuelven rojos.
+1. Mapa 3D de Argentina, el pin rojo cae en Neuquén y la cámara baja; corte a la estepa: 280 canchas que brotan en ondas desde la antena, cerco rojo (contadores 50 años y 280).
+2. Luna con cráteres: la sonda dorada baja con fuego en la cara oculta, sale el robot, señal en puntos verdes hasta la Tierra.
+3. Torta de 10 porciones (9 rojas/doradas, 1 celeste y blanca) que caen; la de Argentina se separa. Corte a la garita "CONTROL" vacía, silla que gira, cámara que mira para cualquier lado y "?".
+4. Documento "ACUERDO ESPACIAL ARGENTINA · EE.UU. 15/12/2026" que cae, lapicera y sello; la cámara sube y muestra la antena china detrás, que sigue girando (anillos rojos).
+5. Balanza dorada: CIENCIA (Luna + mini antena, bandera china) contra ESPIONAJE (oreja + "?", bandera de EE.UU.), se balancea; el piche mira de un lado al otro.
+6. Vuelta a la antena: "¿CIENCIA O ESPIONAJE?", botón SEGUIR con dedo + "MAÑANA, PARTE 2: EL PUERTO CHINO EN PERÚ".
