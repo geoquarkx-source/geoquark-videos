@@ -38,6 +38,7 @@ def flagbox(c, x, y, ww, code, k=1):
     else:
         cols = {"PE": (h(0xd91023), WH, h(0xd91023)), "GT": (h(0x4997d0), WH, h(0x4997d0))}[code]
         for i, col in enumerate(cols): c.rectangle(x + ww * i / 3, y, ww / 3 + 1, hh); c.set_source_rgba(*col, k); c.fill()
+    if code == "EC": c.save(); c.translate(x + ww / 2, y + hh * .48); c.scale(1, 1.35); disc(c, 0, 0, hh * .2, h(0x6b4a2a), k); disc(c, 0, 0, hh * .13, h(0x7fc8f8), k); c.restore(); poly(c, [(x + ww * .36, y + hh * .2), (x + ww / 2, y + hh * .26), (x + ww * .64, y + hh * .2), (x + ww / 2, y + hh * .32)], h(0x4a3a2a), k)
     if code == "BR": poly(c, [(x + ww / 2, y + hh * .1), (x + ww * .92, y + hh / 2), (x + ww / 2, y + hh * .9), (x + ww * .08, y + hh / 2)], h(0xffd91f), k); disc(c, x + ww / 2, y + hh / 2, hh * .22, h(0x1b3f9c), k)
     if code == "CL": c.rectangle(x, y, ww / 3, hh / 2); c.set_source_rgba(*h(0x0039a6), k); c.fill(); disc(c, x + ww / 6, y + hh / 4, hh * .08, WH, k)
     if code == "US":
@@ -157,7 +158,7 @@ mapa("f1", [("", None, 0, mc(-80, 8, 40)), ("f1", "Corte", 0, mc(-84, 11, 14))],
      o=ov(("big", "PARECE UN CHISTE", w("f1", "chiste"), Y_, dict(y=210, size=96, hasta=w("f1", "llegó"))), ("chip", "LLEGÓ A LA CORTE INTERNACIONAL", w("f1", "Corte"), I_, dict(y=210))))
 sc3("f2", "fr", lambda r: dict(shot="portillos", cam=[[0, -4, 9, 18, 0, 1, -8], [10, 4, 7, 15, 0, 1, -6]], lap=99, tropas=99, hito=[[0, 4, 3]]), ov(("tag", "cr", "COSTA RICA", w("f2", "Costa"), B_), ("tag", "ni", "NICARAGUA", w("f2", "Nicaragua"), B_, dict(dx=-100)), ("chip", "ISLA PORTILLOS", w("f2", "Portillos"), O_, dict(y=200)), ("chip", "PÁJAROS · BARRO · MANGLARES", w("f2", "Pájaros"), Y_, dict(y=780, size=44))), cut="whip")
 @sc2("f2b", "papel")
-def f2b(c, t): big(c, "COSTA RICA NO TIENE EJÉRCITO", W / 2, 300, 96, C_, K(t, w("f2b", "ejército") - .3)); cnt(c, t, W / 2, 560, 140, 1948, w("f2b", "1948") - .5, .8, R_, lab="lo abolió en", v0=1900); stamp(c, "RESPONDE CON ABOGADOS", W / 2, 840, prog(t, w("f2b", "abogados") - .1, w("f2b", "abogados") + .2), I_, 90)
+def f2b(c, t): big(c, "UN DETALLE IMPORTANTE", W / 2, 300, 96, Y_, K(t, S("f2b")) * OUT(t, w("f2b", "ejército") - .5, .25)); big(c, "COSTA RICA NO TIENE EJÉRCITO", W / 2, 300, 96, C_, K(t, w("f2b", "ejército") - .3)); cnt(c, t, W / 2, 560, 140, 1948, w("f2b", "1948") - .5, .8, R_, lab="lo abolió en", v0=1900); stamp(c, "RESPONDE CON ABOGADOS", W / 2, 840, prog(t, w("f2b", "abogados") - .1, w("f2b", "abogados") + .2), I_, 90)
 sc3("f3", "fr", lambda r: dict(shot="portillos", cam=[[0, -10, 5, 10, -4, 1.4, -2], [8, -2, 5, 11, -1, 1.6, -2], [14, 2, 4.4, 8, 1.5, 2.2, -2]], lap=r(w("f3", "mapa") - .3), error=99, tropas=r(S("f3") + .2), hito=[[0, 4, 3]]), ov(("cnt", 2010, w("f3", "2010"), Y_, dict(x=360, y=230, v0=1990, d=.8, size=100)), ("chip", "“LIMPIANDO UN CAÑO”", w("f3", "caño"), O_, dict(x=1400, y=230)), ("tag", "pantalla", "UN MAPA EN LÍNEA", w("f3", "mapa"), R_, dict(dx=120))), cut="zoom")
 sc3("f4", "fr", lambda r: dict(shot="portillos", cam=[[0, 1.5, 3.4, 5, 1.5, 1.9, -2.2], [8, 2.6, 3, 4, 1.5, 2, -2.2]], lap=-5, error=r(w("f4", "mal") - .4), tropas=-9, hito=[[0, 4, 1.4]], point=0, wow=r(w("f4", "mal"))), ov(("stamp", "EL MAPA ESTABA MAL", w("f4", "mal"), R_, dict(y=210, size=90, hasta=w("f4", "Costa") - .2)), ("chip", "LA EMPRESA RECONOCIÓ EL ERROR", w("f4", "reconoció"), I_, dict(y=780)), ("big", "A LA HAYA", w("f4", "Haya"), Y_, dict(y=210, size=110))), cut="whip")
 sc3("f5", "fr", lambda r: dict(shot="corte", cam=[[0, 4, 6, 14, 2, 3, -4], [6, 7, 4, 8, 6, 2.2, 1]], mazo=r(w("f5", "Rica") - .1), mapa=99, hito=[[0, 2, 5]]), ov(("cnt", 2015, w("f5", "2015"), Y_, dict(x=360, y=230, v0=2010, d=.6, size=100, hasta=w("f5", "2018"))), ("chip", "3 KM² PARA COSTA RICA", w("f5", "Rica"), B_, dict(x=1400, y=230))), cut="diag")
@@ -189,6 +190,8 @@ mapa("h2", [("", None, 0, mc(-78.3, -3.6, 18)), ("h2", "Cordillera", 0, mc(-78.3
 @sc2("h2b", "papel")
 def h2b(c, t):
     T(c, "LA ÚLTIMA GUERRA ENTRE DOS PAÍSES DE SUDAMÉRICA", W / 2, 200, 56, INK, K(t, S("h2b")), anchor="c", font=FT, shadow=False)
+    kv = K(t, S("h2b") + .2) * OUT(t, w("h2b", "cuatro") - .6, .3)
+    if kv > 0: flagbox(c, 430, 470, 380, "EC", kv); flagbox(c, 1110, 470, 380, "PE", kv); T(c, "VS", W / 2, 620, 110, RED, kv, anchor="c", font=FT, shadow=False); T(c, "ECUADOR", 620, 760, 48, INK, kv, anchor="c", font=FT, shadow=False); T(c, "PERÚ", 1300, 760, 48, INK, kv, anchor="c", font=FT, shadow=False); T(c, "1995", W / 2, 820, 80, INK, kv, anchor="c", font=FT, shadow=False)
     stamp(c, "CIFRAS EN DISCUSIÓN", W / 2, 360, prog(t, w("h2b", "discuten") - .1, w("h2b", "discuten") + .2), R_, 70)
     k0 = w("h2b", "cuatro") - .2; T(c, "4 PAÍSES GARANTES", W / 2, 540, 60, INK, K(t, k0), anchor="c", font=FT, shadow=False)
     for i, (cd, nm, wd) in enumerate((("AR", "Argentina", "Argentina"), ("BR", "Brasil", "Brasil"), ("CL", "Chile", "Chile"), ("US", "EE.UU.", "Unidos"))):

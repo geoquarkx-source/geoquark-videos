@@ -19,3 +19,20 @@ Arreglos de la vuelta 1 (los 3 más bajos: legibilidad, 3D, exactitud):
 - 3D: escudo en la bandera de Ecuador; sin árboles delante del km² de Tiwintza; Beagle con más luz y barcos ×1,7; cables del puente con cuaterniones; bandera de Brasil corrida.
 - Exactitud: guion de Martín García corregido ("queda como reserva natural"; "el tratado de 1973 ya había previsto qué hacer si las islas se juntaban") y voz regenerada.
 - 2D: muñequitos de 1950 más juntos; sellos del plebiscito y de "novedades" lejos de los subtítulos; "SOBERANÍA: PERÚ" no tapa "SERÍA PERUANO"; años sin punto de miles (1.961 → 1961); medalla del ranking con los países correctos (estaba invertida).
+
+## Vuelta 2 (video armado: hoja de 60 cuadros cada 21 s + tramos de 4 transiciones de capítulo, 0,3 s entre cuadros)
+| Criterio | Nota | Por qué |
+|---|---|---|
+| Gancho | 9 | Cuadro 0 con Hito, el cartel "UN PAÍS ADENTRO DE OTRO" y la cerca 3D en movimiento; a los 20 s ya están la Armada sin mar y el Beagle. |
+| Retención | 8 | Medalla #N siempre visible, repaso a la mitad, "quedan 3", y la n.º 1 prometida desde el segundo 20. |
+| Legibilidad | 8 | Nombres de países sobre el mapa; textos grandes con placa; 2D sin choques con los subtítulos. |
+| Movimiento | 8 | Ninguna toma quieta: cámara, Hito, olas, banderas; títulos con mojón que cae y tijera. |
+| 3D | 8 | 19 min de 3D (7 decorados nuevos + 8 reels en apaisado). Las tomas reusadas de los reels se ven bien en 16:9. |
+| Variedad | 9 | 122 escenas, 13 transiciones de capítulo distintas, 2D de posturas, barras, línea de tiempo, almanaque. |
+| Ilustrativo | 9 | Cada dato tiene su objeto o su gráfico. |
+| Sonido | 8 | Voz −17,6 dB de media, pico −0,7 dB; música por capítulo; efectos en títulos y datos. |
+| Exactitud | 9 | Frases revisadas contra fuentes/fronteras-largo.md; cifras discutidas dichas como "decenas" o "más o menos 8 de cada 10". |
+| Originalidad | 9 | Ranking + personaje propio + mapa 3D con pines. |
+
+Arreglos de la vuelta 2: "Costa Rica no tiene ejército" y "la última guerra" tenían 2–3 s de pantalla vacía al empezar (ahora: "UN DETALLE IMPORTANTE" y Ecuador VS Perú 1995); la bandera de Ecuador en 2D también lleva escudo. Cámaras nuevas en a5 (puente) y b6 (frontera seca), que quedaban tapadas por cables y una bandera.
+Pendiente para otro largo: la tarjeta de título deja la mitad derecha vacía; los títulos podrían tener un objeto 3D del capítulo detrás.
