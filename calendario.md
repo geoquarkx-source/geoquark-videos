@@ -191,9 +191,14 @@
   - YouTube Short (lo sube Baltasar): título "El sobre secreto detrás de la pelea por el Esequibo ✉️" · descripción en videos/shorts/index.json · copia: videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.mp4
 
 ## 2026-12-21 (largo)
-### Largo para el 22/12 — "Las 12 fronteras más absurdas de América Latina" (🎬 EN PRODUCCIÓN desde el 21/12 10:18 ARG; carpeta produccion/2026-12-21-fronteras)
-- Tipo: GEOPOLÍTICA LATINOAMERICANA en formato RANKING (cuenta regresiva del 12 al 1). El largo anterior fue tecnología (centros de datos). Es la versión larga de los reels que mejor funcionaron (fronteras, Bolivia, Amazonas, Hielo Sur), como pide la revisión semanal. Gancho de actualidad: el 22/12 se cumplen 48 años de la noche del Beagle (1978).
-- Fuentes: fuentes/fronteras-largo.md + las de cada reel (hielo-sur, rincon-artigas, bolivia, amazonas-santa-rosa, rehenes, quitasueno, esequibo).
+### Largo para el 22/12 — "Las 12 fronteras más absurdas de América Latina (una casi fue guerra)" (✅ LISTO PARA SUBIR — terminado 21/12 13:15 ARG; la tarea de las 05:21 lo sube)
+- Archivo videos/2026-12-22-fronteras.mp4 (20:51, 1280x720, 89 MB, audio −17,7 dB / −0,5 dB) · youtube.json y miniatura.jpg en produccion/2026-12-21-fronteras · categoría 25 · fuentes/fronteras-largo.md (+ las de los reels).
+- Tipo: GEOPOLÍTICA LATINOAMERICANA en formato RANKING (cuenta regresiva del 12 al 1; el anterior fue tecnología). Versión larga de los reels que mejor funcionaron. Gancho de calendario: el 22/12 se cumplen 48 años de la noche del Beagle (1978). 113 frases, ~3.550 palabras, 14 capítulos, 122 escenas, 19 min de 3D.
+- Identidad visual "PAPEL DE ATLAS": pergamino, azul prusia, rojo frontera, mostaza, oliva, lila; títulos en Bitter Atlas (slab serif, nueva). Protagonista: HITO, un mojón de frontera con ojos y patas que salta por el mapa 3D. Arriba a la derecha, medalla del ranking (#N + los dos países); abajo, frontera punteada con 12 mojones. Títulos: mojón con el número que cae + línea punteada que corta una tijera. 13 transiciones de capítulo distintas. (NO repetir en los próximos 3 largos.)
+- 3D: modelo nuevo tools/3d/models/fr.js (mapa de América Latina, Tiwintza, Martín García, Portillos, Oyapoque, Beagle, Corte de La Haya) + 45 tomas reusadas de 8 reels con reuse.py.
+- Música: base cinematic, seed 1222, una sección por capítulo (cinematic, afro, lofi, synthwave, afro, electro, trap, afro, cinematic, electro, synthwave, trap, cinematic, lofi). Voz latina (es-419), 1.04.
+- Calidad (vuelta 2): todo en 8 o más (critica.md).
+- Para el Short del mismo tema: el reel "Chile y Malvinas" y los de fronteras pueden llevar en la descripción el link al largo cuando esté publicado.
 
 ## 2026-12-20 (largo)
 ### Largo para el 21/12 — "¿Qué pasa cuando le preguntás algo a una IA? Seguimos el viaje en 3D" (✅ SUBIDO A YOUTUBE el 21/12 05:22 ARG: tBOuwQ8SaK8 · https://www.youtube.com/watch?v=tBOuwQ8SaK8 · privado, se publica solo el 21/12 a las 18:00 ARG; terminado 20/12 12:20)
