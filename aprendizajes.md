@@ -456,3 +456,6 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Parche de cámara sin re-render completo: patch3d.py con dos tramos (gancho y carta) en ~2 min.
 - Tiempos con 2 núcleos: voz 1 min, 3D completo 5 min con 4 procesos, parche 2 min, render 3 min, armado 1 min. 44,2 s con 7 frases y ~120 palabras.
 - Comentarios 21/12 12:41: 3 respondidos; salteados 2 con insultos.
+- Tiempos (2 CPU): voz 50 min (25 con dos procesos), 3D 19 min de video en 85 min con 2 procesos (≈ 0,3 s por cuadro; los tramos de amazonas.js, 0,7–0,9 s), composición 9 min, mezcla y compresión 17 min. Total ≈ 3 h.
+- Para no perder el 3D: después de lanzar el render completo, los cambios van solo en escenas.py (parámetros de una escena = se re-renderiza solo esa). Un cambio en el .js del modelo invalida TODAS sus tomas.
+- Las pantallas 2D tienen que tener algo desde el primer cuadro (dos casos con 2–3 s vacíos esperando la palabra clave).
