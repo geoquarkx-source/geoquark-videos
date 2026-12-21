@@ -427,3 +427,13 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - 44,6 s con 7 frases y ~120 palabras.
 - Comentarios: hoy 6 respondidos (3 a las 12:41, 3 a las 21:41). Uno pidió "qué IA usás": respuesta honesta.
 
+
+## 2026-12-21 — reel Antena china de Neuquén, PARTE 1 (qué mejoró respecto del anterior)
+- Tema con la regla nueva: "un contra" (China vs. EE.UU. en suelo argentino) + noticia de la semana (acuerdo espacial Argentina–EE.UU. del 15/12 que no toca la antena) + hermano del telescopio de San Juan (1.054). Primera serie que cambia de país en la parte 2 (Neuquén → Chancay).
+- Exactitud: "nadie la supervisa" era más fuerte que la fuente (el gobierno dice que CONAE, Enacom y Neuquén controlan); se cambió a "el informe denuncia que no hay supervisión" y se rehízo la voz ANTES del render 3D (los tiempos dependen de la voz). Revisar cada frase contra la fuente antes de lanzar par3d.
+- Personaje nuevo: piche (armadillo) con auriculares y antenita = "el que escucha". Sobre una piedra en el cuadro 0, así la cara queda arriba de los subtítulos; si la cámara sube en el gancho, el personaje baja y queda tapado.
+- Cartel tipo pantalla de radar: la primera línea chica choca con el radar y las barras si pasa de ~620 px; maxw=620.
+- Transición nueva BARRIDO DE RADAR (sector que gira 360° con grilla) y glitch de bandas dentro de la frase (numpy roll por franjas).
+- Comparación de superficie: 200 ha = 280 canchas de 105×68 m en una grilla 20×14 que brota en ondas desde el centro.
+- Tiempos con 2 núcleos: voz 1 min, 3D 7–8 min con 4 procesos (dos veces), render 3 min, armado 1 min.
+- Pendiente: 48 s (7 frases, ~125 palabras); la próxima, ~105 palabras para quedar en 45 s.
