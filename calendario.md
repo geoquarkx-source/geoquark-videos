@@ -93,6 +93,9 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2026-12-21
+- 09:45 ARG — 🎬 EN PRODUCCIÓN: reel "La antena china de Neuquén" (serie nueva "China en Sudamérica", PARTE 1; la PARTE 2 sería el puerto de Chancay). Carpeta produccion/2026-12-21-neuquen.
+
 ## 2026-12-20
 - 22:14 ARG — ✅ PUBLICADO reel "Para ir a su propio sur, Chile pasa por Argentina" (geopolítica latinoamericana, serie fija "Fronteras raras": Chile no tiene ruta continua por su territorio hasta Magallanes, la Carretera Austral termina en Villa O'Higgins y por Argentina son más de 20 h; Argentina llega a Tierra del Fuego cruzando Chile y el estrecho en barcaza (~2.150 personas por día); corte de camioneros chilenos de abril de 2021 con 614 camiones varados; proyecto "Chile x Chile" del 3/12/2026, ~700 km por construir y críticos que hablan de 100 años; túnel de ~3,7 km propuesto por Magallanes). Video suelto. 44,6 s.
   - IG media 18097933190207412 · FB reel 1183780827475781 (post 1528206300373932_122099949663591108) · archivo videos/2026-12-20-rehenes.mp4
