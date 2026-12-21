@@ -459,3 +459,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Tiempos (2 CPU): voz 50 min (25 con dos procesos), 3D 19 min de video en 85 min con 2 procesos (≈ 0,3 s por cuadro; los tramos de amazonas.js, 0,7–0,9 s), composición 9 min, mezcla y compresión 17 min. Total ≈ 3 h.
 - Para no perder el 3D: después de lanzar el render completo, los cambios van solo en escenas.py (parámetros de una escena = se re-renderiza solo esa). Un cambio en el .js del modelo invalida TODAS sus tomas.
 - Las pantallas 2D tienen que tener algo desde el primer cuadro (dos casos con 2–3 s vacíos esperando la palabra clave).
+
+## 2026-12-21 — reel Isla Brasilera, PARTE 2 de Uruguay–Brasil (qué mejoró respecto del anterior)
+- Parte 2 con la regla 4: el gancho se entiende solo (lugar + conflicto: "ISLA BRASILERA: 1 HABITANTE, 2 DUEÑOS") y el recap de la parte 1 va a los 5,4 s (mapa con el Rincón y el ñandú, paneo a la isla). La primera versión del cartel ("1 SOLO HABITANTE") no tenía conflicto: tools/gancho.py lo marcó y se cambió con un re-render de solo la escena 0.
+- Un solo decorado grande (el río) usado en 4 frases con eventos distintos (bandera que cae, aro en la boca, río que se ilumina, candado, incendio, barcos, bote, atardecer) + 2 decorados chicos: menos modelado y el espectador reconoce el lugar. Algo nuevo cada 2–3 s igual.
+- Rollo que se despliega sin deformar el texto: mover texture.repeat.y/offset.y junto con la escala del plano.
+- Árboles: en escena con casa + personaje, nada de árboles entre la cámara y el protagonista (en la primera prueba los tapaban del todo).
+- Fuente con discrepancia (1964 vs 1965) → el guion dice "más de 40 años".
+- Tiempos con 2 núcleos: voz 1 min, 3D 5,5 min con 4 procesos, render 3 min, final 1 min. 45,3 s con 7 frases y ~138 palabras.
