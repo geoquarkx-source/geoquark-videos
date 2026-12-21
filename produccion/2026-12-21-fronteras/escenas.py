@@ -102,7 +102,7 @@ def b3b(c, t):
     T(c, "HABITANTES DE MARTÍN GARCÍA", 150, 190, 58, INK, K(t, S("b3b")), font=FT, shadow=False); k1 = K(t, w("b3b", "1950")); k2 = K(t, w("b3b", "Hoy"))
     if k1 > 0:
         T(c, "1950", 150, 330, 70, RED, k1, font=FT, shadow=False)
-        for i in range(50): person(c, 360 + (i % 25) * 56, 340 + (i // 25) * 120 + 20 * (1 - K(t, w("b3b", "1950") + i * .02, .3)), 90, shirt=[RED, BLUE, YEL, TEAL][i % 4], t=t + i)
+        for i in range(50): person(c, 330 + (i % 25) * 50, 340 + (i // 25) * 120 + 20 * (1 - K(t, w("b3b", "1950") + i * .02, .3)), 90, shirt=[RED, BLUE, YEL, TEAL][i % 4], t=t + i)
         T(c, "≈ 5.000", 1820, 330, 70, INK, k1, anchor="r", font=FT, shadow=False)
     if k2 > 0: T(c, "HOY", 150, 720, 70, RED, k2, font=FT, shadow=False); person(c, 400, 790, 110, shirt=TEAL, t=t); T(c, "≈ 120", 1820, 720, 70, INK, k2, anchor="r", font=FT, shadow=False); T(c, "cada muñequito = 100 personas", 1820, 830, 34, DIM, k2, anchor="r", shadow=False)
     nota(c, "Fuentes: Presidencia de Uruguay; prensa argentina")
@@ -196,7 +196,7 @@ def h2b(c, t):
         if k > 0: c.save(); c.translate(x + 120, 700 + 60 * (1 - eout(k))); flagbox(c, -120, -75, 240, cd, k); c.restore(); T(c, nm, x + 120, 830, 44, INK, k, anchor="c", shadow=False)
     nota(c, "Primicias, 26/1/2025")
 sc3("h3", "fr", lambda r: dict(shot="tiwintza", cam=[[0, 0, 12, 18, 0, 0, 0], [9, 3, 7, 10, 0, .5, 0]], cerca=r(w("h3", "kilómetro") - .6), ec=r(w("h3", "Tiwintza") - .2), obel=r(w("h3", "Tiwintza")), hito=[[0, 4.6, 4.6]], wow=r(w("h3", "Perú"))), ov(("chip", "PAZ DE BRASILIA · 1998", w("h3", "Brasilia"), I_, dict(y=200)), ("stamp", "ÚNICA EN EL MUNDO", w("h3", "única"), R_, dict(x=1450, y=300, size=70)), ("tag", "cerca", "1 KM²", w("h3", "kilómetro"), Y_), ("big", "DENTRO DE PERÚ", w("h3", "Perú"), R_, dict(y=780, size=86))), cut="zoom")
-sc3("h4", "fr", lambda r: dict(shot="tiwintza", cam=[[0, 1, 5, 9, 0, 3, 0], [9, 3, 4, 8, 1.6, 2, 1]], cerca=-5, ec=-5, obel=-5, escritura=r(w("h4", "dueño") - .2), cuna=r(w("h4", "bebé") - .3), hito=[[0, 4.6, 4.6]], wow=r(w("h4", "peruano"))), ov(("chip", "LA LETRA CHICA", w("h4", "letra"), I_, dict(y=200, hasta=w("h4", "dueño"))), ("stamp", "SOBERANÍA: PERÚ", w("h4", "soberanía"), R_, dict(x=1450, y=640, size=70)), ("tag", "cuna", "SERÍA PERUANO", w("h4", "peruano"), R_)), cut="up")
+sc3("h4", "fr", lambda r: dict(shot="tiwintza", cam=[[0, 1, 5, 9, 0, 3, 0], [9, 3, 4, 8, 1.6, 2, 1]], cerca=-5, ec=-5, obel=-5, escritura=r(w("h4", "dueño") - .2), cuna=r(w("h4", "bebé") - .3), hito=[[0, 4.6, 4.6]], wow=r(w("h4", "peruano"))), ov(("chip", "LA LETRA CHICA", w("h4", "letra"), I_, dict(y=200, hasta=w("h4", "dueño"))), ("stamp", "SOBERANÍA: PERÚ", w("h4", "soberanía"), R_, dict(x=480, y=640, size=70)), ("tag", "cuna", "SERÍA PERUANO", w("h4", "peruano"), R_)), cut="up")
 sc3("h5", "fr", lambda r: dict(shot="tiwintza", cam=[[0, 0, 9, 9, 0, .5, 0], [12, 0, 7, 7, 0, .5, .5]], cerca=-5, ec=-5, obel=-5, minas=r(w("h5", "852") - .8), desmina=r(w("h5", "2018") - 2.6), hito=[[0, 4.6, 4.6]], wow=r(w("h5", "minas"))), ov(("cnt", 140, w("h5", "ciento"), O_, dict(x=360, y=230, suf=" canchas", lab="1 km²")), ("cnt", 852, w("h5", "852"), R_, dict(x=1450, y=230, lab="minas desactivadas")), ("chip", "≈6 POR CANCHA", w("h5", "seis"), Y_, dict(x=1450, y=480)), ("chip", "LA ÚLTIMA: 2018", w("h5", "2018"), O_, dict(y=780))), cut="whip")
 sc3("h5b", "fr", lambda r: dict(shot="tiwintza", cam=[[0, -2, 22, 28, 0, 0, -2], [11, 4, 14, 22, 0, 0, 0]], cerca=-5, ec=-5, obel=-5, hito=[[0, 4.6, 4.6]]), ov(("tag", "obelisco", "LUGAR DE MEMORIA", w("h5b", "parque"), Y_), ("big", "UN PAÍS ADENTRO DE OTRO…", w("h5b", "pedazo"), C_, dict(y=210, size=80)), ("stamp", "…AL QUE CASI NADIE PUEDE IR", w("h5b", "ir"), R_, dict(y=780, size=70))), cut="zoom")
 mapa("h6", [("", None, 0, mc(-78.3, -3.6, 14)), ("h6", "dibujar", -.5, mc(-73, -40, 50))], hl=[("EC", -5, T0("h6", "punta")), ("PE", -5, T0("h6", "punta"))], N=5, hito=[(0, *LOC[5], 0), (T0("h6", "marcada"), -77.5, -4.5, 1.2), (T0("h6", "punta"), -76.5, -5.0, 1.2), (T0("h6", "dibujar") + 1, *LOC[4], 3)], up=T0("h6", "funcionó"),
@@ -259,7 +259,7 @@ sc3("m5b", "fr", lambda r: dict(shot="beagle", sky="alba", cam=[[0, 10, 4, 12, 0
 @sc2("m6", "papel")
 def m6(c, t):
     big(c, "1984: TRATADO DE PAZ Y AMISTAD", W / 2, 210, 80, C_, K(t, w("m6", "1984") - .2)); T(c, "Islas para Chile · Argentina mantuvo derechos sobre el Atlántico", W / 2, 330, 40, INK, K(t, w("m6", "Atlántico") - .4), anchor="c", shadow=False)
-    T(c, "PLEBISCITO EN ARGENTINA", W / 2, 470, 52, INK, K(t, w("m6", "plebiscito") - .3), anchor="c", font=FT, shadow=False); gente(c, t, w("m6", "plebiscito"), 10, 8, x0=330, y0=820, s=210, step=140, col=TEAL); stamp(c, "8 DE CADA 10: SÍ", W / 2, 950, prog(t, w("m6", "sí") - .1, w("m6", "sí") + .2), O_, 70)
+    T(c, "PLEBISCITO EN ARGENTINA", W / 2, 470, 52, INK, K(t, w("m6", "plebiscito") - .3), anchor="c", font=FT, shadow=False); gente(c, t, w("m6", "plebiscito"), 10, 8, x0=330, y0=900, s=190, step=140, col=TEAL); stamp(c, "8 DE CADA 10: SÍ", W / 2, 590, prog(t, w("m6", "sí") - .1, w("m6", "sí") + .2), O_, 70)
 sc3("m6b", "fr", lambda r: dict(shot="beagle", sky="alba", cam=[[0, 0, 14, 24, 0, 0, -6], [12, -6, 10, 20, 2, 0, -6]], hito=[[0, 0, 5]]), ov(("stamp", "MARCO VIGENTE", w("m6b", "vigente"), O_, dict(y=230, size=96)), ("big", "UNA LÍNEA TRANQUILA EN EL AGUA", w("m6b", "tranquila"), C_, dict(y=780, size=72))), cut="whip")
 @sc2("m7", "noche")
 def m7(c, t):
@@ -282,7 +282,7 @@ def z3b(c, t):
     for i, (s_, wd, col) in enumerate((("Colombia rompe relaciones con Nicaragua (14/12)", "ruptura", R_), ("Reclamo de Chile en Campo de Hielo Sur (9/12)", "reclamo", B_), ("Perú–Colombia: reunión postergada (3/12)", "postergada", OR_), ("Esequibo: sentencia esperada para 2027", "espera", I_), ("Bolivia–Chile: embajadores pendientes", "Son", O_))):
         k = K(t, w("z3b", wd) - .2 if wd != "Son" else w("z3b", "Son") - .2, .4); y = 300 + i * 120
         if k > 0: disc(c, 190, y, 22, col, k); T(c, s_, 240, y + 16, 46, INK, k, shadow=False)
-    stamp(c, "NO SON HISTORIA: SON NOTICIA", 1330, 950, prog(t, w("z3b", "noticia") - .1, w("z3b", "noticia") + .2), R_, 60)
+    stamp(c, "NO SON HISTORIA: SON NOTICIA", 1330, 880, prog(t, w("z3b", "noticia") - .1, w("z3b", "noticia") + .2), R_, 60)
 mapa("z4", [("", None, 0, [MX(-60) + 3, 2.4, MZ(-15) + 5, MX(-60), 1.0, MZ(-15)]), ("z4", "comentarios", -.5, [MX(-60) + 1.5, 2.0, MZ(-15) + 4, MX(-60), 1.1, MZ(-15)])], N=0, hito=[(0, -60, -15, 0)], up=T0("z4", "comentarios"), wow=T0("z4", "absurda"),
      o=ov(("big", "¿CUÁL ES LA MÁS ABSURDA?", w("z4", "absurda"), Y_, dict(x=1300, y=230, size=80)), ("chip", "¿HAY UNA EN TU PAÍS?", w("z4", "frontera"), B_, dict(x=1300, y=430)), ("stamp", "TE LEO Y TE RESPONDO", w("z4", "respondo"), R_, dict(x=1300, y=640, size=70))), cut="zoom")
 def subs(c, t, A):
