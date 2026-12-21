@@ -88,7 +88,7 @@ sc3("a4", "fr", lambda r: dict(shot="oyapoque", cam=[[0, 7, 5, 16, 0, 3, 8], [10
 sc3("a5", "fr", lambda r: dict(shot="oyapoque", cam=[[0, 4, 4, 5, 0, 2.8, -1], [9, 2.6, 3.4, -3, 0, 3, -8]], up=r(w("a5", "Europa")), hito=[[0, 0, 7], [r(w("a5", "Sudamérica")), 0, 7], [r(w("a5", "Europa") + .2), 0, -7], [99, 0, -7]]), ov(("big", "SUDAMÉRICA", w("a5", "Sudamérica"), Y_, dict(x=520, y=230, size=86, hasta=w("a5", "abrigo"))), ("big", "EUROPA", w("a5", "Europa"), B_, dict(x=1400, y=230, size=86, hasta=w("a5", "abrigo"))), ("chip", "LA MÁS TRANQUILA", w("a5", "tranquila"), O_, dict(y=230, size=60))), cut="zoom")
 
 # ============================ 11 MARTÍN GARCÍA
-mapa("b1", [("", None, 0, mc(-60, -30, 40)), ("b1", "Plata", -.2, mc(-58.2, -34.3, 12)), ("b1", "García", 0, mc(-58.3, -34.2, 8))], hl=[("UY", T0("b1", "Plata"), None), ("AR", T0("b1", "argentina"), None)], N=11, tpin=T0("b1", "García"), hito=hop_to(11, T0("b1", "Mirá")),
+mapa("b1", [("", None, 0, mc(-60, -30, 40)), ("b1", "Plata", -.2, mc(-57.5, -33.5, 18)), ("b1", "García", 0, mc(-57.8, -33.8, 13))], hl=[("UY", T0("b1", "Plata"), None), ("AR", T0("b1", "argentina"), None)], N=11, tpin=T0("b1", "García"), hito=hop_to(11, T0("b1", "Mirá")),
      o=ov(("chip", "RÍO DE LA PLATA", w("b1", "Plata"), B_, dict(y=200)), ("big", "ES ARGENTINA", w("b1", "argentina"), C_, dict(y=780, size=80))))
 def dist(c, t, A):
     x1, y1, v1 = A("isla"); x2, y2, v2 = A("uy")
@@ -108,7 +108,7 @@ def b3b(c, t):
     nota(c, "Fuentes: Presidencia de Uruguay; prensa argentina")
 sc3("b4", "fr", lambda r: dict(shot="martin", cam=[[0, 5, 9, 14, 0, 0, -2], [10, 0, 7, 12, 0, 0, -3]], hito=[[0, 1.6, 3]]), ov(("stamp", "TRATADO 1973", w("b4", "1973"), I_, dict(x=520, y=260, size=90)), ("chip", "RESERVA NATURAL", w("b4", "reserva"), O_, dict(x=1380, y=300)), ("big", "…HASTA QUE EL RÍO TUVO OTRA IDEA", w("b4", "río"), C_, dict(y=760, size=66))), cut="diag")
 sc3("b5", "fr", lambda r: dict(shot="martin", cam=[[0, 9, 16, 12, -1, 0, -5], [12, 3, 12, 8, -1, 0, -5.5]], arena=r(w("b5", "arena") - .3), junta=r(w("b5", "pegaron") + .3), hito=[[0, 1.6, 3]]), ov(("cnt", 1961, w("b5", "1961"), Y_, dict(x=360, y=230, v0=1900, d=1, size=110)), ("tag", "timo", "TIMOTEO DOMÍNGUEZ (URUGUAY)", w("b5", "Domínguez"), B_, dict(dx=-120)), ("stamp", "¡SE PEGARON!", w("b5", "pegaron"), R_, dict(x=1400, y=280))), cut="zoom")
-sc3("b6", "fr", lambda r: dict(shot="martin", cam=[[0, 4, 4, 2, 0, .6, -4.2], [10, -3, 3.5, 1.4, 0, .8, -4]], arena=-3, junta=-1, linea=r(w("b6", "seca") - .6), hito=[[0, 1.6, 3], [r(w("b6", "seca") - .5), .4, -4.1], [99, .4, -4.1]], up=r(w("b6", "barro"))), ov(("big", "ÚNICA FRONTERA SECA", w("b6", "seca"), R_, dict(y=210, size=96, sub="entre Argentina y Uruguay")), ("stamp", "LA HIZO EL BARRO", w("b6", "barro"), I_, dict(y=760, size=80))), cut="whip")
+sc3("b6", "fr", lambda r: dict(shot="martin", cam=[[0, 4, 4, 2, 0, .6, -4.2], [10, -3, 3.5, 1.4, 0, .8, -4]], arena=-3, junta=-1, linea=r(w("b6", "seca") - .6), hito=[[0, 1.6, 3], [r(w("b6", "seca") - .5), .4, -4.1], [99, .4, -4.1]], up=r(w("b6", "barro"))), ov(("big", "ÚNICA FRONTERA SECA", w("b6", "seca"), R_, dict(y=210, size=96, sub="entre Argentina y Uruguay")), ("stamp", "LA HIZO EL BARRO", w("b6", "barro"), I_, dict(y=760, size=80, hasta=w("b6", "previsto") - .3)), ("chip", "EL TRATADO DE 1973 YA LO HABÍA PREVISTO", w("b6", "previsto"), B_, dict(y=780, size=46))), cut="whip")
 
 # ============================ 10 URUGUAY–BRASIL
 mapa("c1", [("", None, 0, mc(-57, -32, 30)), ("c1", "dos", 0, mc(-56, -31, 16))], hl=[("UY", T0("c1", "Uruguay"), None), ("BR", T0("c1", "Brasil"), None)], N=10, tpin=T0("c1", "dos"), hito=hop_to(10, T0("c1", "Uruguay")),
@@ -123,7 +123,7 @@ scr("c5", "2026-12-20-artigas", 9, 12, o=ov(("chip", "ISLA BRASILERA", w("c5", "
 scr("c6", "2026-12-20-artigas", 8, 8, o=ov(("stamp", "LÍMITE CONTESTADO", w("c6", "contestado"), R_, dict(y=230, size=96)), ("chip", "…Y MATE DE LOS DOS LADOS", w("c6", "mate"), O_, dict(y=780))), cut="diag")
 
 # ============================ 9 SANTA ROSA
-mapa("d1", [("", None, 0, mc(-66, -8, 40)), ("d1", "río", 0, mc(-70, -4.3, 12))], hl=[("CO", T0("d1", "frontera"), None), ("PE", T0("d1", "frontera") + .3, None), ("BR", T0("d1", "frontera") + .6, None)], N=9, tpin=T0("d1", "río"), hito=hop_to(9, T0("d1", "Número")),
+mapa("d1", [("", None, 0, mc(-66, -8, 40)), ("d1", "río", 0, mc(-70, -4.3, 17))], hl=[("CO", T0("d1", "frontera"), None), ("PE", T0("d1", "frontera") + .3, None), ("BR", T0("d1", "frontera") + .6, None)], N=9, tpin=T0("d1", "río"), hito=hop_to(9, T0("d1", "Número")),
      o=ov(("big", "¿Y SI EL RÍO SE MUEVE?", w("d1", "mueve"), C_, dict(y=210, size=96))))
 scr("d2", "2026-12-18-amazonas", 1, 10, o=ov(("chip", "LETICIA (COLOMBIA)", w("d2", "Leticia"), Y_, dict(x=500, y=200)), ("chip", "ISLA SANTA ROSA", w("d2", "Rosa"), R_, dict(x=1400, y=200))), cut="whip")
 scr("d2b", "2026-12-18-amazonas", 0, 10, o=ov(("card", "LETICIA", "≈55.000", w("d2b", "cincuenta"), O_, dict(x=110, y=170, w=460, h=190, unit="habitantes")), ("stamp", "SIN RUTAS", w("d2b", "rutas"), R_, dict(x=1380, y=300)), ("big", "EL RÍO ES LA CALLE", w("d2b", "calle"), Y_, dict(y=780, size=80))), cut="zoom")
@@ -141,7 +141,7 @@ def d6b(c, t):
     big(c, "DESDE EL 8: CAMIONES…", W / 2, 640, 100, I_, K(t, w("d6b", "camiones") - .1)); stamp(c, "…Y SOLDADOS", W / 2, 840, prog(t, w("d6b", "soldados") - .1, w("d6b", "soldados") + .2), R_, 110)
 
 # ============================ 8 CHILE / ARGENTINA
-mapa("e1", [("", None, 0, mc(-68, -42, 40)), ("e1", "Arenas", -.3, mc(-70, -50, 26))], hl=[("CL", T0("e1", "Santiago"), None)], N=8, tpin=T0("e1", "Arenas"), hito=hop_to(8, T0("e1", "Número")),
+mapa("e1", [("", None, 0, mc(-68, -42, 40)), ("e1", "Arenas", -.3, mc(-70, -48, 28))], hl=[("CL", T0("e1", "Santiago"), None)], N=8, tpin=T0("e1", "Arenas"), hito=hop_to(8, T0("e1", "Número")),
      o=ov(("chip", "SANTIAGO → PUNTA ARENAS", w("e1", "Arenas"), R_, dict(y=200)), ("stamp", "UN PROBLEMA", w("e1", "problema"), I_, dict(y=760, size=90))))
 scr("e2", "2026-12-20-rehenes", 1, 8, o=ov(("chip", "VILLA O'HIGGINS: FIN DEL CAMINO", w("e2", "O'Higgins"), Y_, dict(y=200, size=48))), cut="whip")
 scr(("e2", "La"), "2026-12-20-rehenes", 0, 7, o=ov(("cnt", 20, w("e2", "veinte"), R_, dict(x=1450, y=250, pre="+", suf=" horas", lab="pasando por Argentina")),), cut="zoom")
@@ -182,9 +182,9 @@ def g5(c, t): posturas(c, t, w("g5", "Bolivia"), w("g5", "Chile"), "BOLIVIA", "V
 scr("g6", "2026-12-18-bolivia", 6, 10, o=ov(("cnt", 1978, w("g6", "1978"), R_, dict(x=1450, y=250, v0=1950, d=.8, lab="sin embajadores desde")), ("stamp", "TODAVÍA NO PASÓ", w("g6", "pasó"), I_, dict(y=780, size=84))), cut="zoom")
 
 # ============================ 5 TIWINTZA
-mapa("h1", [("", None, 0, mc(-74, -6, 36)), ("h1", "misterio", 0, mc(-78.3, -3.6, 12))], hl=[("EC", T0("h1", "cinco") + .3, None), ("PE", T0("h1", "cinco") + .6, None)], N=5, tpin=T0("h1", "misterio"), hito=hop_to(5, T0("h1", "Número")),
+mapa("h1", [("", None, 0, mc(-74, -6, 36)), ("h1", "misterio", 0, mc(-78.3, -3.6, 16))], hl=[("EC", T0("h1", "cinco") + .3, None), ("PE", T0("h1", "cinco") + .6, None)], N=5, tpin=T0("h1", "misterio"), hito=hop_to(5, T0("h1", "Número")),
      o=ov(("big", "VUELVE EL MISTERIO", w("h1", "misterio"), Y_, dict(y=210, size=90))))
-mapa("h2", [("", None, 0, mc(-78.3, -3.6, 18)), ("h2", "Cordillera", 0, mc(-78.3, -3.5, 9, sx=2))], hl=[("EC", -5, None), ("PE", -5, None)], N=5, hito=[(0, *LOC[5], 0)], wow=T0("h2", "marcar"),
+mapa("h2", [("", None, 0, mc(-78.3, -3.6, 18)), ("h2", "Cordillera", 0, mc(-78.3, -3.5, 13, sx=2))], hl=[("EC", -5, None), ("PE", -5, None)], N=5, hito=[(0, *LOC[5], 0)], wow=T0("h2", "marcar"),
      o=ov(("cnt", 1995, w("h2", "1995"), R_, dict(x=360, y=230, v0=1990, d=.6, size=100)), ("chip", "POCO MÁS DE UN MES", w("h2", "mes"), I_, dict(x=1400, y=230)), ("chip", "CORDILLERA DEL CÓNDOR", w("h2", "Cóndor"), O_, dict(y=780)), ("stamp", "FRONTERA SIN TERMINAR", w("h2", "marcar"), R_, dict(y=560, size=80))), cut="whip")
 @sc2("h2b", "papel")
 def h2b(c, t):
@@ -203,7 +203,7 @@ mapa("h6", [("", None, 0, mc(-78.3, -3.6, 14)), ("h6", "dibujar", -.5, mc(-73, -
      o=ov(("stamp", "Y FUNCIONÓ", w("h6", "funcionó"), O_, dict(y=230, size=100)), ("big", "PERO NO TODAS SE TERMINARON DE DIBUJAR", w("h6", "dibujar") - .4, C_, dict(y=780, size=62))), cut="circle")
 
 # ============================ 4 CAMPO DE HIELO SUR
-mapa("j1", [("", None, 0, mc(-68, -40, 50)), ("j1", "hueco", -.4, mc(-73.2, -49.4, 11))], hl=[("AR", T0("j1", "cinco"), None), ("CL", T0("j1", "cinco") + .3, None)], N=4, tpin=T0("j1", "hueco"), hito=hop_to(4, T0("j1", "Número")),
+mapa("j1", [("", None, 0, mc(-68, -40, 50)), ("j1", "hueco", -.4, mc(-72.5, -48.5, 17))], hl=[("AR", T0("j1", "cinco"), None), ("CL", T0("j1", "cinco") + .3, None)], N=4, tpin=T0("j1", "hueco"), hito=hop_to(4, T0("j1", "Número")),
      o=ov(("cnt", 5000, w("j1", "cinco"), B_, dict(y=230, pre="+", suf=" km de frontera")), ("stamp", "Y UN HUECO", w("j1", "hueco"), R_, dict(y=780, size=100))))
 scr("j2", "2026-12-19-hielo", 0, 6, o=ov(("chip", "CAMPO DE HIELO SUR", w("j2", "Sur"), B_, dict(y=200)),), cut="whip")
 scr(("j2", "Entre"), "2026-12-19-hielo", 1, 8, o=ov(("chip", "FITZ ROY → MURALLÓN", w("j2", "Murallón"), I_, dict(y=200)), ("cnt", 65, w("j2", "sesenta"), R_, dict(x=1450, y=330, pre="≈", suf=" km", lab="en línea recta")), ("stamp", "SIN TRAZAR", w("j2", "trazada"), R_, dict(y=780, size=90))), cut="zoom")
@@ -216,7 +216,7 @@ scr("j6", "2026-12-19-hielo", 8, 8, o=ov(("big", "UNA CASA SIN CERRADURA", w("j6
 sc3("j7", "fr", lambda r: dict(shot="corte", cam=[[0, 0, 9, 24, 0, 5, -12], [8, 2, 6, 15, 0, 4, -12]], mapa=99, hito=[[0, -4, 9], [r(w("j7", "Holanda")), 0, 2], [99, 0, 2]], up=r(w("j7", "mediador"))), ov(("stamp", "QUEDAN 3", w("j7", "tres"), R_, dict(x=1450, y=260, size=100)), ("chip", "LA HAYA (PAÍSES BAJOS)", w("j7", "Holanda"), I_, dict(y=780)), ("chip", "…O UN MEDIADOR", w("j7", "mediador"), Y_, dict(x=480, y=260))), cut="zoom")
 
 # ============================ 3 QUITASUEÑO
-mapa("k1", [("", None, 0, mc(-78, 8, 36)), ("k1", "roca", -.3, mc(-80.5, 14.4, 12))], hl=[("CO", T0("k1", "tres"), None), ("NI", T0("k1", "tres") + .3, None)], N=3, tpin=T0("k1", "roca"), hito=hop_to(3, T0("k1", "Número")),
+mapa("k1", [("", None, 0, mc(-78, 8, 36)), ("k1", "roca", -.3, mc(-81, 13.5, 17))], hl=[("CO", T0("k1", "tres"), None), ("NI", T0("k1", "tres") + .3, None)], N=3, tpin=T0("k1", "roca"), hito=hop_to(3, T0("k1", "Número")),
      o=ov(("big", "¿CUÁNTO MAR DA UNA ROCA?", w("k1", "mar"), C_, dict(y=210, size=90))))
 scr("k2", "2026-12-19-quitasueno", 0, 9, o=ov(("chip", "QUITASUEÑO", w("k2", "Quitasueño"), Y_, dict(y=200)), ("tag", "roca", "≈1 M²", w("k2", "cuadrado"), R_) if False else ("card", "LA ROCA", "≈1 m²", w("k2", "cuadrado"), R_, dict(x=110, y=170, w=360, h=180)), ("chip", "ASOMA CON MAREA ALTA", w("k2", "alta"), B_, dict(y=780))), cut="whip")
 scr("k3", "2026-12-19-quitasueno", 0, 10, tshift=2.5, o=ov(("chip", "12 MILLAS DE MAR TERRITORIAL", w("k3", "territorial"), B_, dict(y=200)), ("cnt", 1550, w("k3", "mil"), Y_, dict(x=1450, y=360, pre="≈", suf=" km²", lab="de mar")), ("stamp", "CASI COMO BOGOTÁ", w("k3", "Bogotá"), R_, dict(y=780, size=80))), cut="zoom")
@@ -227,12 +227,12 @@ scr("k5", "2026-12-19-quitasueno", 2, 10, o=ov(("chip", "DECRETO DE COLOMBIA (1/
 scr("k6", "2026-12-19-quitasueno", 8, 9, o=ov(("chip", "COLOMBIA: RESPETA EL FALLO", w("k6", "fallo"), B_, dict(x=520, y=220, size=44)), ("chip", "NICARAGUA: NO", w("k6", "no"), R_, dict(x=1400, y=220, size=44)), ("big", "LO QUE VIENE ES MÁS GRANDE", w("k6", "grande"), Y_, dict(y=780, size=80))), cut="circle")
 
 # ============================ 2 MEDIO PAÍS EN LA HAYA
-mapa("l1", [("", None, 0, mc(-84, 12, 34)), ("l1", "mitad", -.3, mc(-89, 16.5, 10))], hl=[("BZ", T0("l1", "mitad"), None), ("GT", T0("l1", "mitad") + .3, None)], N=2, tpin=T0("l1", "mitad"), hito=hop_to(2, T0("l1", "Número")),
+mapa("l1", [("", None, 0, mc(-84, 12, 34)), ("l1", "mitad", -.3, mc(-88.5, 16, 15))], hl=[("BZ", T0("l1", "mitad"), None), ("GT", T0("l1", "mitad") + .3, None)], N=2, tpin=T0("l1", "mitad"), hito=hop_to(2, T0("l1", "Número")),
      o=ov(("big", "PEDIR LA MITAD DE UN PAÍS", w("l1", "mitad"), R_, dict(y=210, size=90))))
 sc3("l2", "fr", lambda r: dict(shot="corte", cam=[[0, -2, 11, 13, -2.5, 0, 0], [9, -2, 9, 9, -2.5, 0, 0]], mapa=r(S("l2") - .5), mitad=r(w("l2", "mitad") - .4), balanza=99, hito=[[0, 3, 4]]), ov(("tag", "guate", "GUATEMALA", w("l2", "Guatemala"), B_, dict(dx=-90)), ("tag", "belice", "BELICE", w("l2", "Belice"), R_), ("cnt", 11000, w("l2", "once"), OR_, dict(x=1450, y=230, pre="+", suf=" km²", lab="reclamados")), ("stamp", "LA MITAD", w("l2", "mitad"), R_, dict(x=1450, y=760, size=100))), cut="whip")
 @sc2("l3", "papel")
 def l3_(c, t): bars(c, t, S("l3"), [("Guatemala (2018): ganó el SÍ", .9588, "95,88 %", BLUE, w("l3", "noventa")), ("…pero votó", .2665, "26,65 %", STEEL, w("l3", "cuatro") - .4), ("Belice (2019): ganó el SÍ", .5537, "55,37 %", RED, w("l3", "cincuenta"))], "LAS CONSULTAS PARA IR A LA CORTE", y=300, src="Resultados oficiales de las consultas de 2018 (Guatemala) y 2019 (Belice)")
-sc3("l4", "fr", lambda r: dict(shot="corte", cam=[[0, 6, 6, 12, 5, 2.4, -2], [10, 3, 5, 9, 4, 2.4, -2]], mazo=r(w("l4", "febrero")), mapa=-9, mitad=-9, hito=[[0, 2, 4]], wow=r(w("l4", "bandera"))), ov(("big", "FEB. 2027: AUDIENCIAS", w("l4", "febrero"), Y_, dict(y=210, size=90)), ("chip", "FALLO: ¿FINES DE 2027 O 2028?", w("l4", "año"), I_, dict(y=400)), ("stamp", "UNA BANDERA = PROTESTA", w("l4", "bandera"), R_, dict(y=780, size=70))), cut="zoom")
+sc3("l4", "fr", lambda r: dict(shot="corte", cam=[[0, 6, 6, 12, 5, 2.4, -2], [10, 3, 5, 9, 4, 2.4, -2]], mazo=r(w("l4", "febrero")), mapa=99, hito=[[0, 2, 4]], wow=r(w("l4", "bandera"))), ov(("big", "FEB. 2027: AUDIENCIAS", w("l4", "febrero"), Y_, dict(y=210, size=90)), ("chip", "FALLO: ¿FINES DE 2027 O 2028?", w("l4", "año"), I_, dict(y=400)), ("stamp", "UNA BANDERA = PROTESTA", w("l4", "bandera"), R_, dict(y=780, size=70))), cut="zoom")
 sc3("l4b", "fr", lambda r: dict(shot="corte", cam=[[0, 0, 4, 22, 0, 5, -10], [12, 0, 8, 14, 0, 6, -14]], mapa=99, hito=[[0, 0, 9], [r(w("l4b", "países")), 0, 4], [99, 0, 4]], up=r(w("l4b", "desobedece"))), ov(("chip", "TRIBUNAL DE LA ONU", w("l4b", "Unidas"), B_, dict(y=200, hasta=w("l4b", "Sus"))), ("big", "FALLOS OBLIGATORIOS", w("l4b", "obligatorios"), O_, dict(y=210, size=80, hasta=w("l4b", "policía"))), ("stamp", "SIN POLICÍA", w("l4b", "policía"), R_, dict(y=210, size=90))), cut="up")
 scr("l5", "2026-12-19-esequibo1", 0, 9, o=ov(("chip", "EL ESEQUIBO", w("l5", "Esequibo"), Y_, dict(y=200)), ("cnt", 160000, w("l5", "ciento"), R_, dict(x=1450, y=330, pre="≈", suf=" km²")), ("chip", "2/3 DE GUYANA · CASI UN URUGUAY", w("l5", "Uruguay"), I_, dict(y=780))), cut="whip")
 scr("l6", "2026-12-19-esequibo1", 4, 6, o=ov(("cnt", 1899, w("l6", "1899"), I_, dict(x=1450, y=230, v0=1850, d=.6, lab="laudo arbitral")), ("stamp", "VENEZUELA: NULO", w("l6", "nulo"), R_, dict(x=480, y=760, size=70))), cut="zoom")
@@ -241,7 +241,7 @@ scr("l6b", "2026-12-20-esequibo2", 0, 10, o=ov(("chip", "MENOS DE 1 MILLÓN DE H
 scr("l7", "2026-12-20-esequibo2", 6, 10, o=ov(("stamp", "SIN SENTENCIA TODAVÍA", w("l7", "sentencia"), R_, dict(y=230, size=80, hasta=w("l7", "Así"))), ("chip", "SE ESPERA PARA COMIENZOS DE 2027", w("l7", "comienzos"), I_, dict(y=780, hasta=w("l7", "Así"))), ("big", "2027: DOS RECLAMOS GIGANTES EN LA HAYA", w("l7", "Así"), Y_, dict(y=230, size=66))), cut="zoom")
 
 # ============================ 1 BEAGLE
-mapa("m1", [("", None, 0, mc(-67, -45, 50)), ("m1", "Beagle", -.5, mc(-67.6, -55, 12))], hl=[("AR", T0("m1", "1978"), None), ("CL", T0("m1", "1978") + .3, None)], N=1, tpin=T0("m1", "Beagle"), hito=hop_to(1, T0("m1", "llegamos")),
+mapa("m1", [("", None, 0, mc(-67, -45, 50)), ("m1", "Beagle", -.5, mc(-67.6, -54, 16))], hl=[("AR", T0("m1", "1978"), None), ("CL", T0("m1", "1978") + .3, None)], N=1, tpin=T0("m1", "Beagle"), hito=hop_to(1, T0("m1", "llegamos")),
      o=ov(("cnt", 1978, w("m1", "1978"), R_, dict(y=230, v0=1900, d=1, size=120, lab="diciembre", hasta=w("m1", "Beagle"))), ("chip", "CANAL BEAGLE", w("m1", "Beagle"), B_, dict(y=200))))
 sc3(("m1", "tres"), "fr", lambda r: dict(shot="beagle", sky="alba", cam=[[0, -3, 10, 14, 1, 0, -6], [6, 4, 8, 12, 2, 0, -6]], hito=None), ov(("tag", "isla1", "PICTON", w("m1", "Picton"), Y_), ("tag", "isla2", "NUEVA", w("m1", "Nueva"), Y_), ("tag", "isla3", "LENNOX", w("m1", "Lennox"), Y_)), cut="zoom")
 sc3("m2", "fr", lambda r: dict(shot="beagle", sky="alba", cam=[[0, 12, 12, 16, 3, 0, -6], [10, 18, 9, 4, 3, 0, -6]], hito=[[0, 3, 2]]), ov(("chip", "CASI NO VIVE NADIE", w("m2", "nadie"), I_, dict(y=200, hasta=w("m2", "Atlántico"))), ("big", "LA LÍNEA DEL MAR → ATLÁNTICO", w("m2", "Atlántico"), B_, dict(y=210, size=70)), ("stamp", "SOBERANÍA", w("m2", "soberanía"), R_, dict(y=780, size=96))), cut="whip")

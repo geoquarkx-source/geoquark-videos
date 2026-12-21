@@ -16,7 +16,7 @@ SEED = 1222
 PAL = dict(ink=INK, deep=DARK, sand=SAND, teal=TEAL, mirror=CREAM, coral=RED, gold=YEL, white=WH, dim=DIM, glass=WH, sea=SEA, land=SAND, green=GREEN, rust=RED, peach=YEL, ice=ICE, cap=YEL)
 FT = "Bitter Atlas"
 COVERS = ["punteada", "hitos", "teselas", "sellos", "rio", "brujula", "pliegue", "lupa", "cinta", "banderas", "punteada2", "nieve", "papeles"]
-RANK = {1: ("FRANCIA", "BRASIL"), 2: ("ARGENTINA", "URUGUAY"), 3: ("URUGUAY", "BRASIL"), 4: ("PERÚ", "COLOMBIA"), 5: ("CHILE", "ARGENTINA"), 6: ("COSTA RICA", "NICARAGUA"), 7: ("BOLIVIA", "CHILE"), 8: ("ECUADOR", "PERÚ"), 9: ("ARGENTINA", "CHILE"), 10: ("COLOMBIA", "NICARAGUA"), 11: ("GUATEMALA · BELICE", "VENEZUELA · GUYANA"), 12: ("ARGENTINA", "CHILE")}
+RANK = {12: ("FRANCIA", "BRASIL"), 11: ("ARGENTINA", "URUGUAY"), 10: ("URUGUAY", "BRASIL"), 9: ("PERÚ", "COLOMBIA"), 8: ("CHILE", "ARGENTINA"), 7: ("COSTA RICA", "NICARAGUA"), 6: ("BOLIVIA", "CHILE"), 5: ("ECUADOR", "PERÚ"), 4: ("ARGENTINA", "CHILE"), 3: ("COLOMBIA", "NICARAGUA"), 2: ("GUATEMALA · BELICE", "VENEZUELA · GUYANA"), 1: ("ARGENTINA", "CHILE")}
 ID = {g[0]: i for i, g in enumerate(G)}
 NG = [(a, b, c) for a, b, c in G]
 def chapnum(n): return 13 - n if 1 <= n <= 12 else None
@@ -200,7 +200,7 @@ def big(c, s_, x, y, size, col, k, sub=None, bg=True):
 def cnt(c, t, x, y, size, val, t0, d, col, pre="", suf="", lab=None, v0=0, dec=0):
     k = K(t, t0, .4)
     if k <= 0: return
-    v = v0 + (val - v0) * eout(prog(t, t0, t0 + d)); s_ = pre + num(v, dec) + suf; f = pre + num(val, dec) + suf
+    v = v0 + (val - v0) * eout(prog(t, t0, t0 + d)); yr = 1800 <= val <= 2100 and v0 >= 1800; s_ = pre + (str(int(round(v))) if yr else num(v, dec)) + suf; f = pre + (str(int(val)) if yr else num(val, dec)) + suf
     while tw_(c, f, size, FT) > 1500: size -= 4
     ww = max(tw_(c, f, size, FT), tw_(c, lab, 36, l2.FB) if lab else 0) + size * .7; hh = size * 1.36 + (56 if lab else 0); x = clamp(x, ww / 2 + 40, W - ww / 2 - 40); rr(c, x - ww / 2 + 9, y - size * 1.0 + 12, ww, hh, 12, INK, .25 * k); rr(c, x - ww / 2, y - size * 1.0, ww, hh, 12, col, k, INK if col in (CREAM, WH, YEL) else None, 5); T(c, s_, x, y + size * .04, size, fgof(col), k, anchor="c", font=FT, shadow=False)
     if lab: T(c, lab, x, y + size * .28 + 40, 36, fgof(col), k, anchor="c", shadow=False)

@@ -22,9 +22,9 @@ G = [
 ('b2b',None,'¿Y por qué Argentina la quiere tanto? Por la *ubicación*. La isla está justo donde se separan los canales que llevan a los ríos Paraná y *Uruguay*. Durante siglos, quien tenía Martín García tenía la *llave* de esos ríos.'),
 ("b3",None,"Es chiquita: unas {184|ciento ochenta y cuatro} hectáreas, como {258|doscientas cincuenta y ocho} canchas de *fútbol*. Viven unas *ciento* *veinte* personas. Y tiene un pasado raro: ahí estuvieron detenidos *cuatro* presidentes argentinos, entre ellos Yrigoyen y *Perón*."),
 ('b3b',None,'En {1950|mil novecientos cincuenta}, en la isla vivían casi *cinco* *mil* personas, entre militares, presos y familias. Hoy quedan unas ciento veinte. Una isla con más *historia* que habitantes.'),
-("b4",None,"En {1973|mil novecientos setenta y tres}, los dos países firmaron un tratado: la isla sigue siendo argentina, pero se usa solo como reserva *natural*. Problema resuelto. Hasta que el *río* tuvo otra idea."),
+("b4",None,"En {1973|mil novecientos setenta y tres}, los dos países firmaron un tratado: la isla sigue siendo argentina, y queda como reserva *natural*. Problema resuelto. Hasta que el *río* tuvo otra idea."),
 ("b5",None,"Desde {1961|mil novecientos sesenta y uno}, el río fue dejando *arena* al lado de la isla. Y nació otra isla: Timoteo *Domínguez*, que es *uruguaya*. Creció… y creció… y en los años *ochenta* se *pegaron*."),
-("b6",None,"Resultado: en el medio de un *río*, apareció la única frontera *seca* entre Argentina y Uruguay. La hizo el *barro*. Sin tratado, sin firma, sin *permiso*."),
+("b6",None,"Resultado: en el medio de un *río*, apareció la única frontera *seca* entre Argentina y Uruguay. La hizo el *barro*. Y lo más curioso: el tratado de {1973|mil novecientos setenta y tres} ya había previsto qué hacer si las islas se *juntaban*. Los diplomáticos le ganaron al *río*."),
 # 10
 ("c1","Uruguay contra Brasil (sí, en serio)","Número *diez*. Uruguay y Brasil son de los vecinos que mejor se llevan en el *mundo*. Y aun así… tienen *dos* territorios en discusión."),
 ("c2",None,"El primero es el Rincón de *Artigas*. Unos {237|doscientos treinta y siete} kilómetros cuadrados: más que toda la ciudad de Buenos *Aires*. Brasil lo administra. Uruguay dice que es *suyo*."),
