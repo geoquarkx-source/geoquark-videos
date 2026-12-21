@@ -16,7 +16,7 @@
 | 2026-12-18 | largo | Cómo sería mudarse a Marte (y por qué todavía no podés) (20:13) — produccion/2026-12-16-marte/youtube.json · videos/2026-12-18-marte.mp4 | — | — | ✅ subido (FOlsdzdL0Ek), programado 18/12 18:00 ARG |
 | 2026-12-19 | largo | Ormuz está cerrado. ¿Por qué el petróleo sigue saliendo? (20:03) — produccion/2026-12-18-ormuz/youtube.json · videos/2026-12-19-ormuz.mp4 | — | — | ✅ subido (sdCI4tgLyw4), programado 19/12 18:00 ARG |
 | 2026-12-20 | largo | ¿Qué pasaría si la Tierra dejara de girar? Minuto a minuto (20:17) — produccion/2026-12-19-tierra-frena/youtube.json · videos/2026-12-20-tierra-sin-giro.mp4 | — | — | ✅ subido (8YuabIAWE7g), programado 20/12 18:00 ARG |
-| 2026-12-21 | largo | ¿Qué pasa cuando le preguntás algo a una IA? Seguimos el viaje en 3D (20:05) — produccion/2026-12-20-datacenter/youtube.json · videos/2026-12-21-centros-de-datos.mp4 | — | — | 🟢 LISTO PARA SUBIR (terminado 20/12 12:20) |
+| 2026-12-21 | largo | ¿Qué pasa cuando le preguntás algo a una IA? Seguimos el viaje en 3D (20:05) — produccion/2026-12-20-datacenter/youtube.json · videos/2026-12-21-centros-de-datos.mp4 | — | — | ✅ subido (tBOuwQ8SaK8), programado 21/12 18:00 ARG |
 
 ## Shorts (Windsor gratis = 1 subida/día a YouTube, la usa el largo → los Shorts los sube Baltasar a mano; el 13/12 se le mandaron por mail todos los de hoy: Luna, Satélites, Ormuz, Bukele, Tierra, Cables, Taiwán, Agujero negro)
 1. Bukele en Haití (`videos/2026-12-13-bukele.mp4`) — el más actual, primero.
@@ -173,7 +173,7 @@
   - YouTube Short (lo sube Baltasar): título "El sobre secreto detrás de la pelea por el Esequibo ✉️" · descripción en videos/shorts/index.json · copia: videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.mp4
 
 ## 2026-12-20 (largo)
-### Largo para el 21/12 — "¿Qué pasa cuando le preguntás algo a una IA? Seguimos el viaje en 3D" (🟢 LISTO PARA SUBIR, terminado 20/12 12:20)
+### Largo para el 21/12 — "¿Qué pasa cuando le preguntás algo a una IA? Seguimos el viaje en 3D" (✅ SUBIDO A YOUTUBE el 21/12 05:22 ARG: tBOuwQ8SaK8 · https://www.youtube.com/watch?v=tBOuwQ8SaK8 · privado, se publica solo el 21/12 a las 18:00 ARG; terminado 20/12 12:20)
 - Archivo videos/2026-12-21-centros-de-datos.mp4 (20:05, 1280x720, 89 MB, audio −17,4 dB / −0,5 dB) · youtube.json y miniatura.jpg en produccion/2026-12-20-datacenter · categoría 28 · fuentes/datacenter.md.
 - Tipo: TECNOLOGÍA EXPLICADA + actualidad de América Latina (el largo anterior fue "¿qué pasaría si...?"). 114 frases, 15 capítulos, 135 escenas, 16,6 min de 3D. Datos al 20/12/2026.
 - Identidad visual "MAQUETA Y MENSAJE": fondos CLAROS (marfil, menta, durazno), verde circuito, naranja calor, azul agua, amarillo; títulos en Space Grotesk como mensajes de chat ("…" y después el texto); protagonista: la Pregunta, un globito amarillo con patas; arriba a la derecha, contador real de kWh; abajo, un cable con la Pregunta avanzando. (NO repetir en los próximos 3 largos.)
