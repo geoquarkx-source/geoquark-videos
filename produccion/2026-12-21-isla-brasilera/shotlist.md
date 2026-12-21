@@ -1,0 +1,9 @@
+# Isla Brasilera — PARTE 2 de la serie Uruguay–Brasil (guion visual)
+Paleta "río al atardecer": azul profundo, teal de río, arena, naranja atardecer, verde camalote, crema. Carteles = BOLETO DE LANCHA (talón naranja con ancla y troquel, olas abajo, cae desde arriba balanceándose). Etiquetas = BOYA (píldora con franjas rojas y anillo de agua). Transición: OLA DE RÍO (tres bandas onduladas que suben). Dentro de la frase: ONDAS en el agua. Subtítulos abajo con recuadro naranja. "URUGUAY–BRASIL · PARTE 2" chiquito arriba desde los 3,3 s (no en el gancho).
+0. Cuadro 0: la isla de cerca con UNA casa con chimenea humeando, el único habitante (sombrero de paja, barba) saludando y la bandera de Brasil; cartel "ISLA BRASILERA: 1 SOLO HABITANTE"; contador "+40 AÑOS AHÍ". A los 3,6 s cae la bandera de Uruguay al lado: "Y URUGUAY DICE: ¡ES MÍA!".
+1. Recap (3 s): mapa 3D real con el Rincón de Artigas en rojo, molinos y el ñandú de la parte 1. Paneo al oeste: pin naranja en la isla; los tres países saltan uno por uno (Uruguay, Brasil, Argentina).
+2. Mesa de madera: el rollo del TRATADO DE 1851 se despliega ("...la isla o islas que se hallan en la BOCA del río Cuareim..." → BRASIL) y cae un sello de lacre con la bandera de Brasil.
+3. Vista cenital del río: aro amarillo en la boca del Cuareim; el río Uruguay se ilumina (la isla está ahí); contador 1851→1940; un candado verde y amarillo gigante cae sobre la isla: "LÍMITE CERRADO".
+4. Incendio de 2009: llamas y humo en la mitad norte, contador hasta 40 %; llegan dos barcos de bomberos (Uruguay y Brasil) con chorros de agua; el fuego se apaga, queda la parte quemada negra; zoom a la casa intacta.
+5. El habitante camina al bote y rema hacia Brasil; la chimenea deja de humear; atardecer; la casa con la ventana apagada: "HOY, LA ISLA ESTÁ VACÍA".
+6. Atardecer, signo de pregunta sobre la isla, ñandú en la orilla: "¿DE QUIÉN ES LA ISLA?", botón SEGUIR + "TODOS LOS DÍAS, UNA FRONTERA RARA".
