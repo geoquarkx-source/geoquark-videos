@@ -416,3 +416,14 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Seguidores: IG 3 · FB 39 (5 al empezar la semana) · YouTube 27.
 - YouTube: 24 Shorts = 18.865 vistas; 5 largos = 39 vistas y 81 minutos. Los largos no despegan.
 - Herramientas nuevas: tools/semana.py (ranking semanal desde los JSON de Windsor) y tools/gancho.py (hoja de los primeros 3 s con checklist; probado con Zanja y Riemann).
+
+## 2026-12-20 — reel Chile y Argentina, rehenes mutuos (qué mejoró respecto del anterior)
+- Tema elegido con la regla nueva: "un contra claro" + algo absurdo en la primera frase ("para ir a su propio sur, pasa por el otro país"), con dos países que ya rindieron (Danstar 1.433, Hielo Sur 1.223, Zanja 1.311). Hook de actualidad: proyecto "Chile x Chile" del 3/12/2026.
+- Un solo objeto protagonista desde el cuadro 0 (camión de juguete con pingüino chofer) y el país nombrado en el cartel; checklist de tools/gancho.py cumplida.
+- Mapa 3D real recortado de _sudamerica.js con shapely en un minuto (_rehenes.js); rutas como TubeGeometry que se dibujan con setDrawRange y camiones que las siguen con getPointAt.
+- Escena en corte (túnel): todo lo que tapa tiene que quedar DETRÁS de z=0 (cajas de 1,6 de profundidad centradas en z=−0,8), si no el objeto de adentro no se ve. Y cámara que sigue al camión, no plano general de 10 unidades (en vertical queda chico).
+- La patente del cierre se dibujaba debajo de la tarjeta final y se leía "GEOQUARK" dos veces: los carteles del último tramo llevan b=TEND.
+- Solo 2 núcleos en esta corrida: 3D completo en 6 min con 4 procesos; parche de 3 decorados + anclas 6 min; render 3 min.
+- 44,6 s con 7 frases y ~120 palabras.
+- Comentarios: hoy 6 respondidos (3 a las 12:41, 3 a las 21:41). Uno pidió "qué IA usás": respuesta honesta.
+
