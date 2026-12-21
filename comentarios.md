@@ -7,12 +7,15 @@ instagram | 18134793202928506 | max117reach | 2026-12-17 | ("No" en Danstar Arge
 instagram | 18113300594574014 | hector.lapinski | 2026-12-17 | (ironía Chile–Margaret en Danstar) "jajaja picante 😂 esa parte de la historia da para un video entero eh 👀 gracias por pasar!"
 instagram | 18191571397421066 | cebichecarlosbedoya | 2026-12-18 | (isla Santa Rosa, canal más profundo) "justo eso es la clave: el tratado de 1922…"
 instagram | 18133744345880149 | pluuggstar | 2026-12-18 | (Bolivia, lo ganado en la guerra) "gracias por pasar y opinar! Chile dice… y Bolivia que no renuncia al mar…"
+instagram | 18121628984598222 | cristopher_mardoness | 2026-12-20 | (minas antipersonales, Zanja) "gracias por comentar! dato: Chile terminó de sacar las antipersonales en 2020 por el tratado de Ottawa…"
+instagram | 17972024349217644 | elruta5 | 2026-12-20 | ("Excelente. Gracias Kast", Zanja; sin tomar partido) "gracias por verlo ❤️ se viene más de fronteras!"
 
 ## YouTube
 youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edit😂" en Si la Luna desapareciera) "jajaj 😂 gracias por pasar! ❤️"
 youtube | Ugwl7ugWxpmqVxiVTyV4AaABAg | @1x4milanesa4 | 2026-12-20 | (mano en el plasma, sol artificial) "jajaja mejor ni probar 😂… si algo lo toca, se enfría y se apaga 🔥"
 youtube | UgxY-YgjNDzZKbLGOvV4AaABAg | @luisdelare1031 | 2026-12-20 | (Groenlandia, "lo quiero") "buen punto el de ponerlos todos juntos… gracias por comentar! 🙌"
 youtube | Ugxe1axUbbjXt3m2HNJ4AaABAg | @urbanpeople8589 | 2026-12-20 | ("Gran información") "gracias!! qué bueno que te sirvió ❤️"
+youtube | UgzIGVF-6434GijOi9h4AaABAg | @MR_Tyranosaurus | 2026-12-20 | ("cuál IA usaste") "buena pregunta! 🙌 los videos se hacen con ayuda de IA (Claude), y el 3D se arma con código en three.js…"
 
 ## Facebook (Windsor no permite responder: anotar para el informe)
 Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Baltasar diga si se usa. Pendientes sin responder:
@@ -48,3 +51,4 @@ Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Bal
 - 2026-12-19 12:45 ARG: IG y YouTube sin comentarios nuevos (los 5 de la semana ya tienen respuesta). Respondidos hoy: 0.
 - 2026-12-19 21:50 ARG: IG y YouTube sin comentarios nuevos (los 5 de la semana ya tienen respuesta). Respondidos hoy: 0.
 - 2026-12-20 12:50 ARG: respondidos 3 en YouTube (no había más); IG sin comentarios nuevos. Respondidos hoy: 3.
+- 2026-12-20 21:50 ARG: respondidos 2 en IG (cristopher_mardoness, elruta5) y 1 en YouTube (@MR_Tyranosaurus). Salteado @mathias1099 ("perdió el mar por mensos", provocación). Respondidos hoy: 6.
