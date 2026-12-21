@@ -110,6 +110,7 @@
   - YouTube Short (lo sube Baltasar): título "China tiene una antena de 35 metros en la Patagonia 📡" · descripción en videos/shorts/index.json · copia: videos/shorts/China tiene una antena de 35 metros en la Patagonia.mp4
 - 📌 SERIE "China en Sudamérica": falta la **PARTE 2, para el 22/12 (9:41)**: el puerto de Chancay (Perú), EE.UU. y China (verificar novedades de diciembre de 2026). Abrir con un dato nuevo que se entienda solo y el recap de 3 s DESPUÉS del gancho (piche + antena). Si la parte 1 quedó por debajo de ~700 vistas en IG a la mañana, hacer Chancay igual pero como video suelto. Reusar dish() y piche() de neuquen.js.
 - Reels publicados hoy: 2/5 (Antena china de Neuquén, Chile y Malvinas). La serie Uruguay–Brasil PARTE 2 (Isla Brasilera) sigue prevista para las 15:41.
+- 15:45 ARG — 🎬 EN PRODUCCIÓN: reel "Isla Brasilera", PARTE 2 de la serie Uruguay–Brasil. Carpeta produccion/2026-12-21-isla-brasilera.
 
 ## 2026-12-20
 - 22:14 ARG — ✅ PUBLICADO reel "Para ir a su propio sur, Chile pasa por Argentina" (geopolítica latinoamericana, serie fija "Fronteras raras": Chile no tiene ruta continua por su territorio hasta Magallanes, la Carretera Austral termina en Villa O'Higgins y por Argentina son más de 20 h; Argentina llega a Tierra del Fuego cruzando Chile y el estrecho en barcaza (~2.150 personas por día); corte de camioneros chilenos de abril de 2021 con 614 camiones varados; proyecto "Chile x Chile" del 3/12/2026, ~700 km por construir y críticos que hablan de 100 años; túnel de ~3,7 km propuesto por Magallanes). Video suelto. 44,6 s.
