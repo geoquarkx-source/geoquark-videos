@@ -94,6 +94,7 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-23
+- 15:45 ARG — 🛠️ EN PRODUCCIÓN reel "Ecuador es dueño de 1 km² adentro de Perú" (Tiwintza; serie fija "Fronteras raras", video suelto; los otros dos en producción son Chancay y Hielo Sur 2). Carpeta produccion/2026-12-23-tiwintza. Publicar ≥50 min después del anterior.
 - 15:40 ARG — 🛠️ EN PRODUCCIÓN reel "Campo de Hielo Sur, PARTE 2: otra patrulla argentina" (noticia del 22/12, BioBio; la parte 1 del 19/12 rindió 1.220 en IG). Carpeta produccion/2026-12-23-hielo2. (Otra corrida está con Chancay desde las 15:26: publicar ≥50 min después de ella.)
 - 15:26 ARG — 🛠️ EN PRODUCCIÓN reel "Chancay", PARTE 2 de la serie "China en Sudamérica" (el 22/12 no hubo reels; la parte 1 tiene 1.244 vistas en IG). Carpeta produccion/2026-12-23-chancay.
 - Nota: el "tierras raras Brasil–EE.UU." en producción del 21/12 18:45 nunca se publicó (quedó abandonado).
