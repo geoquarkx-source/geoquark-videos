@@ -467,3 +467,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Árboles: en escena con casa + personaje, nada de árboles entre la cámara y el protagonista (en la primera prueba los tapaban del todo).
 - Fuente con discrepancia (1964 vs 1965) → el guion dice "más de 40 años".
 - Tiempos con 2 núcleos: voz 1 min, 3D 5,5 min con 4 procesos, render 3 min, final 1 min. 45,3 s con 7 frases y ~138 palabras.
+
+## 2026-12-23 — reel Campo de Hielo Sur, PARTE 2 (qué mejoró respecto del anterior)
+- Parte 2 disparada por noticia (BioBio 22/12) de un tema que ya rindió (parte 1: 1.220 en IG). El gancho junta lo absurdo (Argentina lo SUBIÓ A REDES ella misma) con el conflicto; tools/gancho.py marcó que en 0–3 s faltaba el conflicto en el cartel → "PATRULLA EN HIELO EN DISPUTA" con re-render solo de la escena 0.
+- Objeto protagonista nuevo para noticias que salen de redes: CELULAR 3D con la publicación dibujada en canvas (foto, corazón, PUBLICADO) + corazones 3D extruidos que suben. Carteles = notificación push y transición = scroll del feed: el formato visual cuenta la noticia.
+- Modelo nuevo copiando el encabezado de hielo.js (utilidades, zorro, andinista, nieve, mapa) en un paso con Python: el zorro de la parte 1 vuelve como hilo de la serie.
+- Error a evitar: cámara a la altura de una roca del decorado = mancha marrón 2 s. Mirar SIEMPRE la hoja completa antes del render; arreglado con patch3d (solo la frase) + anchors.py.
+- Contador de año: gq.fmt pone punto de miles (1.986); para años, str(round()).
+- Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos (≈1 s por cuadro por proceso), parche 2 min ×2, render 3 min, final 1 min. 47,8 s con 7 frases y ~120 palabras.
+- Hoy 4 corridas arrancaron juntas (15:25–15:43): cada una eligió otro tema por la regla de "en producción", pero conviene revisar el disparador de las tareas programadas (gasta 4 reels de golpe).

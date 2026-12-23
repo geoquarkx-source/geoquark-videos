@@ -38,7 +38,7 @@ Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras
 
 - (18/12) Bolivia y Chile, parte 2 (hecho el 18/12): retomar si anuncian embajadores o con la visita de Paz a Chile (primer semestre de 2027). Reusar bolivia.js.
 
-- (19/12) Campo de Hielo Sur, parte 2 (hecho el 19/12): retomar si la Comisión Mixta avanza, si Chile instala el puesto de Carabineros cerca del paso Marconi o si Argentina responde el reclamo. Reusar hielo.js.
+- (✅ 23/12 PARTE 2: patrulla de Gendarmería en el Circo de los Altares) Campo de Hielo Sur, PARTE 3 solo si Chile manda la nota de protesta o Argentina responde. Reusar hielo2.js. Antes: (19/12) Campo de Hielo Sur, parte 2 (hecho el 19/12): retomar si la Comisión Mixta avanza, si Chile instala el puesto de Carabineros cerca del paso Marconi o si Argentina responde el reclamo. Reusar hielo.js.
 - (19/12) Quitasueño / Colombia–Nicaragua, parte 2 (hecho el 19/12): retomar si Nicaragua vuelve a La Haya, si hay incidentes con pescadores o si cambia algo con Cuba. Reusar quitasueno.js.
 - (19/12) Itaipú, parte 2 (hecho el 19/12): retomar si Paraguay y Brasil cierran la tarifa o el Anexo C (vence el 31/12/2026). Reusar itaipu.js.
 - (19/12) Puerto de Chancay (Perú): EE.UU. y China cruzan posturas (diciembre de 2026; verificar).
