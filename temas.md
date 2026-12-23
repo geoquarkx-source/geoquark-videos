@@ -5,10 +5,10 @@ Lo que rindió: geopolítica latinoamericana con un "contra" claro y algo injust
 1. (✅ hecho el 20/12 como "rehenes mutuos" Chile–Argentina) Parte 2 posible: si avanza el túnel de Magallanes o la ruta "Chile x Chile", o si hay otro corte en Punta Delgada. Reusar rehenes.js.
 2. Los campos de minas que quedan en las fronteras de Latinoamérica (CNN, oct. 2026; hermano de la Zanja).
 3. (✅ hecho el 21/12 como video suelto) Malvinas 1982: el papel de Chile. Parte 2 posible: el Beagle 1978 / Operación Soberanía en reel, o qué recibió Chile a cambio (Hunter, Canberra). Reusar chilemalv.js.
-4. Puerto de Chancay: EE.UU. y China se pelean por un puerto de Perú (verificar diciembre de 2026).
+4. (✅ hecho el 23/12 como PARTE 2 de "China en Sudamérica") Puerto de Chancay. Posible parte 3: el tren Chancay–Andes de PowerChina (US$ 420 M, 2028) o el "cable chino" de Chile; o si el fallo de Ositran se apela. Reusar chancay.js (pelícano, grúas, globo).
 5. ~~Rincón de Artigas, parte 2 / Isla Brasilera~~ (publicado el 21/12).
 6. Perú y Bolivia: el nuevo paso fronterizo en la Amazonía y la cumbre del 22/12 (verificar). Gancho posible: los Convenios de Ilo (Bolivia Mar, 24/1/1992) los firmaron Alberto Fujimori y Jaime Paz Zamora, los padres de los presidentes que se reúnen ahora (Correo del Sur 2/8/2026); Perú ofreció Ilo, Matarani, Callao y Chancay el 27/11. OJO: Bolivia Mar ya salió en el reel de Bolivia (18/12) y en el largo de fronteras: usarlo solo como dato.
-7. (✅ hecho el 21/12 como PARTE 1 de "China en Sudamérica") Estación espacial china de Neuquén. PARTE 2 = puerto de Chancay (22/12, 9:41).
+7. (✅ hecho el 21/12 como PARTE 1 de "China en Sudamérica") Estación espacial china de Neuquén. PARTE 2 = puerto de Chancay (✅ 23/12).
 8. Itaipú, parte 2: el Anexo C vence el 31/12/2026 (fecha concreta = noticia).
 9. Esequibo, parte 3: apenas salga el fallo de la Corte.
 10. Fronteras raras de Latinoamérica (serie fija): enclaves, islas compartidas, límites sin trazar.

@@ -476,3 +476,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Contador de año: gq.fmt pone punto de miles (1.986); para años, str(round()).
 - Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos (≈1 s por cuadro por proceso), parche 2 min ×2, render 3 min, final 1 min. 47,8 s con 7 frases y ~120 palabras.
 - Hoy 4 corridas arrancaron juntas (15:25–15:43): cada una eligió otro tema por la regla de "en producción", pero conviene revisar el disparador de las tareas programadas (gasta 4 reels de golpe).
+
+## 2026-12-23 — reel Chancay, PARTE 2 de "China en Sudamérica" (qué mejoró respecto del anterior)
+- Parte 2 que cambia de país (Neuquén → Perú) con el recap en la frase 2 (antena + piche de noche) y el gancho autosuficiente: lugar nombrado ("CHANCAY, PERÚ: UN PUERTO CHINO") + a los 2,3 s el conflicto con EE.UU.
+- Personaje nuevo: PELÍCANO peruano con gorra de capitán (pelican() en chancay.js), sobre un pilote EN EL AGUA delante del barco: en el muelle quedaba tapado por los contenedores del barco. Grúa pórtico reusable crane() con ciclo de carga, ship() portacontenedores, scanner() y truck() con "rayos X".
+- Globo nuevo con Natural Earth 1:110m (tools/3d/models/_world110.js, generado con world-atlas en /tmp; LAND + PERU/CHINA/USA). Pos en la esfera de three: u=(lon+180)/360, v=(90−lat)/180 → x=−R·cos(2πu)·sin(πv), y=R·cos(πv), z=R·sin(2πu)·sin(πv); rotation.y positiva muestra más al oeste. Ruta como TubeGeometry con setDrawRange.
+- Cartel nuevo PUERTA DE CONTENEDOR (chapa corrugada + barras de cierre), etiqueta tipo precinto con hilo, transición CONTENEDORES que cruzan desde lados alternos y LÁSER DE ESCÁNER dentro de la frase.
+- Vista previa con prev.py ANTES del render completo: encontró 6 problemas de cámara (mazo y banderas fuera de cuadro, lupa fuera de cuadro, escáneres invisibles, plano de la plata vacío). Un patch3d de 2 tramos + anchors.py arregló los últimos sin re-render total.
+- CUIDADO: hoy arrancaron 4 corridas casi a la vez; al hacer push con conflicto en videos/shorts/index.json, rehacer la lista desde la versión remota y agregar la entrada propia (nunca pisar las de otros).
+- Tiempos con 2 núcleos: voz 1 min, 3D 7,5 min con 4 procesos, parche 3 min, render 4 min, final 1 min. 50,2 s con 8 frases y ~125 palabras: largo; la próxima, 7 frases.
