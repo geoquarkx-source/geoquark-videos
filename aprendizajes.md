@@ -494,3 +494,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - gq.fmt pone separador de miles: para AÑOS usar str(round(...)) ("1.995" quedaba mal).
 - Hoy arrancaron 4 corridas a la vez: chequear en calendario.md el estilo y la SEMILLA de música de los otros reels del día antes del final (Chancay ya usaba seed 431 y Hielo 2 lofi → cambié a trap 441 con solo rehacer el final, 1 min).
 - Tiempos con 2 núcleos: voz 1 min, 3D 8 min con 4 procesos (≈1,2 s por cuadro por proceso), render 3 min, final 1 min. 45,9 s con 7 frases y ~135 palabras.
+
+## 2026-12-23 — reel Brasil y las tierras raras, PARTE 1 de "Tierras raras de Latinoamérica" (qué mejoró respecto del anterior)
+- Tema que estaba abandonado desde el 21/12 y con 4 corridas arrancando a la vez: se eligió por ser ciencia/tecnología con un "contra" claro (Brasil vs. EE.UU.) y algo absurdo (la única mina que produce ya es de una empresa de EE.UU.). Serie nueva para empujar seguidores.
+- Personajes nuevos reusables: capibara minera con casco y linterna (Brasil) y águila de aduana con gorra (EE.UU.); camión volcador de juguete; pepitas facetadas emisivas (nug()).
+- Mina a cielo abierto con terrazas = anillos (RingGeometry) + paredes CylinderGeometry abiertas con BackSide: barato y se lee al instante.
+- Comparación de reservas con losas (1 losa = 2 M t) que crecen; la torre de Brasil se cubre de plantas = "casi sin explotar".
+- Errores atrapados: gq.fmt redondea a entero (37,5 → 38): para decimales, formatear a mano. Carteles 3D entre la cámara y el protagonista: la cámara los atraviesa al moverse; ponerlos DETRÁS del protagonista.
+- Con 2 núcleos: voz 1 min, 3D 7 min con 4 procesos, parche 1,5 min, render 3,5 min, final 1 min. 50,4 s con 8 frases y ~125 palabras: largo; volver a ~110 palabras.
+- 4 corridas en simultáneo (15:25–15:45): se coordinaron por calendario.md con 50 min entre publicaciones; esta quedó para las ~18:27.

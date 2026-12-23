@@ -16,6 +16,7 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (23/12) SERIE "Tierras raras de Latinoamérica": PARTE 1 (Brasil vs. EE.UU.) hecha el 23/12; falta la PARTE 2 para el 24/12: Chile (proyecto de arcillas de Aclara en Penco/Biobío, conflicto ambiental y quién compra) — verificar novedades. Recap de 3 s después del gancho (capibara sobre la pila). Reusar capi()/eagle()/nug() de brasiltr.js.
 - Taiwán y los chips: TSMC ~70 % del mercado de fabricación por encargo (2025, TrendForce); Taiwán ~90 % de los chips lógicos más avanzados. Fábricas nuevas en EE.UU., Japón y Alemania. Tensión China–EE.UU. (contar ambas posturas).
 - Bukele en Haití, parte 2: por qué Haití llegó a esta crisis de pandillas (contexto histórico, fuerza de la ONU).
 - Canal de Panamá, parte 2: puertos de Balboa/Cristóbal, EE.UU. y China (ya se hizo la parte del agua, 14/12).
