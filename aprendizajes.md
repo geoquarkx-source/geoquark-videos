@@ -485,3 +485,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Vista previa con prev.py ANTES del render completo: encontró 6 problemas de cámara (mazo y banderas fuera de cuadro, lupa fuera de cuadro, escáneres invisibles, plano de la plata vacío). Un patch3d de 2 tramos + anchors.py arregló los últimos sin re-render total.
 - CUIDADO: hoy arrancaron 4 corridas casi a la vez; al hacer push con conflicto en videos/shorts/index.json, rehacer la lista desde la versión remota y agregar la entrada propia (nunca pisar las de otros).
 - Tiempos con 2 núcleos: voz 1 min, 3D 7,5 min con 4 procesos, parche 3 min, render 4 min, final 1 min. 50,2 s con 8 frases y ~125 palabras: largo; la próxima, 7 frases.
+
+## 2026-12-23 — reel Tiwintza, Ecuador dueño de 1 km² en Perú (qué mejoró respecto del anterior)
+- Tema de la serie fija "Fronteras raras" sacado del largo de fronteras (que casi no tuvo vistas en YouTube): la investigación ya estaba en fuentes/fronteras-largo.md → investigación en 5 minutos. Reusar así los otros temas del largo (Martín García, Portillos, Oyapoque).
+- Modelo nuevo tools/3d/models/tiwintza.js: tres decorados elegidos POR TIEMPO (P.shots [[t,'J'|'M'|'C']]) con cámaras relativas al decorado activo; así un solo SceneClip cambia de escena sin que se vean los otros decorados de fondo. Reusa hito() y la loma del km² de fr.js.
+- Comparación de superficie + dato en el mismo decorado: 140 canchas (grilla 10 × 14, 1 unidad = 100 m) que brotan en ondas y después 852 minas con InstancedMesh (6 por cancha) que se desactivan en ola; la última sube girando. Un decorado sirve para dos frases.
+- Gancho: la primera cámara estaba demasiado cerca (Hito cortado, sin el km²); abrir lo suficiente para ver personaje + bandera + cerco desde el cuadro 0.
+- gq.fmt pone separador de miles: para AÑOS usar str(round(...)) ("1.995" quedaba mal).
+- Hoy arrancaron 4 corridas a la vez: chequear en calendario.md el estilo y la SEMILLA de música de los otros reels del día antes del final (Chancay ya usaba seed 431 y Hielo 2 lofi → cambié a trap 441 con solo rehacer el final, 1 min).
+- Tiempos con 2 núcleos: voz 1 min, 3D 8 min con 4 procesos (≈1,2 s por cuadro por proceso), render 3 min, final 1 min. 45,9 s con 7 frases y ~135 palabras.
