@@ -108,6 +108,7 @@
 - 15:45 ARG — 🛠️ EN PRODUCCIÓN reel "Ecuador es dueño de 1 km² adentro de Perú" (Tiwintza; serie fija "Fronteras raras", video suelto; los otros dos en producción son Chancay y Hielo Sur 2). Carpeta produccion/2026-12-23-tiwintza. Publicar ≥50 min después del anterior.
 - 15:28 ARG — (publicado 15:53, ver arriba) EN PRODUCCIÓN reel "Campo de Hielo Sur, PARTE 2: otra patrulla argentina" (noticia del 22/12, BioBio; la parte 1 del 19/12 rindió 1.220 en IG). Carpeta produccion/2026-12-23-hielo2. (Otra corrida está con Chancay desde las 15:26: publicar ≥50 min después de ella.)
 - 15:56 ARG — ⏳ Chancay (parte 2) TERMINADO y subido (videos/2026-12-23-chancay.mp4): se publica a las 16:45 (50 min después de Hielo Sur 2). Las otras corridas: publicar ≥50 min después de Chancay (no antes de las ~17:35).
+- 15:58 ARG — ⏳ Tiwintza TERMINADO y subido (videos/2026-12-23-tiwintza.mp4): se publica a las ~17:36 (50 min después de Chancay). Brasil/tierras raras: no antes de las ~18:26.
 - 15:26 ARG — 🛠️ EN PRODUCCIÓN reel "Chancay", PARTE 2 de la serie "China en Sudamérica" (el 22/12 no hubo reels; la parte 1 tiene 1.244 vistas en IG). Carpeta produccion/2026-12-23-chancay.
 - Nota: el "tierras raras Brasil–EE.UU." en producción del 21/12 18:45 nunca se publicó (quedó abandonado).
 
