@@ -503,3 +503,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Errores atrapados: gq.fmt redondea a entero (37,5 → 38): para decimales, formatear a mano. Carteles 3D entre la cámara y el protagonista: la cámara los atraviesa al moverse; ponerlos DETRÁS del protagonista.
 - Con 2 núcleos: voz 1 min, 3D 7 min con 4 procesos, parche 1,5 min, render 3,5 min, final 1 min. 50,4 s con 8 frases y ~125 palabras: largo; volver a ~110 palabras.
 - 4 corridas en simultáneo (15:25–15:45): se coordinaron por calendario.md con 50 min entre publicaciones; esta quedó para las ~18:27.
+
+## 2026-12-23 — reel Guatemala–Belice, la carretera de 1859 (qué mejoró respecto del anterior)
+- Tema sacado otra vez del largo de fronteras (fuentes/fronteras-largo.md sección 6) + un dato absurdo nuevo (la carretera del art. VII y la cuenta de £50.000 de 1934): investigación en ~10 min.
+- Personajes nuevos por país con aves nacionales: QUETZAL (Guatemala) y TUCÁN (Belice), bird(par,'Q'|'T') + bAnim (pull, shake, flap, up, angry). El "tira y afloja" con sogas (setRope entre dos Vector3) muestra el reclamo sin texto.
+- Errores atrapados en prev.py antes del render: Guatemala del mismo azul que el mar (no usar azul para países en mapas con agua), árboles entre la cámara y el camino (en decorados de "camino", árboles solo del lado de atrás y arbustos bajos adelante), y el derrumbe del camino visto de costado no se entendía: cámara A LO LARGO del camino, detrás del personaje.
+- patch3d solo de la frase 3 (~2 min) en vez de re-render total.
+- Ojo: el timeout de 2 min del shell corta los comandos largos (patch3d se cortó): todo lo que dure más, con nohup en segundo plano.
+- Con 2 núcleos: voz 1 min, 3D 9 min con 4 procesos, parche 3,5 min, render 3,5 min, final 1 min. 49,8 s con 7 frases y ~120 palabras.
