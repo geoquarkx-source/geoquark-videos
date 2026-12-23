@@ -93,6 +93,10 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2026-12-23
+- 15:26 ARG — 🛠️ EN PRODUCCIÓN reel "Chancay", PARTE 2 de la serie "China en Sudamérica" (el 22/12 no hubo reels; la parte 1 tiene 1.244 vistas en IG). Carpeta produccion/2026-12-23-chancay.
+- Nota: el "tierras raras Brasil–EE.UU." en producción del 21/12 18:45 nunca se publicó (quedó abandonado).
+
 ## 2026-12-21
 - 18:45 ARG — 🛠️ EN PRODUCCIÓN reel "Brasil amenaza con cortarle las tierras raras a EE.UU." (tecnología + geopolítica LatAm, video suelto).
 - 13:10 ARG — ✅ PUBLICADO reel "Chile ayudó en secreto a Inglaterra en Malvinas" (geopolítica latinoamericana, pedido en un comentario de IG: Chile neutral en 1982; radar en Punta Arenas sobre Comodoro Rivadavia, Río Gallegos, Río Grande y Ushuaia con avisos de despegues; aviones británicos en la isla San Félix pintados con colores chilenos (Sidney Edwards, ex RAF, 2014); Matthei: temían ser los próximos, Beagle 1978; Balza: "pacto secreto"; carta de Thatcher a The Times de 1998). Video suelto. 44,2 s.
