@@ -527,3 +527,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - prev.py otra vez atrapó lo grave antes del render (barco fuera de cuadro en el gancho, cámara dentro de la montaña, pudú tapado). Con prev bien hecho no hizo falta patch3d.
 - Pendiente para el gancho: barcos vistos de costado y bajos (a la altura del agua), no desde arriba; con la cubierta de frente no se entiende que es un barco.
 - Tiempos con 2 núcleos: voz 1 min (x2 por recorte), 3D 10 min con 4 procesos, render 4 min, final 1 min. 51,2 s con 7 frases y ~125 palabras: todavía largo, apuntar a ~110.
+
+## 2026-12-24 — reel Guantánamo PARTE 2, los marines (qué mejoró respecto del anterior)
+- Parte 2 de un top de Facebook (Guantánamo 7.248) disparada por la agenda de EFE del día ("EE.UU. aumenta la actividad militar cerca de Cuba"): buscar en las agendas de Infobae/EFE del día da noticias LatAm frescas en 2 búsquedas.
+- Tema militar delicado: se contaron los hechos con fuente y quién dice qué (Pentágono "rutina", Cuba "negocia sin presión", demócratas en contra), sin opinar; cierre con pregunta abierta "¿rutina o algo más?".
+- Personajes nuevos por país: TOCORORO (Cuba) y ÁGUILA con gorra militar (EE.UU.); lancha de desembarco, helicóptero, Pentágono (cilindro de 5 lados + patio) y Capitolio reusables en guantanamo2.js.
+- En 9:16 el ancho visible a 15 u de distancia es ~8 u: para el gancho con dos protagonistas (lancha + personaje) hubo que alejar la cámara a ~20 u y poner al personaje ENTRE la lancha y la cámara pero a un costado, de frente (de espaldas no sirve).
+- Carteles 3D grandes (PENTÁGONO, CONGRESO) chocan con la tarjeta de arriba o el subtítulo: si la tarjeta ya lo dice, no hace falta el cartel 3D.
+- patch3d en paralelo: copiar primero la caché a la carpeta nueva (a mano) y después lanzar 2 patch3d con tramos distintos; así 4 tramos en ~3 min.
+- Con 2 núcleos: voz 2 min (×2 por recorte del guion de 151 a 136 palabras), 3D 7 min con 4 procesos, 2 rondas de patch 3+2 min, render 4 min, final 1 min. 46,2 s con 7 frases: buena duración.

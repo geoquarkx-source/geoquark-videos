@@ -30,7 +30,7 @@ Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras
 - (15/12) Cumbre Trump–Xi y G20 de Doral: resultados finales.
 - (15/12) Interceptores en órbita: prueba de la Cúpula Dorada en 2027.
 
-- (17/12) Guantánamo, parte 2 (hecho el 17/12): retomar si llegan las tropas o si cambia algo entre EE.UU. y Cuba. Reusar guantanamo.js.
+- (✅ 24/12 PARTE 2: marines y ejercicios del Comando Sur) Guantánamo PARTE 3 si llegan las tropas, si hay una operación o si avanza la negociación/el exilio en Turquía. Reusar guantanamo2.js (tocororo, águila, lancha). Antes: (17/12) Guantánamo, parte 2: retomar si llegan las tropas o si cambia algo entre EE.UU. y Cuba.
 - (19/12) Esequibo, parte 3: apenas salga el fallo. Antes decía: la CIJ dictaría sentencia entre ahora y enero de 2027 (muy buen tema apenas salga el fallo).
 - (✅ 21/12) Malvinas 1982: el papel de Chile.
 - (17/12) Ormuz: minas y petroleros incendiados (Just Security 17/12); falla San Ramón bajo Santiago de Chile (EFE 17/12).
