@@ -1,0 +1,9 @@
+# Fuentes — Minas en la frontera de Chile (reel 24/12/2026, PARTE 1 de "Fronteras minadas")
+- "Casi 180.000 minas": comunicado oficial de 2020 citado por NTN24 (1/8/2023): Chile destruyó 179.815 minas y liberó más de 27 millones de m². https://www.ntn24.com/noticias-actualidad/varios-militares-chilenos-heridos-por-la-explosion-de-una-mina-antitanque-de-la-epoca-de-la-dictadura-de-pinochet-434630 · El Dínamo (14/9/2026): "cerca de 200.000 artefactos".
+- Camioneta en Arica, a ~280 m del límite con Perú, en zona "delimitada y señalizada como zona minada", mina antitanque, septiembre de 2026: El Dínamo 14/9/2026 https://www.eldinamo.cl/pais/2026/09/14/explosion-de-camioneta-en-limite-con-peru-por-que-chile-aun-tiene-campos-minados-en-sus-fronteras/ · CNN Chile (oct. 2026) https://www.cnnchile.com/mundo/los-territorios-de-america-latina-que-todavia-permanecen-marcados-por-campos-minados/ (víctimas: las fuentes no coinciden → no se dice).
+- Dictadura de Pinochet (1973–1990), décadas del 70 y 80, fronteras con Perú, Bolivia y Argentina: CNN Chile (oct. 2026); NTN24 2023. Miedo a un conflicto con Argentina, Bolivia y Perú (1978): MercoPress 29/5/2016.
+- 194 campos minados (Arica y Parinacota, Antofagasta, Magallanes, islas del canal Beagle): MercoPress 29/5/2016 https://en.mercopress.com/2016/05/29/chile-has-cleared-140-of-194-minefields-by-2020-the-territory-should-entirely-free
+- 2020: Chile dice haber retirado todas sus minas antipersonal (tratado de Ottawa, adhesión 2001); quedan antitanque, que el tratado no cubre; Defensa: no hay plan de despeje de antitanque: El Dínamo 14/9/2026; CNN Chile.
+- Antitanque: ~10,5 kg de TNT, se activa con 160–200 kg; antipersonal ~29 g, 15–20 kg (cmdte. Rodrigo Parada en El Dínamo 14/9/2026).
+- 2023: seis militares heridos haciendo mantenimiento en un campo minado en el Hito 15 (Arica): NTN24.
+- Parte 2: Ecuador sembró minas en la frontera con Perú en la guerra del Cenepa (1995): CNN Chile (oct. 2026).

@@ -1,0 +1,9 @@
+# Minas en la frontera de Chile — PARTE 1 de "Fronteras minadas" (guion visual)
+Paleta "desierto y peligro": arena de Atacama, ocre, cielo cobalto, rojo señal, amarillo advertencia (negro/amarillo a rayas), crema. Carteles = SEÑAL DE PELIGRO (panel amarillo con franjas negro/amarillo arriba y abajo y triángulo de calavera-mina; entra cayendo y rebota como un cartel clavado). Etiquetas = CINTA DE PELIGRO amarilla. Transición: CINTA "PELIGRO MINAS" que cruza en diagonal. Dentro de la frase: ONDA DE DETECTOR (anillos amarillos). Subtítulos abajo con recuadro amarillo. "FRONTERAS MINADAS · PARTE 1" arriba desde 3,3 s.
+0. Cuadro 0: desierto de Arica, cerco con carteles triangulares "PELIGRO MINAS", PUDÚ (Chile) con detector de metales; minas que asoman de la arena y saltan a una pila con contador. Cartel: "CHILE: ¡SU FRONTERA SIGUE MINADA!"; a los 3 s, sello "TODAVÍA QUEDAN".
+1. Camioneta que avanza por una huella, a 280 m del hito con Perú (bandera PE en un hito); BUM de humo de dibujito, la camioneta salta y queda volcada; cartel 280 m.
+2. Mapa en relieve del cono sur (Natural Earth): Chile en rojo, Perú, Bolivia y Argentina se levantan; minas que caen en fila a lo largo de las fronteras; gorra militar/año 1973–1990.
+3. Franja larga de 194 parcelitas cercadas con banderita roja que aparecen de norte (Arica) a sur (Beagle) mientras la cámara la recorre; contador 0→194.
+4. Desminado: soldado-pudú con detector, minas chicas que van a un contenedor (contador 179.815), sello verde OTTAWA ✓; después cae una mina antitanque gigante con un ✗ "NO ENTRA".
+5. Balanza: el pudú camina sobre la antitanque (no pasa nada, medidor 20 kg); entra la camioneta (medidor >160 kg) → luz roja y destello; cartel "SIN PLAN PARA SACARLAS".
+6. Mapa de Sudamérica: zoom a Ecuador–Perú con un "?" y la fecha 1995; botón SEGUIR + "MAÑANA, LA PARTE 2".
