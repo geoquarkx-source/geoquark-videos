@@ -536,3 +536,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Carteles 3D grandes (PENTÁGONO, CONGRESO) chocan con la tarjeta de arriba o el subtítulo: si la tarjeta ya lo dice, no hace falta el cartel 3D.
 - patch3d en paralelo: copiar primero la caché a la carpeta nueva (a mano) y después lanzar 2 patch3d con tramos distintos; así 4 tramos en ~3 min.
 - Con 2 núcleos: voz 2 min (×2 por recorte del guion de 151 a 136 palabras), 3D 7 min con 4 procesos, 2 rondas de patch 3+2 min, render 4 min, final 1 min. 46,2 s con 7 frases: buena duración.
+
+## 2026-12-24 — reel Minas en la frontera de Chile, PARTE 1 de "Fronteras minadas" (qué mejoró respecto del anterior)
+- Tema de la lista priorizada (n.º 2, hermano de la Zanja) con gancho de número fuerte + giro ("sacó 180.000… y todavía quedan") y lugar en el cartel desde el cuadro 0. Serie nueva porque los 3 reels anteriores del día eran partes 2.
+- Investigación en ~10 min: El Dínamo (incidente y datos técnicos) + CNN Chile (panorama regional, que da la parte 2) + NTN24/MercoPress (cifras oficiales). Cuando dos fuentes no coinciden (¿hubo un muerto?), el dato no va.
+- 194 parcelas con InstancedMesh (4 mallas, matrices por cuadro): barato y se ve "muchos" al instante. En vistas desde arriba, sacar las montañas del decorado (tapaban todo).
+- Números en el cartel: fijos (194, 160 kg); los contadores van en etiquetas chicas (≈ 179.815 MINAS SACADAS), así nunca se lee "0".
+- Sello 3D que choca con el cartel de arriba: ponerlo ADELANTE del protagonista (más cerca de la cámara) y más chico, no más arriba.
+- Tiempos con 2 núcleos: voz 1 min, 3D 5 min con 4 procesos, 2 parches de ~30 s, render 4 min, final 1 min. 47,9 s con 7 frases y ~125 palabras.
+- Ojo: `make.py render` necesita la lista explícita de escenas (0,2,4,6 y 1,3,5), no "0,2,4..".
