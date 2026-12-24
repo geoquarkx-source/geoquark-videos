@@ -511,3 +511,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - patch3d solo de la frase 3 (~2 min) en vez de re-render total.
 - Ojo: el timeout de 2 min del shell corta los comandos largos (patch3d se cortó): todo lo que dure más, con nohup en segundo plano.
 - Con 2 núcleos: voz 1 min, 3D 9 min con 4 procesos, parche 3,5 min, render 3,5 min, final 1 min. 49,8 s con 7 frases y ~120 palabras.
+
+## 2026-12-24 — reel Penco, PARTE 2 de "Tierras raras de Latinoamérica" (qué mejoró respecto del anterior)
+- Gancho con "un pueblo votó NO y la aprobaron igual" (algo injusto/absurdo + lugar nombrado en el cartel desde el cuadro 0: "PENCO, CHILE: ¡EL 99 % DIJO NO!"). Contador animado en el cartel del gancho = MAL (a los 0,7 s mostraba "0 %"): en el gancho el número va fijo.
+- Personaje nuevo por país: PUDÚ (Chile) con cartel de protesta; pudu()/pAnim()/placard() en penco.js, reusable para cualquier reel de Chile. El cartel conviene colgarlo del cuerpo, no del brazo (con el brazo se iba de costado).
+- Papeletas que caen: usar lookAt(cámara) en planos con texto; si giran, se leen al revés ("ON").
+- Comparación de votos con grilla de 100 papeletas (99 NO, 1 SÍ): se entiende sola. Expedientes que caen de a uno con X = "lo intentó 5 veces".
+- prev.py antes del render atrapó: pudú cortado en el cuadro 0, folders chicos y abajo, barco sin el muelle de EE.UU. Después del render completo, patch3d de 2 frases (~3 min) + anchors.py.
+- Con 2 núcleos: voz 1 min, 3D 7,5 min con 4 procesos, parche 3 min, render 3 min, final 1 min. 50,4 s con 8 frases y ~120 palabras: sigue largo; la próxima, 7 frases.

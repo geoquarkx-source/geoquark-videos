@@ -94,8 +94,16 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2026-12-24
-- 09:43 ARG — 🛠️ EN PRODUCCIÓN reel "Tierras raras de Latinoamérica", PARTE 2: Chile (arcillas de Aclara en Penco/Biobío). Carpeta produccion/2026-12-24-chile-tr.
-
+- Reels publicados hoy: 1/5 (Penco tierras raras parte 2).
+- 10:14 ARG — ✅ PUBLICADO reel "El 99 % votó NO a una mina de tierras raras en Chile… y la aprobaron", PARTE 2 de "Tierras raras de Latinoamérica" (serie COMPLETA; geopolítica LatAm + tecnología: Penco, Biobío; consulta no vinculante del 27/2/2022 ≈99 % NO; 5 trámites ambientales fallidos 2016–2023; aprobado por la Comisión de Evaluación del Biobío (8/6/2026) y confirmado por el Comité de Ministros el 30/11/2026; primer proyecto de tierras raras del país; faena a ~3 km de la plaza; posturas: Aclara (empleo, sin explosivos ni relaves, agua reciclada) vs. alcalde Rodrigo Vera ("incompatible", Tribunal Ambiental de Valdivia); exportaría principalmente a EE.UU.). Recap de 3 s en la frase 2. 50,4 s.
+  - IG media 18115924913462131 · FB reel 1420153116671428 (post 1528206300373932_122103500193591108) · archivo videos/2026-12-24-penco-tierras-raras.mp4 · fuentes/penco-tierras-raras.md
+  - Paleta "arcilla y bahía" (azul bahía, arcilla salmón, ocre, verde bosque nativo, lavanda, crema, rojo voto). Apertura: PUDÚ con cartel NO junto a la urna en la plaza de Penco con papeletas que caen; a los 5,6 s cae un SELLO "APROBADO" gigante sobre el cerro de arcilla. Carteles = PAPELETA DE VOTO (casilla que se cruza, esquina doblada, cae desde arriba); etiquetas = calcomanía con casilla tildada. Transición: PAPELETAS gigantes en diagonal; dentro de la frase, TIMBRE (anillo de sello). Subtítulos abajo con recuadro lavanda. "TIERRAS RARAS · PARTE 2" desde 3,3 s.
+  - 3D nuevo: tools/3d/models/penco.js (seis decorados: plaza de Penco con kiosco, casas, bahía, urna, cerro de arcilla con excavadora, cinta de 3 km; recap capibara + camión-águila; 5 expedientes que caen con X + grilla de 100 papeletas 99 NO/1 SÍ; escritorio con sellos APROBADO/CONFIRMADO y sillas de ministros; balanza Aclara vs. Penco + Tribunal Ambiental que sube; barco con concentrado Chile → muelle de EE.UU. con el águila). Personaje nuevo pudu().
+  - Música: base cinematic, seed 461 (cinematic→trap→cinematic→lofi). Voz 1.04. Audio mean -16,7 dB / max -0,7 dB.
+  - Calidad (vuelta 2): gancho 9, legibilidad 9, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9, cierre 9 (produccion/2026-12-24-chile-tr/critica.md).
+  - YouTube Short (lo sube Baltasar): título "El 99 % votó NO a una mina en Chile… y la aprobaron ⛏️" · descripción en videos/shorts/index.json · copia: videos/shorts/El 99 por ciento votó NO a una mina en Chile y la aprobaron.mp4
+  - 📌 SERIE "Tierras raras de Latinoamérica": completa (Brasil + Chile). Parte 3 posible: si se presenta la reclamación al Tribunal Ambiental de Valdivia o si Brasil decide las restricciones (enero 2027). Reusar penco.js (pudú) y brasiltr.js.
+  - Próximo reel no antes de las 11:04 ARG.
 ## 2026-12-23
 - Reels publicados hoy: 5/5 (Campo de Hielo Sur parte 2, Chancay, Tiwintza, Brasil tierras raras parte 1, Guatemala–Belice). DÍA COMPLETO.
 - Corrida 21:41: día completo, sin reel nuevo; solo comentarios (no había nuevos).
