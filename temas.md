@@ -23,7 +23,7 @@ Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras
 - El modelo Bukele en El Salvador: cifras y críticas.
 - Venezuela, Esequibo y el petróleo.
 - Hidrovía parte 2 (si rinde): Canal Magdalena y la salida argentina al mar sin pasar por Uruguay; o el hierro del Mutún (Bolivia).
-- Danstar parte 2 (hecho el 17/12; retomar si zarpa, previsto primera semana de enero de 2027, o si sale el protocolo Argentina–Chile).
+- (✅ 24/12 PARTE 2: la cumbre de energía suspendida + embargo) Danstar PARTE 3 cuando zarpe (primera semana de enero de 2027, prometido en el cierre) o si Argentina responde/intercepta. Reusar danstar2.js.
 - (17/12) Sea Lion / ley de los 20 años, parte 2 (hecho el 17/12): retomar cuando vote el Senado o si empieza la perforación (no antes del 21/3/2027). Reusar sealion.js.
 - (17/12) Magallanes, la región de Chile que recibe ~95 % de sus suministros cruzando Argentina (dato del gobernador Flies; verificar).
 - (15/12) Haití parte 2: evacuación por mar de Carrefour durante la ofensiva salvadoreña (Bukele fue lo más visto en YouTube).

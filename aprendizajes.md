@@ -519,3 +519,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Comparación de votos con grilla de 100 papeletas (99 NO, 1 SÍ): se entiende sola. Expedientes que caen de a uno con X = "lo intentó 5 veces".
 - prev.py antes del render atrapó: pudú cortado en el cuadro 0, folders chicos y abajo, barco sin el muelle de EE.UU. Después del render completo, patch3d de 2 frases (~3 min) + anchors.py.
 - Con 2 núcleos: voz 1 min, 3D 7,5 min con 4 procesos, parche 3 min, render 3 min, final 1 min. 50,4 s con 8 frases y ~120 palabras: sigue largo; la próxima, 7 frases.
+
+## 2026-12-24 — reel Danstar PARTE 2, la cumbre de energía suspendida (qué mejoró respecto del anterior)
+- Parte 2 disparada por noticia de un tema top (Danstar 1.414 en IG): buscar "<tema> + noticia de la semana" encontró dos giros nuevos (cumbre de Vaca Muerta suspendida + embargo judicial) en 10 min.
+- Personaje nuevo por país: HORNERO (Argentina) con pañuelo celeste y blanco, hornero()/hAnim() en danstar2.js; junto al pudú (Chile) arman la pareja AR–CL reusable.
+- Montañas de fondo con conos: pasar sh=false a mesh() (sin sombras) o salen rayadas (acné de sombra).
+- prev.py otra vez atrapó lo grave antes del render (barco fuera de cuadro en el gancho, cámara dentro de la montaña, pudú tapado). Con prev bien hecho no hizo falta patch3d.
+- Pendiente para el gancho: barcos vistos de costado y bajos (a la altura del agua), no desde arriba; con la cubierta de frente no se entiende que es un barco.
+- Tiempos con 2 núcleos: voz 1 min (x2 por recorte), 3D 10 min con 4 procesos, render 4 min, final 1 min. 51,2 s con 7 frases y ~125 palabras: todavía largo, apuntar a ~110.
