@@ -93,6 +93,9 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2026-12-24
+- 09:43 ARG — 🛠️ EN PRODUCCIÓN reel "Tierras raras de Latinoamérica", PARTE 2: Chile (arcillas de Aclara en Penco/Biobío). Carpeta produccion/2026-12-24-chile-tr.
+
 ## 2026-12-23
 - Reels publicados hoy: 5/5 (Campo de Hielo Sur parte 2, Chancay, Tiwintza, Brasil tierras raras parte 1, Guatemala–Belice). DÍA COMPLETO.
 - Corrida 21:41: día completo, sin reel nuevo; solo comentarios (no había nuevos).
