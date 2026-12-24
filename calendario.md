@@ -95,6 +95,7 @@
 
 ## 2026-12-23
 - Reels publicados hoy: 5/5 (Campo de Hielo Sur parte 2, Chancay, Tiwintza, Brasil tierras raras parte 1, Guatemala–Belice). DÍA COMPLETO.
+- Corrida 21:41: día completo, sin reel nuevo; solo comentarios (no había nuevos).
 - 19:24 ARG — ✅ PUBLICADO reel "Guatemala dice que medio Belice es suyo… por una carretera que nunca se hizo" (geopolítica latinoamericana, video suelto: reclamo de más de 11.000 km², casi la mitad de Belice; audiencias en La Haya del 22 al 26/2/2027; tratado de 1859, art. VII: camino de Guatemala a la costa, nunca construido; 1934: Guatemala pide £50.000 + intereses desde 1859; posturas: sin camino no hay tratado vs. vale el límite de 1859; Guatemala reconoce a Belice desde 1991). 49,8 s.
   - IG media 17922184605516499 · FB reel 1185136687547776 (post 1528206300373932_122102925135591108) · archivo videos/2026-12-23-guatemala-belice.mp4
   - Paleta "quetzal y caribe" (verde quetzal, escarlata, turquesa caribe, arena, azul marino, oro). Apertura: TIRA Y AFLOJA sobre el mapa en relieve (quetzal vs. tucán tiran del sur de Belice). Carteles = LETRERO VIAL verde colgado que se balancea; etiquetas = píldora con franja de asfalto; transición = ASFALTADORA; dentro de la frase = PLUMAS. "GUATEMALA vs. BELICE" arriba desde 3,3 s.
