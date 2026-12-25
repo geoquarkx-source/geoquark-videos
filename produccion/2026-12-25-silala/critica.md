@@ -13,4 +13,4 @@
 2. La Haya arranca ya del lado del pudú (sin el poste solo).
 3. Mapa: cámara más alta en 4.400 m para ver la columna con la gota.
 ## Vuelta 2
-(ver abajo)
+Tramo 2016 entero (llama, megáfono, sirena, pudú); La Haya arranca con el pudú en su platillo; mapa más alto. Cartel de Morales sin comillas ("ACUSA A CHILE DE ROBAR EL AGUA") porque la cita textual no está confirmada en español. Notas finales: gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 8, sonido 8, exactitud 9, cierre 9. mp4: cuadro 0 con cartel + llama (no negro), mean -17,2 dB / max -0,8 dB, 39 MB (no hizo falta fit_size).

@@ -571,3 +571,10 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Un cambio de estado (calendario 2009 → 2027) tiene que pasar ANTES de un paneo rápido, o no se ve. Revisar con prev.py el cuadro justo antes del corte.
 - Tema triste (muerte en el desminado): solo lo que dice la fuente, niebla que se cierra + bandera a media asta y lazo de luto, sin mostrar el choque.
 - Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos, patch3d de 3 tramos ~4 min, render 4 min, final 1 min. 49,9 s con 7 frases y ~136 palabras: largo; apuntar a ~115.
+
+## 2026-12-25 — reel Silala (qué mejoró respecto del anterior)
+- Día de Navidad sin noticias LatAm frescas con conflicto: se usó la serie fija "Fronteras raras" con un caso cerrado pero absurdo (un país que dice que un río no es un río + un juez que dice que el fallo no decide nada). Investigación en 4 búsquedas (CIJ, Al Jazeera, Univ. de Navarra, Wikipedia); el año de la concesión no coincidía entre fuentes → "hace un siglo".
+- Stats al elegir: los reels del 21–24/12 de LatAm con conflicto siguen en 1.100–1.400 vistas; Beagle parte 1 (fecha histórica) arrancó con skip 0,53 a las 3 h → evitar ganchos "históricos" sin objeto ni conflicto actual en el cuadro 0.
+- Nuevo: locomotora de vapor que se arma por piezas (lista loco[] con caída escalonada) y agua que corre con ribbon() (CatmullRom + textura con offset); los dos baratos y reusables.
+- prev.py antes del render atrapó: llama cortada por el borde y el cartel ¿RÍO? fuera de cuadro en el gancho, letreros del mapa negros (word sin fondo necesita transparent:true), río del mapa tapado por la extrusión (subir el tubo por encima del relieve). Después del render 3D, patch3d de 3 tramos en paralelo (~3 min).
+- Tiempos con 2 núcleos: voz 1,5 min, 3D 7 min con 4 procesos, patch 3 min, render 4 min, final 1,5 min. 45,8 s con 7 frases y ~135 palabras.

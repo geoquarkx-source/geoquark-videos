@@ -11,7 +11,7 @@ Lo que rindió: geopolítica latinoamericana con un "contra" claro y algo injust
 7. (✅ hecho el 21/12 como PARTE 1 de "China en Sudamérica") Estación espacial china de Neuquén. PARTE 2 = puerto de Chancay (✅ 23/12).
 8. Itaipú, parte 2: el Anexo C vence el 31/12/2026 (fecha concreta = noticia).
 9. Esequibo, parte 3: apenas salga el fallo de la Corte.
-10. Fronteras raras de Latinoamérica (serie fija): enclaves, islas compartidas, límites sin trazar.
+10. Fronteras raras de Latinoamérica (serie fija): enclaves, islas compartidas, límites sin trazar. (✅ 25/12 Silala, Bolivia–Chile; parte 2 posible: río Lauca, verificar.)
 Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 si hubo captura; tierras raras de Brasil/Chile; Google en Uruguay; el cartel de US$ 25.000 millones en la Patagonia). Bajar de prioridad: matemática, astronomía sin país, "¿qué pasaría si…?" de física genérica.
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
