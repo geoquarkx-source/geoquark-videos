@@ -545,3 +545,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Sello 3D que choca con el cartel de arriba: ponerlo ADELANTE del protagonista (más cerca de la cámara) y más chico, no más arriba.
 - Tiempos con 2 núcleos: voz 1 min, 3D 5 min con 4 procesos, 2 parches de ~30 s, render 4 min, final 1 min. 47,9 s con 7 frases y ~125 palabras.
 - Ojo: `make.py render` necesita la lista explícita de escenas (0,2,4,6 y 1,3,5), no "0,2,4..".
+
+## 2026-12-24 — reel Google y el agua de Uruguay (qué mejoró respecto del anterior)
+- Tecnología con conflicto y país (regla del 21/12): noticia de la semana (se prendió el 17/12) + la polémica vieja que le da el "contra" (Google vs. uruguayos en la sequía) + giro con dato poco conocido (la celulosa usa 16 veces más). Investigación en 3 búsquedas.
+- Personaje nuevo por país: TERO (Uruguay) con tero()/tAnim() en googleuy.js; se suma a pudú (CL), hornero (AR), capibara (BR), tocororo (CU), quetzal/tucán.
+- Ojo con nombres de variables: en make.py, las claves de tiempo (globals().update(X)) pisaban colores (CEL, RED) → usar claves de tiempo que no choquen con la paleta (CELU, RPU).
+- Pantalla de "video" genérica: un rectángulo rojo con triángulo blanco es el logo de una plataforma; usar otro color/forma.
+- En 9:16 los decorados anchos no entran: armarlos en PROFUNDIDAD (lo grande atrás, lo que se compara adelante) y no a lo ancho.
+- Agua de una piscina/tanque: el plano del agua tiene que estar por encima del borde o no se ve desde arriba.
+- Tiempos con 2 núcleos: voz 1 min, 3D 4,5 min con 4 procesos, 1 parche de 2 min, render 5 min, final 1 min. 42,9 s con 7 frases y ~117 palabras: buena duración.
