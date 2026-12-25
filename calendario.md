@@ -95,6 +95,7 @@
 
 ## 2026-12-25
 - Reels publicados hoy: 2/5 (Beagle 1978 parte 1, Fronteras minadas parte 2).
+- 15:50 ARG — 🎬 EN PRODUCCIÓN (corrida 15:41): reel "Silala: el río que Bolivia dijo que no era un río" (Bolivia vs. Chile, CIJ 2022; video suelto de "Fronteras raras").
 - Corrida 12:41: comentarios revisados (nada nuevo para responder; salteado un insulto en YouTube) + reel Fronteras minadas parte 2.
 - 13:08 ARG — ✅ PUBLICADO reel "Ecuador y Perú firmaron la paz… y su frontera sigue minada", PARTE 2 de "Fronteras minadas" (serie COMPLETA; geopolítica LatAm: paz de 1998; guerra del Cenepa 1995 en la cordillera del Cóndor; los dos ejércitos sembraron minas; Ecuador destruyó 12.611 desde 2000, le quedan ≈1.713 (Zamora Chinchipe) y en 2025 no hubo desminado (informe Art. 7 2026); plazo original 2009, quinta prórroga hasta fin de 2027; Perú: 28 zonas pendientes (≈98.000 m²) y plazo 2029; acceso en helicóptero; 3/11/2026 se estrelló un helicóptero peruano que inspeccionaba campos minados y murió un militar (EFE)). Recap de 3 s en la frase 2. 49,9 s, 7 frases. fuentes/minas-ecuador-peru.md
   - IG media 17987350137130248 · FB reel 2348983595882396 (post 1528206300373932_122104621251591108) · archivo videos/2026-12-25-minas-ecuador-peru.mp4
