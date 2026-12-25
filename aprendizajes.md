@@ -562,3 +562,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Personajes con accesorios de ocasión (gorro de Papá Noel con santa(), gorra militar con cap()) sobre el hornero y el pudú: la misma pareja AR–CL se ve nueva.
 - prev.py antes del render atrapó el gancho flojo (buques lejos, personajes chicos). En 9:16 dos barcos proa con proa entran si se ven en V hacia la cámara y la cámara está a ~9 u.
 - Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos, patch3d de 2 tramos 2 min, render 2 min, final 10 s. 46,5 s con 7 frases y ~125 palabras.
+
+## 2026-12-25 — reel Fronteras minadas PARTE 2, Ecuador–Perú (qué mejoró respecto del anterior)
+- Las mejores cifras salen de los informes oficiales al tratado de Ottawa (Art. 7, publicados en apminebanconvention.org, año siguiente) + Mine Action Review: dan minas destruidas, restantes, zonas y plazos con fecha. El giro ("en 2025 Ecuador no sacó ni una") estaba en el informe, no en la prensa.
+- Bandera de Ecuador sin escudo = bandera de Colombia: dibujar siempre un escudo simple en el centro.
+- Personajes nuevos por país: CÓNDOR (Ecuador) y GALLITO DE LAS ROCAS (Perú) en cenepa.js (condor(), gallito(), bAnim, hat()). Selva barata: jungle() con 3 InstancedMesh (tronco + 2 copas) y treesOn() para poner árboles sobre conos.
+- En vistas de paisaje, no poner árboles entre la cámara y la acción: tapan todo en 9:16. Carteles 3D (RÍO CENEPA) lejos de la franja de subtítulos.
+- Un cambio de estado (calendario 2009 → 2027) tiene que pasar ANTES de un paneo rápido, o no se ve. Revisar con prev.py el cuadro justo antes del corte.
+- Tema triste (muerte en el desminado): solo lo que dice la fuente, niebla que se cierra + bandera a media asta y lazo de luto, sin mostrar el choque.
+- Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos, patch3d de 3 tramos ~4 min, render 4 min, final 1 min. 49,9 s con 7 frases y ~136 palabras: largo; apuntar a ~115.

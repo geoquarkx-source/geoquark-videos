@@ -3,7 +3,7 @@
 ## ⭐ PRIORIDAD (revisión semanal del 20/12: elegir de acá 3 de cada 5 reels)
 Lo que rindió: geopolítica latinoamericana con un "contra" claro y algo injusto, prohibido o absurdo (Amazonas, Sea Lion, Guantánamo, Bolivia, Zanja: 3.000–8.800 en Facebook y 1.150–1.750 en Instagram). Parecidos, en orden:
 1. (✅ hecho el 20/12 como "rehenes mutuos" Chile–Argentina) Parte 2 posible: si avanza el túnel de Magallanes o la ruta "Chile x Chile", o si hay otro corte en Punta Delgada. Reusar rehenes.js.
-2. (✅ 24/12 PARTE 1 de "Fronteras minadas": Chile) Campos de minas en las fronteras de Latinoamérica. PARTE 2 el 25/12: Ecuador–Perú (Cenepa 1995). Posible parte 3: Colombia (minas de la guerrilla) o Malvinas (~20.000 minas de 1982).
+2. (✅ 24/12 PARTE 1 de "Fronteras minadas": Chile; ✅ 25/12 PARTE 2: Ecuador–Perú, Cenepa 1995) Serie completa. Posible parte 3: Colombia (minas de la guerrilla) o Malvinas (~20.000 minas de 1982).
 3. (✅ hecho el 21/12 como video suelto) Malvinas 1982: el papel de Chile. (✅ 25/12 PARTE 1 de la serie "Beagle 1978"; PARTE 2 el 26/12: mediación papal, Samoré, tratado y plebiscito de 1984) Parte 2 posible: o qué recibió Chile a cambio (Hunter, Canberra). Reusar chilemalv.js.
 4. (✅ hecho el 23/12 como PARTE 2 de "China en Sudamérica") Puerto de Chancay. Posible parte 3: el tren Chancay–Andes de PowerChina (US$ 420 M, 2028) o el "cable chino" de Chile; o si el fallo de Ositran se apela. Reusar chancay.js (pelícano, grúas, globo).
 5. ~~Rincón de Artigas, parte 2 / Isla Brasilera~~ (publicado el 21/12).
