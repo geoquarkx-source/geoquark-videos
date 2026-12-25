@@ -60,3 +60,4 @@ Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Bal
 - 2026-12-23 21:45 ARG: IG y YouTube sin comentarios nuevos (todos los de la semana ya están respondidos o salteados por insultos/provocación; los reels de hoy todavía no tienen comentarios). Respondidos hoy: 6.
 - 2026-12-24 12:50 ARG: IG y YouTube sin comentarios nuevos para responder (los sin respuesta son insultos/provocaciones ya salteados; los reels del 23 y 24 todavía sin comentarios). Respondidos hoy: 0.
 - 2026-12-24 18:41 ARG: corrida sin turno de comentarios (solo 12:41 y 21:41). Respondidos hoy: 0.
+- 2026-12-24 21:50 ARG: IG respondido djpitucho (18362761570175241 → 18116775815176045, minas). Salteados: cisternas312 (provocación), nachitorios29 ("harpoon", sugiere atacar el barco), flock_0ne (insulto). YouTube sin nuevos. Respondidos hoy: 1 (no había más).
