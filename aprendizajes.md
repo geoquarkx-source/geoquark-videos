@@ -554,3 +554,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - En 9:16 los decorados anchos no entran: armarlos en PROFUNDIDAD (lo grande atrás, lo que se compara adelante) y no a lo ancho.
 - Agua de una piscina/tanque: el plano del agua tiene que estar por encima del borde o no se ve desde arriba.
 - Tiempos con 2 núcleos: voz 1 min, 3D 4,5 min con 4 procesos, 1 parche de 2 min, render 5 min, final 1 min. 42,9 s con 7 frases y ~117 palabras: buena duración.
+
+## 2026-12-25 — reel Beagle 1978, PARTE 1 (qué mejoró respecto del anterior)
+- Gancho con fecha del calendario: Navidad + aniversario (la crisis del Beagle fue el 22/12/1978). Tema de la lista priorizada (rivalidad Argentina–Chile) sin necesitar noticia del día; serie nueva porque las series abiertas tenían su parte 2 en otra franja.
+- Investigación en 4 búsquedas: BioBioChile (aniversario) + Wikipedia en inglés (Operation Soberanía y Beagle Channel arbitration, con horas y fechas del plan). Cuando las fuentes no coinciden en la hora de la vuelta (18:30 vs. "6 h antes"), el guion dice "a horas".
+- Decorado con mar de olas REALES (PlaneGeometry 70×50 con vértices animados + computeVertexNormals por cuadro): barato y los barcos se sacuden siguiendo la ola (derivada de la altura). Reusable para cualquier tormenta.
+- Personajes con accesorios de ocasión (gorro de Papá Noel con santa(), gorra militar con cap()) sobre el hornero y el pudú: la misma pareja AR–CL se ve nueva.
+- prev.py antes del render atrapó el gancho flojo (buques lejos, personajes chicos). En 9:16 dos barcos proa con proa entran si se ven en V hacia la cámara y la cámara está a ~9 u.
+- Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos, patch3d de 2 tramos 2 min, render 2 min, final 10 s. 46,5 s con 7 frases y ~125 palabras.
