@@ -578,3 +578,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Nuevo: locomotora de vapor que se arma por piezas (lista loco[] con caída escalonada) y agua que corre con ribbon() (CatmullRom + textura con offset); los dos baratos y reusables.
 - prev.py antes del render atrapó: llama cortada por el borde y el cartel ¿RÍO? fuera de cuadro en el gancho, letreros del mapa negros (word sin fondo necesita transparent:true), río del mapa tapado por la extrusión (subir el tubo por encima del relieve). Después del render 3D, patch3d de 3 tramos en paralelo (~3 min).
 - Tiempos con 2 núcleos: voz 1,5 min, 3D 7 min con 4 procesos, patch 3 min, render 4 min, final 1,5 min. 45,8 s con 7 frases y ~135 palabras.
+
+## 2026-12-25 — reel Isla Portillos (qué mejoró respecto del anterior)
+- Elección con datos: Silala (Fronteras raras, caso cerrado pero absurdo) iba 1.249 vistas con skip 0,25 en 3 h, mientras Beagle (histórico sin conflicto actual) quedó en 258 y skip 0,53 → otra "frontera rara" con un absurdo en la primera frase (una invasión con excusa de Google Maps a un país sin ejército). Investigación en 6 búsquedas/lecturas: resumen oficial de la CIJ (fecha del dragado, 3 km², votos), blog de Google (2,7 km), Swissinfo y Semanario Universidad (monto y pago).
+- Exactitud: el gobierno de Nicaragua no culpó oficialmente a Google; lo dijo el jefe del dragado → el guion dice "la excusa fue un mapa" y después aclara quién lo dijo.
+- Personajes nuevos por país: PEREZOSO (Costa Rica) y GUARDABARRANCO (Nicaragua) en portillos.js, más soldaditos de juguete verdes sin cara (sirven para cualquier "militares en la frontera").
+- Cartel nuevo = notificación de celular: encaja con temas de mapas/tecnología y se lee muy bien.
+- Ojo JS: `x = plane(...).rotation.x = ...` guarda un número, no el objeto (rompió el render 3D a la mitad). Y si par3d falla, matar los node que quedan corriendo antes de relanzar.
+- Ojo en anims: zAnim/gAnim fijan position.y → para personajes sobre un podio usar la opción base.
+- Tiempos con 2 núcleos: voz 1,5 min (x2 por recorte), 3D 21 min con 4 procesos (8 decorados con selva instanciada: más lento que los anteriores), patch 2 tramos ~5 min, render 4 min, final 1 min. 51,7 s con 8 frases y ~140 palabras: largo; volver a 7 frases y ~120 palabras.
