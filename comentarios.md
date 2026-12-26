@@ -12,6 +12,8 @@ instagram | 17972024349217644 | elruta5 | 2026-12-20 | ("Excelente. Gracias Kast
 instagram | 18001161764839749 | romero.nicoo__ | 2026-12-21 | (antena Neuquén, prefiere China) "gracias por opinar! 🙌 justo esa es la discusión… mañana sale la parte 2 con el puerto chino de Perú 👀"
 instagram | 18125785748075750 | c._nico._ | 2026-12-21 | ("😡" en antena Neuquén) "uff se nota que el tema enciende 😅 vos qué harías con la antena? te leo 👀"
 
+instagram | 18121496183112845 | velazcotomi | 2026-12-26 | (Beagle 1, "británicos decidiendo") "dato 👀 el laudo de 1977 lo firmó la reina británica, pero lo armaron 5 jueces de la Corte de La Haya… lo frenó la mediación del papa" (reply 18383255389245305)
+
 ## YouTube
 youtube | Ugzj0SeTznXLqxZUUBZ4AaABAg | @cristinapereyra8028 | 2026-12-17 | ("edit😂" en Si la Luna desapareciera) "jajaj 😂 gracias por pasar! ❤️"
 youtube | Ugwl7ugWxpmqVxiVTyV4AaABAg | @1x4milanesa4 | 2026-12-20 | (mano en el plasma, sol artificial) "jajaja mejor ni probar 😂… si algo lo toca, se enfría y se apaga 🔥"
@@ -19,6 +21,7 @@ youtube | UgxY-YgjNDzZKbLGOvV4AaABAg | @luisdelare1031 | 2026-12-20 | (Groenland
 youtube | Ugxe1axUbbjXt3m2HNJ4AaABAg | @urbanpeople8589 | 2026-12-20 | ("Gran información") "gracias!! qué bueno que te sirvió ❤️"
 youtube | UgzIGVF-6434GijOi9h4AaABAg | @MR_Tyranosaurus | 2026-12-20 | ("cuál IA usaste") "buena pregunta! 🙌 los videos se hacen con ayuda de IA (Claude), y el 3D se arma con código en three.js…"
 youtube | Ugz_Z8PqlTmsWgevHzx4AaABAg | @GabrieladelValle-qh9vy | 2026-12-21 | (Esequibo, "USA está en todas partes") "gracias por tomarte el tiempo… el reclamo de Venezuela es viejo, de 1899… lo decide la Corte de La Haya 👀"
+youtube | Ugw0vv5E_xWbV5p3RhF4AaABAg | @BLACKROCK.V | 2026-12-26 | ("Es rutina.") "sí, las dos partes dicen que patrullan su propio territorio 👀…"
 
 ## Facebook (Windsor no permite responder: anotar para el informe)
 Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Baltasar diga si se usa. Pendientes sin responder:
@@ -63,3 +66,4 @@ Windsor ahora ofrece la acción facebook_organic_reply_to_comment: falta que Bal
 - 2026-12-24 21:50 ARG: IG respondido djpitucho (18362761570175241 → 18116775815176045, minas). Salteados: cisternas312 (provocación), nachitorios29 ("harpoon", sugiere atacar el barco), flock_0ne (insulto). YouTube sin nuevos. Respondidos hoy: 1 (no había más).
 - 2026-12-25 12:45 ARG: IG y YouTube sin comentarios nuevos para responder (todos los de la semana respondidos o salteados). Salteado @juanjorquera6875 en YouTube (UgyAxNY-2lcpBdbaUMV4AaABAg, insulto/provocación). Respondidos hoy: 0.
 - 2026-12-25 21:45 ARG: IG y YouTube sin comentarios nuevos para responder (todos los de la semana respondidos o salteados por insultos/provocación). Respondidos hoy: 0.
+- 2026-12-26 12:45 ARG: respondidos velazcotomi (IG, Beagle 1) y @BLACKROCK.V (YouTube). No había más nuevos (el resto ya respondido o salteado por insultos/provocación). Respondidos hoy: 2.
