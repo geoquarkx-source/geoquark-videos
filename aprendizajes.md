@@ -620,3 +620,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - hielo3.js se armó pegando bloques de hielo2.js, beagle2.js y googlecl.js con un script (ojo: copiar el bloque COMPLETO de cada función; faltó la última línea de hAnim y dio "Unexpected end of input"; probar con node -e "import('./x.js')").
 - Solapa de sobre: girarla con rotación +x (hacia atrás); con −x la punta queda delante de la carta.
 - Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos, patch 2 tramos 4 min, anchors 1,5 min, render 3 min, final 1 min. 44,2 s con 7 frases y ~120 palabras: buena duración.
+
+## 2026-12-26 — reel Lula invita a Villarruel y no a Milei (qué mejoró respecto del anterior)
+- Elección con datos (IG al 26/12): Google Chile parte 1 llegó a 1.239 (skip 0,30), Itaipú 1.293 y Silala 1.277; Belice 721, Hielo Sur 3 575 a las 3 h. → conflicto entre países de LatAm con noticia de la semana y nombres propios (Argentina–Brasil), con un "absurdo" en la primera frase (invitan a la vice y no al presidente). Tema político: hechos con fuente y las dos respuestas (Milei/Quirno), sin opinar; los presidentes son animales (hornero/carpincho), nunca personas.
+- Investigación en 7 búsquedas/lecturas: Infobae (balance del 25/12) tenía la cronología; Ámbito, Perfil y Hoy Día, la invitación y las respuestas; el comercio salió de INDEC vía Perfil (cálculo propio por día). Se descartó "inédito en 200 años" (una sola fuente) y el estado del embajador argentino (versiones distintas).
+- Bug nuevo: InstancedMesh (monedas, confeti) desaparece por frustum culling si las matrices se mueven lejos del origen → frustumCulled = false.
+- Cuadro 0: la tarjeta 3D GRANDE y de frente, cerca de la cámara, funciona como objeto protagonista que ya cuenta el tema (INVITACIÓN · ASUNCIÓN 5 ENE).
+- Cartel nuevo = tarjeta de invitación que se abre en vertical; transición ALFOMBRA ROJA; etiquetas PULSERA VIP.
+- Tiempos con 2 núcleos: voz 1 min, prev 2 vueltas, 3D 8 min con 4 procesos (1.441 cuadros), stills 2 min, render 4 min, final 1 min. Sin patch3d (se corrigió todo en prev.py antes del render 3D). 47,9 s con 8 frases y ~130 palabras.
+- thumb_offset en IG = 400 ms (la tarjeta de frente se ve mejor antes de que vuele).
