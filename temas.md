@@ -9,7 +9,7 @@ Lo que rindió: geopolítica latinoamericana con un "contra" claro y algo injust
 5. ~~Rincón de Artigas, parte 2 / Isla Brasilera~~ (publicado el 21/12).
 6. Perú y Bolivia: el nuevo paso fronterizo en la Amazonía y la cumbre del 22/12 (verificar). Gancho posible: los Convenios de Ilo (Bolivia Mar, 24/1/1992) los firmaron Alberto Fujimori y Jaime Paz Zamora, los padres de los presidentes que se reúnen ahora (Correo del Sur 2/8/2026); Perú ofreció Ilo, Matarani, Callao y Chancay el 27/11. OJO: Bolivia Mar ya salió en el reel de Bolivia (18/12) y en el largo de fronteras: usarlo solo como dato.
 7. (✅ hecho el 21/12 como PARTE 1 de "China en Sudamérica") Estación espacial china de Neuquén. PARTE 2 = puerto de Chancay (✅ 23/12).
-8. Itaipú, parte 2: el Anexo C vence el 31/12/2026 (fecha concreta = noticia).
+8. (✅ 25/12 hecho como video suelto: el acuerdo vence el 31/12 y ANEEL fijó una tarifa provisoria −27,7 %) Itaipú, siguiente: cuando firmen la tarifa 2027/Anexo C o si Paraguay reclama (prometido en el cierre). Reusar itaipu2.js.
 9. Esequibo, parte 3: apenas salga el fallo de la Corte.
 10. Fronteras raras de Latinoamérica (serie fija): enclaves, islas compartidas, límites sin trazar. (✅ 25/12 Silala, Bolivia–Chile; parte 2 posible: río Lauca, verificar.)
 Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 si hubo captura; tierras raras de Brasil/Chile; Google en Uruguay; el cartel de US$ 25.000 millones en la Patagonia). Bajar de prioridad: matemática, astronomía sin país, "¿qué pasaría si…?" de física genérica.

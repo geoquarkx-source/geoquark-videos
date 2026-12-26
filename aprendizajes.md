@@ -587,3 +587,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Ojo JS: `x = plane(...).rotation.x = ...` guarda un número, no el objeto (rompió el render 3D a la mitad). Y si par3d falla, matar los node que quedan corriendo antes de relanzar.
 - Ojo en anims: zAnim/gAnim fijan position.y → para personajes sobre un podio usar la opción base.
 - Tiempos con 2 núcleos: voz 1,5 min (x2 por recorte), 3D 21 min con 4 procesos (8 decorados con selva instanciada: más lento que los anteriores), patch 2 tramos ~5 min, render 4 min, final 1 min. 51,7 s con 8 frases y ~140 palabras: largo; volver a 7 frases y ~120 palabras.
+
+## 2026-12-25 — reel Itaipú, vence el precio (qué mejoró respecto del anterior)
+- Tema con fecha concreta cerca (31/12) + decisión unilateral reciente (ANEEL 16/12) + giro con precedente (2022, "hecho consumado"): actualidad LatAm con un "contra" claro sin necesitar noticia del día. Investigación en 5 búsquedas/lecturas; cuidado con las fechas falsas de las barras laterales de Última Hora (la nota "30 % menos" era de 2025 y la de "hecho consumado", de 2022).
+- Exactitud: no mezclar la tarifa de ANEEL (repasse 17,66 → 12,76) con el CUSE del acuerdo (19,28); el guion da el porcentaje y no compara cifras de distinta base.
+- Nuevo: cartel FACTURA DE LUZ (ticket dentado), CORTINA DE AGUA como transición, focos instanciados con setColorAt para un "87 de 100", dam() y tower()/setTower() reusables en itaipu2.js.
+- prev.py atrapó: sello visible 0,02 s por tiempos mal elegidos (marcar los eventos sobre la palabra que los dice, no sobre la frase siguiente) y un fallTo con t0 equivocado. Después del render 3D, patch3d de 3 tramos (~3 min) para cámaras que dejaban el objeto bajo los subtítulos: si el objeto queda bajo, BAJAR el punto de mira.
+- patch3d: el último tramo no puede usar TOTAL (no está en globals); pasar el número.
+- Tiempos con 2 núcleos: voz 1 min (x2 por recorte de 50,6 a 43,8 s), 3D 7 min con 4 procesos, patch 3 tramos ~4 min, render 4 min, final 1 min. 47,3 s con 7 frases y ~125 palabras.
