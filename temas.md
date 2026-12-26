@@ -51,7 +51,7 @@ Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras
 - (20/12) Puerto de Chancay y megaproyectos chinos de 2027 en Latinoamérica (La República 10/12 y Modern Diplomacy 16/12/2026; verificar).
 
 ## Ciencia y tecnología (alto potencial de vistas)
-- (24/12) Google en Cerrillos (Chile): el centro de datos frenado por el agua (7,6 M l/día subterránea, Tribunal Ambiental); posible parte 2 del de Uruguay. Verificar estado.
+- (✅ 26/12 PARTE 1 de la serie "La sed de la IA": Google en Cerrillos y Quilicura) PARTE 2 el 27/12: otro país (Querétaro, México, o TikTok en Ceará, Brasil; verificar). Posible parte 3: si la DGA/SMA responden la denuncia de Quilicura o si se judicializa Cerrillos.
 - (20/12) Starship vuelo 16: despegue previsto el 20/12 (21:00–22:15 UTC) y captura de la nave ~22,5 h después; hacer el reel del resultado el 21/12 por la tarde si ya se sabe (reusar starship.js; ¿se logró la doble captura?).
 - (20/12) Tierras raras, parte 2 (hecho el 20/12): minería de prueba de 50 días desde el 2/2/2027 en Minamitorishima; o Brasil/Chile y las tierras raras de Latinoamérica (Aclara, Serra Verde). Reusar tierrasraras.js.
 - Starship: cómo funciona la recarga en órbita y por qué es clave para la Luna.

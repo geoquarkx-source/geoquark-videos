@@ -603,3 +603,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Mapa en vertical: con la cámara del lado de la tierra mirando al mar, el Atlántico queda "arriba" en la pantalla y un semicírculo de zona marítima entra entero en 9:16 (pero el mapa necesita etiquetas para leerse).
 - prev.py atrapó 6 problemas antes del render (urna tapando las islas, lapiceras sobre el título del acta, recap cortado) y los stills con 2D otros 3 (etiqueta bajo el cartel, sello cortado, balanza cortada) → patch3d de 3 tramos + anchors.py. Una etiqueta 2D fija en y=1330 tapaba el "82 %" de la urna: revisar las etiquetas de abajo contra el objeto del gancho.
 - Tiempos con 2 núcleos: voz 1 min, 3D 5 min con 4 procesos, patch 4 min, render 4 min, final 1 min. 47,0 s con 8 frases y ~135 palabras.
+
+## 2026-12-26 — reel Google y el agua de Santiago, PARTE 1 de "La sed de la IA" (qué mejoró respecto del anterior)
+- Elección con datos (IG 22–26/12): lo que pasó las 1.000 vistas fue LatAm con conflicto y fecha (Itaipú 1.176, Silala 1.107) y la tecnología con conflicto local (Google en Uruguay 1.063); los históricos y la parte 2 de minas quedaron en 190–440. → tecnología + agua + vecinos vs. empresa en Chile, con noticia fresca (denuncia del 17/12) y serie nueva.
+- Investigación en 5 lecturas: El Desconcierto (dos notas: 25/10 y 17/12/2026) tenía casi todo; el 169 l/s se confirmó en CIPER (2020) y la fecha del fallo en BioBio. La postura de Google salió de su propio blog (agua de Aguas Andinas); siempre buscar la versión de la empresa aunque no responda a la prensa.
+- Nuevo: corte de suelo con acuífero (aquifer(): caja con textura de capas en la cara frontal + banda azul que baja). Ojo: el pasto del decorado tapa el subsuelo → en el decorado del corte, el suelo solo detrás de la caja y un piso oscuro abajo.
+- Nuevo cartel "medidor de agua" con caudalímetro y LEDs; transición "persiana de servidor" (lamas con LEDs desde el centro): baratas y se leen bien.
+- Sellos 3D (FRENADO, DENUNCIA) cerca de la cámara tapan medio cuadro: ponerlos sobre el objeto, más chicos, y apagarlos cuando la cámara se va.
+- Si una sesión de Bash se corta por tiempo, mata los procesos hijos (patch3d se cayó): correr renders largos siempre con nohup en segundo plano.
+- Tiempos con 2 núcleos: voz 1 min, 3D 7,5 min con 4 procesos, patch 3 tramos ~5 min, render ~1,5 min, final 1 min. 51,7 s con 8 frases y ~145 palabras: largo; volver a ~120.
