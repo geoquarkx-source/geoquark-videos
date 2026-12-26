@@ -612,3 +612,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Sellos 3D (FRENADO, DENUNCIA) cerca de la cámara tapan medio cuadro: ponerlos sobre el objeto, más chicos, y apagarlos cuando la cámara se va.
 - Si una sesión de Bash se corta por tiempo, mata los procesos hijos (patch3d se cayó): correr renders largos siempre con nohup en segundo plano.
 - Tiempos con 2 núcleos: voz 1 min, 3D 7,5 min con 4 procesos, patch 3 tramos ~5 min, render ~1,5 min, final 1 min. 51,7 s con 8 frases y ~145 palabras: largo; volver a ~120.
+
+## 2026-12-26 — reel Campo de Hielo Sur, PARTE 3 (qué mejoró respecto del anterior)
+- Elección con datos (IG al 26/12): las partes 2 de temas con noticia (Hielo Sur 2: 1.205; Chancay: 1.138; Danstar 2: 1.232) rinden; Google Chile parte 1 iba 467 con skip 0,23 a las 3 h. Se cumplió una promesa de cierre ("si Chile manda la nota, sale la parte 3") apenas pasó: buscar en cada corrida si se cumplió alguna promesa pendiente de calendario.md.
+- Gancho con absurdo y número chico ("una carta de protesta por una caminata de 4 días") + giro verificable ("el acuerdo no habla de patrullas"), sin opinar: las dos posturas (Chile: había que avisar; Gendarmería: patrulla siempre).
+- Humor visual para una idea abstracta: "el espíritu del acuerdo" = fantasmita con banda 1998 que sale del libro y se desinfla cuando la lupa encuentra "PATRULLAS: 0". Funciona mejor que un sello.
+- hielo3.js se armó pegando bloques de hielo2.js, beagle2.js y googlecl.js con un script (ojo: copiar el bloque COMPLETO de cada función; faltó la última línea de hAnim y dio "Unexpected end of input"; probar con node -e "import('./x.js')").
+- Solapa de sobre: girarla con rotación +x (hacia atrás); con −x la punta queda delante de la carta.
+- Tiempos con 2 núcleos: voz 1 min, 3D 6 min con 4 procesos, patch 2 tramos 4 min, anchors 1,5 min, render 3 min, final 1 min. 44,2 s con 7 frases y ~120 palabras: buena duración.
