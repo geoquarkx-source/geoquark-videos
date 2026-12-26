@@ -93,6 +93,10 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2026-12-26
+- Reels publicados hoy: 0/5.
+- 09:45 ARG — 🛠️ EN PRODUCCIÓN reel "Beagle 1978, PARTE 2: cómo se frenó la guerra" (mediación papal, tratado y consulta de 1984). Parte 1 quedó en 498 vistas (skip 0,51) → la parte 2 tiene que funcionar como video suelto con gancho de número + conflicto. Carpeta produccion/2026-12-26-beagle2.
+
 ## 2026-12-25
 - Reels publicados hoy: 5/5 (Beagle 1978 parte 1, Fronteras minadas parte 2, Silala, Isla Portillos, Itaipú tarifa). DÍA COMPLETO.
 - Corrida 21:41: comentarios (nada nuevo para responder) + reel de Itaipú.
