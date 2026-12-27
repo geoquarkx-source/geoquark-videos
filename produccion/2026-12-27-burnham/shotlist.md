@@ -1,0 +1,9 @@
+# Malvinas 2026, PARTE 1 — el saludo de Navidad de Londres (guion visual)
+Paleta "faro y pingüino": azul petróleo profundo, crema, amarillo pico de pingüino, rojo buzón, celeste, lavanda de nube. Carteles = PANTALLA DE VIDEO (marco crema, barra de reproducción con ▶ y progreso que avanza, punto rojo EN VIVO; entra con zoom de "play"). Etiquetas = píldora con triangulito ▶. Transición = CAMBIO DE CANAL (franjas horizontales de estática + barras de color). Dentro de la frase = COPOS/ESTRELLAS que estallan. Subtítulos abajo con recuadro amarillo. "MALVINAS 2026 · PARTE 1" desde 3,3 s. Música lofi→... (base lofi distinta de afro del reel anterior).
+0. Cuadro 0 (gancho): las islas Malvinas en relieve (contorno real) en el mar, Puerto Argentino con casitas de techos de colores y arbolito, PINGÜINO con gorro navideño y bufanda mirando un TELEVISOR GIGANTE que flota con el "MENSAJE DE NAVIDAD · LONDRES" (torre con reloj, REC, ondas de voz que se mueven). En "británicas" cae una BANDERA británica que se clava en las islas. Hornero (AR) en un botecito a un costado con cejas enojadas.
+1. Mapa: Patagonia argentina + Malvinas; bandera británica en las islas, argentina en el continente; contador de años 1833 → 2026 (193 años) que corre.
+2. Referéndum 2013: urna "2013", pila de 1.513 papeletas SÍ que crece (instanciadas) vs. 3 papeletas NO chiquitas; fila de pingüinos que votan.
+3. Mesa redonda de negociación con dos sillas (AR y UK), hornero sentado, silla británica vacía; documento "ONU · 1965 · NEGOCIAR" que baja; calendario de años.
+4. Puerto Argentino: casitas de colores, muelle NUEVO que se arma pieza por pieza con grúa; a lo lejos una plataforma de petróleo con llama y un barco.
+5. Hornero y águila (EE.UU.) dándose la mano/abrazo sobre un mapa; islas en miniatura con signo "?" gigante.
+6. Balanza ISLEÑOS (pingüino) vs. PAÍSES (banderas AR y UK) → botón SEGUIR + "PARTE 2: MAÑANA".

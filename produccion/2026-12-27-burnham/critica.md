@@ -1,0 +1,6 @@
+# Crítica — Malvinas 2026, PARTE 1 (el saludo de Navidad de Burnham)
+## Vuelta 0 (prev.py, solo 3D)
+Marco del televisor torcido (toroide en rombo), bandera británica oculta detrás del televisor, pingüino y hornero cortados en los bordes, pila de papeletas que se salía por arriba, mapa con las islas en el borde, balanza chica y lejana. Arreglos: marco con cajas, el televisor se va volando antes de "británicas" y la cámara baja a las islas con la bandera grande que cae, pila más baja (0,0028 por papeleta), cámaras nuevas en mapa, NO y balanza.
+## Vuelta 1 (hoja de cuadros con 3D + 2D)
+gancho 7 (cartel con segunda línea chica; sin número, pero objeto protagonista grande y el lugar nombrado), legibilidad 8, movimiento 8, variedad 9, ilustrativo 7 (plataforma de petróleo detrás del pueblo, parecía en tierra; pila de 1.513 cortada; mapa con las islas en el borde), sonido 8, exactitud 9, cierre 9.
+Arreglos: (1) cartel del gancho "EL PRIMER MINISTRO BRITÁNICO / LE HABLÓ A MALVINAS" con segunda línea grande; (2) plataforma movida al mar a la derecha del pueblo y cámara que la muestra entera con el agua delante; (3) cámaras de la pila, del mapa, del "?" y de la balanza más abiertas; se sacó una etiqueta repetida (Res. 2065) que tapaba el documento.
