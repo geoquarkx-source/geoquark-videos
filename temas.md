@@ -16,6 +16,7 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (✅ 27/12 PARTE 2 de "La sed de la IA": TikTok/ByteDance en Ceará) PROMETIDA la PARTE 3: México (Querétaro, centros de datos y agua; Expansión 9/12/2026 informe MEXDC). Reusar tiktokce.js.
 - (✅ 26/12 video suelto: EE.UU. bloquea a Cuba y es su principal proveedor) Parte 2 posible: si EE.UU. corta las licencias de combustible, dato anual del Censo (febrero) o el buque de guerra frente a Cuba (ABC News 26/12). Reusar cubaeeuu.js.
 - (26/12, noticia) Asalto armado a un puesto policial de Perú en la frontera con Brasil (San Fernando, Loreto; MercoPress 26/12): verificar.
 - (✅ 26/12 video suelto: Lula invitó a Villarruel a su asunción y no a Milei) PROMETIDO: el 5–6/1/2027, quién fue a la asunción de Lula en representación de Argentina. Otros frentes Argentina–Brasil: ARTI en el Senado (postergado a febrero), Canadá–Brasil por fuera del Mercosur. Reusar lulamilei.js.

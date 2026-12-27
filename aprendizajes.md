@@ -636,3 +636,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Metáfora visual del gancho: cadena con boyas cruzando el estrecho + candado "EMBARGO 1962" que se abre cuando dice "y este año…": un solo objeto explica la paradoja.
 - Bugs: crate() hecho con mallas sueltas dejaba las bandas flotando (hay que agruparlo); con rotation.y = +π/2 un barco que mira a +x apunta a −z (para ir hacia la cámara, −π/2); objetos cerca de la cámara (cadena, columna) tapan el cuadro: ponerlos detrás o de un solo lado.
 - Tiempos con 2 núcleos: voz 1 min (x2 por recorte de 53 a 49 s), prev 3 vueltas, 3D 6,5 min x2 (se rehizo completo tras la hoja de cuadros), render 4 min, final 1 min. 49 s con 8 frases y ~120 palabras.
+
+## 2026-12-27 — reel La sed de la IA, PARTE 2 (TikTok en Ceará) (qué mejoró respecto del anterior)
+- Elección con datos (IG al 27/12): Google Chile parte 1 llegó a 1.257 → se hizo la parte 2 en la primera corrida del día (la serie más fuerte pendiente). Brasil + empresa china + agua + EE.UU. bloqueando chips: conflicto de tres lados en una sola historia.
+- Investigación en 6 lecturas: Intercept Brasil (permiso 7 veces mayor y 16/21 años de emergencia), O Povo (postura del gobernador), Bloomberg vía Bloomberg Línea (chips y préstamo). Los montos en reales no coinciden entre fuentes (R$ 50.000 M/200.000 M): no se dijeron.
+- Bug: un parámetro llamado "cam" en P quedó pisado por la lista de cámara (P["cam"]) y el camión nunca entraba → no usar "cam" como nombre de parámetro.
+- Segunda línea del cartel en celeste o jade sobre cobalto no se lee: amarillo o crema sobre fondos oscuros.
+- Nuevo: pared de calendarios que se ponen rojos con contador (16 de 21) = un dato de frecuencia hecho imagen en el gancho; molino eólico, cisterna de placa, camión cisterna, caja de agua azul, chip, banco.
+- Tiempos con 2 núcleos: voz 1 min (x2 por recorte de 56 a 52 s), prev 3 vueltas, 3D 6,5 min con 4 procesos, patch 1 tramo 3,5 min, render 3 min, final 1 min. 52,7 s con 7 frases: todavía largo; apuntar a ~115 palabras.
