@@ -1,0 +1,8 @@
+# Crítica — EE.UU. vs. Colombia: ¿ataque o rescate? (lancha de Malpelo)
+## Vuelta 0 (prev.py, solo 3D)
+Dron y buque fuera de cuadro en el gancho, lancha de EE.UU. cortada a la izquierda, sobrevivientes y pescadores casi bajo el agua (solo sombreros), carteles ¿ATAQUE?/¿RESCATE? cortados en los bordes, cartel ¿ES ILEGAL? tapando a los críticos (y críticos con chaleco salvavidas). Arreglos: dron, explosión y buque acercados al cuadro y cámara más abierta; lancha centrada; náufragos más altos; carteles más juntos; críticos sin chaleco y cartel al costado.
+## Vuelta 1 (hoja de cuadros con 3D + 2D)
+gancho 8 (carpeta partida EE.UU. ATACÓ / COLOMBIA RESCATÓ con los países nombrados, objeto protagonista grande desde el cuadro 0; la línea "¿A LOS MISMOS 3 HOMBRES?" tapaba el dron), legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9, cierre 7 (¿ATAQUE? 3D escondido detrás del cartel).
+Arreglos: (1) "¿A LOS MISMOS 3 HOMBRES?" pasa a etiqueta abajo (y=1330) hasta "atacó"; (2) ¿ATAQUE?/¿RESCATE? más bajos (patch3d del cierre); (3) etiqueta CRÍTICOS fija abajo, sin tapar el cartel.
+## Vuelta 2 (hoja de cuadros tras el patch)
+gancho 9 (dron, náufragos y buque visibles desde el cuadro 0; carpeta partida que nombra a los dos países; etiqueta "¿A LOS MISMOS 3 HOMBRES?"), legibilidad 8, movimiento 8, variedad 9, ilustrativo 9 (visor REC en la versión EE.UU., tormenta en la versión colombiana, 72 lanchas que se ponen rojas), sonido 8 (cinematic, explosiones en "atacó" y en el impacto, ticks en el contador), exactitud 9 (cada versión atribuida: Comando Sur / Armada; "narcoterroristas" entre comillas; cifras de WOLA), cierre con follow 9 ("todos los días explico un conflicto nuevo" + botón SEGUIR 2 s + ¿ATAQUE?/¿RESCATE?).
