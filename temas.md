@@ -1,5 +1,15 @@
 # Cola de temas (investigar siempre antes de usar: los datos cambian)
 
+## ⭐⭐ PRIORIDAD SEMANA 28/12 (revisión semanal del 27/12)
+Lo que más rindió (20–26/12): Chile peleado con un vecino + una acción sorprendente en el cartel (Chile ayudó en secreto a Inglaterra 1.331 IG / 6.766 FB, Zanja de Chile 1.345 / 5.693, Silala 1.278 / 4.431, Chile pasa por Argentina 1.160 / 2.195). Cono Sur: mediana 1.218 en IG; Ecuador–Perú/Centroamérica/Cuba: 573. Parecidos, en orden (verificar siempre la novedad):
+1. Malvinas 2026 PARTE 2 (prometida para el 28/12): ¿puede EE.UU. cambiar algo? Con Chile o el Reino Unido como "contra".
+2. Chile–Argentina: el túnel/ruta "Chile por Chile" en Magallanes o cualquier corte en Paso Integración Austral (reusar rehenes.js); Campo de Hielo Sur si hay otra nota de protesta.
+3. Bolivia–Chile: río Lauca (la otra pelea por agua; parte 2 natural de Silala) o la salida al mar (fallo de La Haya 2018) con una novedad de la semana.
+4. Chile y el Reino Unido/EE.UU.: radares, bases o compras de armas (F-16 de Chile = parte 2 posible de Gripen vs. F-16).
+5. Argentina–Uruguay: dragado del canal Martín García o Botnia/UPM si hay novedad; Argentina–Paraguay: Itaipú/Yacyretá (tarifa 2027 desde el 1/1).
+6. Brasil–Argentina: quién va a la asunción de Lula (5–6/1/2027, prometido).
+Bajar: Centroamérica (Belice 721, Nicaragua 441), Ecuador–Perú (573, 341), tierras raras como material (409), historia sin novedad (Beagle 1: 511).
+
 ## ⭐ PRIORIDAD (revisión semanal del 20/12: elegir de acá 3 de cada 5 reels)
 Lo que rindió: geopolítica latinoamericana con un "contra" claro y algo injusto, prohibido o absurdo (Amazonas, Sea Lion, Guantánamo, Bolivia, Zanja: 3.000–8.800 en Facebook y 1.150–1.750 en Instagram). Parecidos, en orden:
 1. (✅ hecho el 20/12 como "rehenes mutuos" Chile–Argentina) Parte 2 posible: si avanza el túnel de Magallanes o la ruta "Chile x Chile", o si hay otro corte en Punta Delgada. Reusar rehenes.js.

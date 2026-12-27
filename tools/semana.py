@@ -48,7 +48,9 @@ def main(d):
         # emparejar con el reel de FB publicado a menos de 10 min
         b = next((x for x in fb if abs(_mins(x["post_created_time"]) - _mins(a["timestamp"])) < 10), {})
         day, h = arg(a["timestamp"])
-        rows.append(dict(t=cap, d=day, h=h, igv=a.get("media_views") or 0,
+        from datetime import datetime, timedelta, timezone
+        full = datetime.fromisoformat(a["timestamp"].replace("+0000", "+00:00")).astimezone(timezone(timedelta(hours=-3))).date().isoformat()
+        rows.append(dict(t=cap, d=day, h=h, full=full, igv=a.get("media_views") or 0,
                          igw=(a.get("media_reel_avg_watch_time") or 0) / 1000,
                          sk=a.get("media_reel_skip_rate") or 0, lk=a.get("media_like_count") or 0,
                          fbv=b.get("fb_reels_total_plays") or 0,
@@ -65,6 +67,32 @@ def main(d):
     print(f"\ncorrelación skip rate ~ vistas IG: {corr([r['sk'] for r in ok], [r['igv'] for r in ok]):+.2f}")
     print(f"correlación tiempo medio ~ vistas IG: {corr([r['igw'] for r in ok], [r['igv'] for r in ok]):+.2f}")
     print(f"correlación tiempo medio ~ plays FB: {corr([r['fbw'] for r in ok], [r['fbv'] for r in ok]):+.2f}")
+    # --- semana vs. semana anterior (por fecha de publicación, hora Argentina) ---
+    # La carpeta se llama como el día de la revisión; ese día no cuenta (reels muy nuevos).
+    from datetime import date, timedelta
+    try:
+        hoy = date.fromisoformat(d.name)
+        def wk(r):
+            f = date.fromisoformat(r["full"])
+            k = (hoy - f).days
+            return "esta" if 1 <= k <= 7 else ("anterior" if 8 <= k <= 14 else None)
+        print("\nSEMANA (7 días hasta ayer) vs. ANTERIOR — medianas por reel")
+        for w in ("esta", "anterior"):
+            rs = [r for r in rows if wk(r) == w]
+            if rs:
+                print(f"  {w:9} {len(rs):2d} reels · IG mediana {st.median(r['igv'] for r in rs):6.0f} "
+                      f"(≥1.000: {sum(r['igv'] >= 1000 for r in rs)}) · FB mediana {st.median(r['fbv'] for r in rs):6.0f} "
+                      f"· seguidores FB por reels {sum(r['fbf'] for r in rs)}")
+        # región: el público responde a Cono Sur (Chile/Argentina/Bolivia...) más que a Centroamérica
+        reg = {"cono sur": ["chile", "argentin", "bolivia", "uruguay", "malvinas", "paraguay", "patagonia", "brasil"],
+               "andes/centro": ["ecuador", "perú", "peru", "colombia", "nicaragua", "costa rica", "guatemala", "belice", "venezuela", "esequibo", "cuba", "panamá"]}
+        rs = [r for r in rows if wk(r) in ("esta", "anterior")]
+        for k, ws in reg.items():
+            g = [r for r in rs if any(x in r["t"].lower() for x in ws)]
+            if g:
+                print(f"  tema {k:12} {len(g):2d} reels · IG mediana {st.median(r['igv'] for r in g):6.0f} · FB mediana {st.median(r['fbv'] for r in g):6.0f}")
+    except ValueError:
+        pass
     p = d / "youtube.json"
     if p.exists():
         yt = load(p)
