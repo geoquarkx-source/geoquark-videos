@@ -629,3 +629,10 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Cartel nuevo = tarjeta de invitación que se abre en vertical; transición ALFOMBRA ROJA; etiquetas PULSERA VIP.
 - Tiempos con 2 núcleos: voz 1 min, prev 2 vueltas, 3D 8 min con 4 procesos (1.441 cuadros), stills 2 min, render 4 min, final 1 min. Sin patch3d (se corrigió todo en prev.py antes del render 3D). 47,9 s con 8 frases y ~130 palabras.
 - thumb_offset en IG = 400 ms (la tarjeta de frente se ve mejor antes de que vuele).
+
+## 2026-12-26 — reel EE.UU. bloquea a Cuba y es su principal proveedor (qué mejoró respecto del anterior)
+- Elección con datos (IG al 26/12): Guantánamo (EE.UU.–Cuba) fue de lo mejor en IG y FB; tema del día de EFE con paradoja de una frase ("te bloqueo… y te vendo más que nadie") y números oficiales (Censo, EIA, Banxico). Lula–Milei iba 235 de alcance a las 3 h: medir si una paradoja económica rinde más que una interna política.
+- Investigación en 4 lecturas: Portafolio/EFE (26/12) tenía cifras de ene–oct; BBC Mundo (14/10) las posturas (Depto. de Estado, Díaz-Canel, Piñón). Se evitó relación causal no dicha por las fuentes ("y México le vendió 97 % menos", no "por eso").
+- Metáfora visual del gancho: cadena con boyas cruzando el estrecho + candado "EMBARGO 1962" que se abre cuando dice "y este año…": un solo objeto explica la paradoja.
+- Bugs: crate() hecho con mallas sueltas dejaba las bandas flotando (hay que agruparlo); con rotation.y = +π/2 un barco que mira a +x apunta a −z (para ir hacia la cámara, −π/2); objetos cerca de la cámara (cadena, columna) tapan el cuadro: ponerlos detrás o de un solo lado.
+- Tiempos con 2 núcleos: voz 1 min (x2 por recorte de 53 a 49 s), prev 3 vueltas, 3D 6,5 min x2 (se rehizo completo tras la hoja de cuadros), render 4 min, final 1 min. 49 s con 8 frases y ~120 palabras.

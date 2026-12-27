@@ -16,6 +16,8 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (✅ 26/12 video suelto: EE.UU. bloquea a Cuba y es su principal proveedor) Parte 2 posible: si EE.UU. corta las licencias de combustible, dato anual del Censo (febrero) o el buque de guerra frente a Cuba (ABC News 26/12). Reusar cubaeeuu.js.
+- (26/12, noticia) Asalto armado a un puesto policial de Perú en la frontera con Brasil (San Fernando, Loreto; MercoPress 26/12): verificar.
 - (✅ 26/12 video suelto: Lula invitó a Villarruel a su asunción y no a Milei) PROMETIDO: el 5–6/1/2027, quién fue a la asunción de Lula en representación de Argentina. Otros frentes Argentina–Brasil: ARTI en el Senado (postergado a febrero), Canadá–Brasil por fuera del Mercosur. Reusar lulamilei.js.
 - (✅ 24/12 serie COMPLETA: parte 2 = Penco, Chile) SERIE "Tierras raras de Latinoamérica": PARTE 1 (Brasil vs. EE.UU.) hecha el 23/12; la PARTE 2 era para el 24/12: Chile (proyecto de arcillas de Aclara en Penco/Biobío, conflicto ambiental y quién compra) — verificar novedades. Recap de 3 s después del gancho (capibara sobre la pila). Reusar capi()/eagle()/nug() de brasiltr.js.
 - Taiwán y los chips: TSMC ~70 % del mercado de fabricación por encargo (2025, TrendForce); Taiwán ~90 % de los chips lógicos más avanzados. Fábricas nuevas en EE.UU., Japón y Alemania. Tensión China–EE.UU. (contar ambas posturas).
