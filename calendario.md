@@ -95,6 +95,7 @@
 
 ## 2026-12-27
 - Reels publicados hoy: 2/5 (La sed de la IA parte 2, Malvinas 2026 parte 1).
+- 15:52 ARG — 🎬 EN PRODUCCIÓN (corrida 15:41): "EE.UU. dice que atacó a 3 hombres en el Pacífico; Colombia dice que los rescató" (lancha cerca de Malpelo, 18/12), video suelto.
 - Corrida 12:41: comentarios (1 respondido) + reel.
 - 13:23 ARG — ✅ PUBLICADO reel "En Navidad, el primer ministro británico le mandó un video a Malvinas: «seguirán siendo británicas mientras ustedes quieran»", PARTE 1 de la serie nueva "Malvinas 2026" (geopolítica LatAm de la semana, Argentina–Reino Unido: video de Andy Burnham del 24/12 (Ámbito, Emol, Conclusión); reclamo desde 1833 (Perfil); referéndum 2013 1.513 a 3 (NPR); postura argentina: disputa entre dos Estados, Res. 2065 de la ONU (1965) pide negociar; puerto nuevo en Puerto Argentino y apoyo a los recursos, donde avanza Sea Lion; Milei: la alianza con EE.UU. va a terminar recuperando las islas (Conclusión 25/12)). 51,6 s, 7 frases (largo). fuentes/malvinas2026-parte1-burnham.md
   - IG media 17983164651156614 (thumb_offset 900) · FB reel 1679544800212842 (post 1528206300373932_122106571947591108) · archivo videos/2026-12-27-malvinas-burnham.mp4
