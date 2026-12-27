@@ -16,6 +16,7 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (✅ 27/12 video suelto: EE.UU. dice que atacó a 3 hombres cerca de Malpelo; la Armada de Colombia, que rescató a 3 pescadores náufragos) Parte 2 posible si aparecen los pescadores, si Colombia/el Pentágono comentan o con un nuevo conteo de ataques. Reusar lancha.js.
 - (✅ 27/12 PARTE 1 de "Malvinas 2026": saludo de Navidad de Burnham, referéndum 1.513–3, ONU 1965, Milei y EE.UU.) PROMETIDA la PARTE 2 para el 28/12: ¿puede EE.UU. cambiar algo? (Trump, CPTPP, Chile/Riquelme, Senado y Sea Lion). Reusar malvnav.js.
 - (✅ 27/12 PARTE 2 de "La sed de la IA": TikTok/ByteDance en Ceará) PROMETIDA la PARTE 3: México (Querétaro, centros de datos y agua; Expansión 9/12/2026 informe MEXDC). Reusar tiktokce.js.
 - (✅ 26/12 video suelto: EE.UU. bloquea a Cuba y es su principal proveedor) Parte 2 posible: si EE.UU. corta las licencias de combustible, dato anual del Censo (febrero) o el buque de guerra frente a Cuba (ABC News 26/12). Reusar cubaeeuu.js.
