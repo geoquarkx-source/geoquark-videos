@@ -95,6 +95,7 @@
 
 ## 2026-12-27
 - Reels publicados hoy: 1/5 (La sed de la IA parte 2).
+- 13:05 ARG — 🛠️ EN PRODUCCIÓN reel "El primer ministro británico le mandó un mensaje de Navidad a Malvinas" (PARTE 1 de la serie nueva "Malvinas 2026"; corrida 12:41). Carpeta produccion/2026-12-27-burnham.
 - Corrida 9:41: reel (sin comentarios en esta franja). La PARTE 2 de "La sed de la IA" se adelantó a esta corrida (estaba anotada para las 12:41): la corrida de las 12:41 queda libre para otro tema.
 - 10:10 ARG — ✅ PUBLICADO reel "La dueña de TikTok construye en Brasil… en una ciudad con sequía", PARTE 2 de "La sed de la IA" (tecnología + conflicto LatAm, Brasil: centro de datos de ByteDance en Caucaia/Pecém (Ceará), su mayor fuera de China, 300 MW, ≈US$ 10.000 M (Bloomberg 3/12/2026); Caucaia con emergencia por agua 16 de los últimos 21 años; declarado 19.700 L/día vs. permiso de 144.000 L/día (Semace 14/11/2025) ≈ 7 veces (Intercept Brasil 27/11/2025); comunidades anacé con cisternas y camiones; empresa: "es solo un máximo"; gobernador Elmano: ~3.000 L/día de pozo por centro = "3 tanques" (O Povo 5/9/2026); giro: EE.UU. exige licencia para vender chips avanzados a Brasil desde noviembre y bancos pausaron un préstamo de US$ 1.200 M). Recap en la frase 2. 52,7 s, 7 frases (un poco largo). fuentes/sed-ia-parte2-ceara.md
   - IG media 18227778196353996 (thumb_offset 1000) · FB reel 1979574376338359 (post 1528206300373932_122106500421591108) · archivo videos/2026-12-27-sed-ia-parte2.mp4
