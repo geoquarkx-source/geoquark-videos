@@ -95,6 +95,7 @@
 
 ## 2026-12-27
 - Reels publicados hoy: 3/5 (La sed de la IA parte 2, Malvinas 2026 parte 1, EE.UU.–Colombia lancha de Malpelo).
+- Corrida 18:41: reel EN PRODUCCIÓN desde 18:55 ARG — "Sudamérica eligió bando en el cielo: Gripen suecos (Brasil 52, Colombia 17) vs. F-16 de EE.UU. (Argentina 24 usados, Perú 24 nuevos)" (video suelto).
 - Corrida 15:41: reel (sin comentarios en esta franja).
 - 16:10 ARG — ✅ PUBLICADO reel "EE.UU. dice que atacó a estos 3 hombres en el Pacífico… y Colombia dice que los rescató", video suelto (geopolítica LatAm de la semana, EE.UU.–Colombia: Comando Sur anunció el 19/12 un "ataque cinético" del viernes 18/12 contra una lancha de bajo perfil y 3 "narcoterroristas" sobrevivientes; la Armada de Colombia (20/12) habla de 3 pescadores de 28, 32 y 38 años que naufragaron por mal tiempo 67 mn (~124 km) al sur de Malpelo, rescatados por el buque mercante Polar Chile y llevados a Tumaco, sin mencionar ataque; WOLA al 11/12: +70 lanchas atacadas y +250 muertos desde septiembre de 2025; Washington: "conflicto armado" con carteles; críticos, incluso republicanos: ilegal). 51,3 s, 8 frases, ~125 palabras. fuentes/eeuu-colombia-lancha-malpelo.md
   - IG media 17923561680494747 (thumb_offset 1000) · FB reel 1919954909441178 (post 1528206300373932_122106625299591108) · archivo videos/2026-12-27-eeuu-colombia-lancha.mp4
