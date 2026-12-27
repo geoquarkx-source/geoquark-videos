@@ -16,6 +16,8 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (✅ 27/12 video suelto: Gripen suecos (Brasil 52, Colombia 17) vs. F-16 de EE.UU. (Argentina 24 usados, Perú 24 nuevos)) Parte 2 posible: Chile y su flota de F-16 (verificar), o la tercera tanda de F-16 argentinos (1.er semestre 2027). Reusar cazas.js.
+- (26/12, noticia) Asalto a un puesto de la policía de Perú en la frontera con Brasil (San Fernando, Loreto, Nochebuena: 10 fusiles HK G3 y 3.000 municiones; La República/RPP): posible reel de fronteras.
 - (✅ 27/12 video suelto: EE.UU. dice que atacó a 3 hombres cerca de Malpelo; la Armada de Colombia, que rescató a 3 pescadores náufragos) Parte 2 posible si aparecen los pescadores, si Colombia/el Pentágono comentan o con un nuevo conteo de ataques. Reusar lancha.js.
 - (✅ 27/12 PARTE 1 de "Malvinas 2026": saludo de Navidad de Burnham, referéndum 1.513–3, ONU 1965, Milei y EE.UU.) PROMETIDA la PARTE 2 para el 28/12: ¿puede EE.UU. cambiar algo? (Trump, CPTPP, Chile/Riquelme, Senado y Sea Lion). Reusar malvnav.js.
 - (✅ 27/12 PARTE 2 de "La sed de la IA": TikTok/ByteDance en Ceará) PROMETIDA la PARTE 3: México (Querétaro, centros de datos y agua; Expansión 9/12/2026 informe MEXDC). Reusar tiktokce.js.

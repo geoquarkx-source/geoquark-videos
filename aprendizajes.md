@@ -659,3 +659,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Visor de cámara (REC) en 2D para "video publicado por X" sin mostrar el video real.
 - Bug: patch3d con TOTAL en el rango falla (NameError): pasar el número (ya estaba anotado; repetido).
 - Tiempos con 2 núcleos: voz 1 min, prev 2 vueltas, 3D 6 min con 4 procesos, patch 1 tramo 3 min, stills 2 min, render 3 min, final 1 min. Todo en ~35 min desde el guion. 51,3 s con 8 frases y ~125 palabras.
+
+## 2026-12-27 — reel Gripen vs. F-16: Sudamérica elige bando en el cielo (qué mejoró respecto del anterior)
+- Elección: las dos series del día ya tenían parte publicada y mañana van dos partes prometidas → video suelto con "un bando contra otro" a escala continental (Suecia vs. EE.UU. eligiendo proveedores) y noticia de la semana (Brasil +16 Gripen el 18/12). Medir si defensa/armas rinde como fronteras.
+- Investigación en ~8 búsquedas/lecturas: Rio Times (monitor de defensa semanal) dio la pista; The Aviationist, Breaking Defense, La Capital y El Peruano, los números. Cálculo propio del precio por avión dicho como "dividiendo cada contrato" (los contratos incluyen más que los aviones).
+- Nuevo: gripen() y f16() de juguete reutilizables con parts para armar pieza por pieza; mapa de Sudamérica pintado por bandos (GEO de _sudamerica.js con SC .34 entra entero en vertical con cámara a 30 de altura); ring de boxeo como metáfora de licitación.
+- prev.py atrapó: mapa demasiado cerca, balanza cortada (en vertical el ancho útil es ~±8 a 29 de distancia: achicar el objeto, no alejar la cámara), escena de Argentina vacía 3 s (los objetos tienen que estar desde el corte: arrancar la animación antes del corte).
+- Bug: sfx con "riser_short" en t<0,5 rompe gq.mix_audio (empieza 0,5 s antes): no poner risers al principio.
+- Tiempos con 2 núcleos: voz 1 min, modelo nuevo desde cero ~15 min, prev 4 vueltas, 3D 5,5 min con 4 procesos, patch 1 tramo 1,5 min, render 4 min, final 1 min. 47,2 s con 8 frases y ~115 palabras: buena duración.
