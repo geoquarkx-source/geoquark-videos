@@ -1,0 +1,11 @@
+# EE.UU. sanciona a Cuba… y es su principal proveedor (reel 26/12/2026)
+- Portafolio (con EFE), 26/12/2026: https://www.portafolio.co/internacional/cuba-depende-cada-vez-mas-del-pais-que-la-sanciona-el-comercio-con-ee-uu-alcanza-cifras-record-509034
+  - Exportaciones de EE.UU. a Cuba ene–oct 2026: US$ 1.307,3 M (Oficina del Censo). Enero 64,9 M; septiembre (máximo) 220 M; octubre 210,8 M.
+  - Combustible (gasolina, diésel, destilados): ~15.000 barriles/día en agosto y septiembre (EIA) ≈ un tercio de lo que Cuba recibía un año antes de Venezuela, México y Rusia (EFE).
+  - Exportaciones de México a Cuba: −97,1 % (Banco de México, agosto). Brasil y UE: ~−40 %.
+  - Gobierno cubano: las importaciones privadas de combustible son una proporción pequeña de sus necesidades.
+- EFE, temas del día 26/12/2026 (Infobae): "pese a las sanciones endurecidas, EE.UU. se consolidó este año como el principal proveedor de combustibles y mercancías de la isla". https://www.infobae.com/america/agencias/2026/12/26/temas-del-dia-de-efe-internacional-del-sabado-26-de-diciembre-1200-gmt/
+- BBC Mundo (Cecilia Barría), 14/10/2026, vía Yahoo: https://es-us.noticias.yahoo.com/exportaciones-ee-uu-cuba-alcanzaron-115016583.html
+  - Ene–ago 2026: US$ 876 M, la cifra más alta de cualquier año; agosto 202 M récord mensual (Censo). Embargo vigente desde hace más de 60 años; se permite vender con licencias y excepciones pensadas para el sector privado cubano. Trump restringió el petróleo extranjero (no estadounidense) hacia la isla.
+  - Departamento de Estado: "la mayor privatización de la economía cubana hasta la fecha". Díaz-Canel culpa al embargo y las sanciones. Jorge Piñón (Instituto de Energía, Univ. de Texas en Austin): el gobierno cubano participa directa o indirectamente porque es dueño de la infraestructura de almacenamiento y distribución.
+- Embargo: proclamación de Kennedy del 3/2/1962 (más de 60 años; dato general conocido, en BBC "más de 60 años").
