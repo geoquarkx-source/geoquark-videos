@@ -667,3 +667,9 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - prev.py atrapó: mapa demasiado cerca, balanza cortada (en vertical el ancho útil es ~±8 a 29 de distancia: achicar el objeto, no alejar la cámara), escena de Argentina vacía 3 s (los objetos tienen que estar desde el corte: arrancar la animación antes del corte).
 - Bug: sfx con "riser_short" en t<0,5 rompe gq.mix_audio (empieza 0,5 s antes): no poner risers al principio.
 - Tiempos con 2 núcleos: voz 1 min, modelo nuevo desde cero ~15 min, prev 4 vueltas, 3D 5,5 min con 4 procesos, patch 1 tramo 1,5 min, render 4 min, final 1 min. 47,2 s con 8 frases y ~115 palabras: buena duración.
+
+## 27/12 21:41 — Milla 200
+- Tema de Cono Sur sin noticia fresca de "país contra país": Argentina vs. flotas extranjeras (milla 200) con datos de la semana (Prefectura 18/12, Pescare 25/12) y un giro de hace un año. Medir contra los de Chile–vecino.
+- gq.mix_audio falla si un efecto con preroll (riser_short) cae antes de t=0,5 s: no poner risers en el arranque.
+- El cartel del gancho tiene que nombrar el país desde el cuadro 0 ("FRENTE A ARGENTINA"), no recién a los 4 s.
+- YouTube: la cuota diaria de Windsor se agota a la noche; si hay comentarios de YouTube para responder, conviene hacerlo en la corrida de las 12:41.
