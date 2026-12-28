@@ -95,6 +95,7 @@
 
 ## 2026-12-27
 - Reels publicados hoy: 4/5 (La sed de la IA parte 2, Malvinas 2026 parte 1, EE.UU.–Colombia lancha de Malpelo, Gripen vs. F-16).
+- Corrida 21:41: ⏳ EN PRODUCCIÓN (21:55 ARG) reel "330 barcos extranjeros esperan en el borde del mar argentino" (milla 200, flota potera china/taiwanesa, temporada de calamar del 8/1/2027), video suelto. Comentarios: YouTube con cupo de la API agotado.
 - Corrida 18:41: reel Gripen vs. F-16 (sin comentarios en esta franja).
 - 19:10 ARG — ✅ PUBLICADO reel "Sudamérica se está partiendo en dos bandos… en el cielo: ¿cazas suecos o de EE.UU.?", video suelto (geopolítica/defensa LatAm de la semana: Brasil firmó el 18/12/2026 por 16 Gripen E más, SEK 22.600 M ≈ US$ 2.100 M, flota de 36 a 52, entregas hasta 2036, los arma Embraer en Gavião Peixoto, única línea fuera de Suecia; Colombia 17 Gripen (14/11/2025, € 3.100 M), le ganó a una oferta de F-16 de EE.UU.; Argentina 24 F-16 usados de Dinamarca por US$ 301,2 M, 12 llegados; Perú cerró en diciembre 24 F-16 Block 70 nuevos; cálculo propio: ~US$ 131 M por Gripen nuevo vs ~US$ 125 M por 10 F-16 usados, "dividiendo cada contrato"). 47,2 s, 8 frases, ~115 palabras. fuentes/cazas-sudamerica-gripen-f16.md
   - IG media 18082663619750487 (thumb_offset 1000) · FB reel 2420555605444602 (post 1528206300373932_122106676959591108) · archivo videos/2026-12-27-cazas-gripen-f16.mp4
