@@ -1,0 +1,13 @@
+# Milla 200: la flota extranjera espera el calamar (reel 27/12/2026)
+
+- "Más de 330 pesqueros extranjeros, entre poteros y arrastreros" en el límite exterior de la ZEE argentina frente a la Patagonia en Navidad (relevamiento propio de la redacción); gran parte de la flota argentina en puerto; la temporada de calamar (Illex argentinus) abre el 8 de enero de 2027 entre los paralelos 44° y 48° S; Prefectura Naval: último relevamiento publicado el 18/12, 276 unidades a la altura del paralelo 46° S, 55 más que una semana antes; flota taiwanesa y "numerosa flota china".
+  Pescare, 25/12/2026 — https://pescare.com.ar/navidad-en-el-mar-argentino-pocos-pesqueros-nacionales-y-mas-de-330-extranjeros-por-fuera-de-la-milla-200/
+- Subsecretario de Pesca Juan Antonio López Cazorla: "Durante 2026 logramos cobrar seis multas por un monto superior a los 5.300 millones de pesos" (buques extranjeros que ingresan a aguas argentinas). Más de 500 buques en el sector, ~350 de calamar, mayoría china, en aguas internacionales más allá de la milla 200 "donde Argentina no tiene facultades regulatorias". La zafra de calamar empieza el 8 de enero.
+  La Opinión Austral, 21/12/2026 — https://laopinionaustral.com.ar/argentina/argentina-controla-la-milla-200-sanciones-pesqueras-por-5-300-millones-y-cierre-biologico-frente-a-500-barcos-internacionales-746471.html
+- De 237 pesqueros chinos que recalaron en Chile, 133 (56 %) tuvieron cortes de AIS de 12 horas o más (811 interrupciones, +35.600 h sin señal); denuncia de ALPESCAS con datos de Global Fishing Watch. ~130 poteros chinos rumbo al estrecho de Magallanes (Sernapesca).
+  iProfesional, 10/12/2026 — https://www.iprofesional.com/negocios/471670-buques-chinos-que-depredan-la-patagonia-silencian-sus-ubicaciones
+- Temporal postfrontal (viento intenso, olas de más de 4 m) previsto para el 1/1/2026: Prefectura autorizó el ingreso excepcional a la ZEEA de 53 buques chinos (principalmente poteros) para refugiarse ~4 días (1 al 4/1/2026), a pedido del Consulado General de China; condiciones: prohibido pescar, artes aseguradas, luces de faena apagadas, AIS encendido permanentemente, reportes de posición y seguimiento aéreo. "La autorización no constituye un permiso de operación".
+  Pescare, 31/12/2025 — https://pescare.com.ar/temporal-severo-en-la-milla-200-argentina-autoriza-resguardo-controlado-a-53-pesqueros-chinos-dentro-de-la-zeea/
+
+Posturas: Argentina y ONG (FULASP, ALPESCAS) hablan de depredación de un recurso que cruza la milla 200; las flotas pescan en alta mar, fuera de la jurisdicción argentina. No se encontró declaración oficial china reciente; no se usa.
+Mapa: la línea de la milla 200 es aproximada (ilustrativa).

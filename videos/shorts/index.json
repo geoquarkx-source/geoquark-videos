@@ -1,434 +1,442 @@
 [
-  {
-    "fecha": "2026-12-14",
-    "titulo": "¿Por qué todos quieren Groenlandia? Radar, minerales y hielo #Shorts",
-    "descripcion": "Una isla de 57.000 habitantes puso en crisis a la OTAN 🧊 Misiles, tierras raras y rutas por el Ártico… y el giro de Groenlandia. ¿Quién debería decidir su futuro? Te leo en los comentarios 👇 #Shorts #Groenlandia #Geopolitica #OTAN",
-    "mp4": "videos/shorts/Por qué todos quieren Groenlandia, radar, minerales y hielo.mp4",
-    "miniatura": "videos/shorts/Por qué todos quieren Groenlandia, radar, minerales y hielo.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "Por qué el Canal de Panamá se está quedando sin agua 💧 #Shorts",
-    "descripcion": "Cada barco gasta unos 190 millones de litros de agua dulce 🚢💧 Sequía récord, menos carga desde el 27/12 y un lago nuevo que obligaría a reubicar a 550 familias. ¿Vale la pena? Te leo en los comentarios 👇 #Shorts #CanalDePanama #Panama #Geopolitica",
-    "mp4": "videos/shorts/Por qué el Canal de Panamá se está quedando sin agua.mp4",
-    "miniatura": "videos/shorts/Por qué el Canal de Panamá se está quedando sin agua.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "Si se derrite todo el hielo, el mar sube 65 metros 🌊 #Shorts",
-    "descripcion": "Buenos Aires, Uruguay y casi todo Paraguay bajo el agua… y el hielo del Polo Norte casi no cuenta 🧊 ¿Tu ciudad quedaría arriba o abajo del agua? Te leo en los comentarios 👇 #Shorts #Ciencia #QuePasariaSi #Antartida",
-    "mp4": "videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.mp4",
-    "miniatura": "videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "¿Qué pasaría si hoy cayera el asteroide de los dinosaurios? ☄️ #Shorts",
-    "descripcion": "10 km de roca a 20 km por segundo, y cayó en México 🦕 El giro: ya sabemos desviarlos (DART lo probó y la sonda Hera fotografió el cráter). ¿Te preocupan los asteroides? Te leo en los comentarios 👇 #Shorts #Asteroide #Ciencia #QuePasariaSi",
-    "mp4": "videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.mp4",
-    "miniatura": "videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "Por qué el río Paraná es tan importante para Sudamérica 🚢 #Shorts",
-    "descripcion": "Un convoy de barcazas lleva lo mismo que 1.200 camiones 🌾 Por este río sale el 80 % de lo que exporta Argentina y es la salida al mar de Paraguay y Bolivia. ¿Quién debería manejarlo? Te leo en los comentarios 👇 #Shorts #Hidrovia #RioParana #Geopolitica",
-    "mp4": "videos/shorts/Por qué el río Paraná es tan importante para Sudamérica.mp4",
-    "miniatura": "videos/shorts/Por qué el río Paraná es tan importante para Sudamérica.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-15",
-    "titulo": "China encendió un sol artificial por 5 horas y media ☀️ #Shorts",
-    "descripcion": "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia",
-    "mp4": "videos/shorts/China encendió un sol artificial por 5 horas y media.mp4",
-    "miniatura": "videos/shorts/China encendió un sol artificial por 5 horas y media.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-17",
-    "titulo": "¡Van a atrapar en el aire un cohete de 40 pisos! 🚀 #Shorts",
-    "descripcion": "Desde este domingo, Starship intenta algo que nadie logró: atrapar las DOS partes del cohete en la misma misión 🦾 En noviembre, una terminó en el mar. ¿Lo logran esta vez? Te leo en los comentarios 👇 #Shorts #Starship #Espacio #Ciencia",
-    "mp4": "videos/shorts/Van a atrapar en el aire un cohete de 40 pisos.mp4",
-    "miniatura": "videos/shorts/Van a atrapar en el aire un cohete de 40 pisos.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-17",
-    "titulo": "El barco que enfrenta a Argentina y Chile por Malvinas 🚢 #Shorts",
-    "descripcion": "Tiene 50 años, es más corto que una cancha de fútbol y todavía ni salió 👀 Argentina le exige permiso para ir a Malvinas; Chile dice que la navegación es libre. ¿Tiene que pedirlo, sí o no? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Malvinas #Geopolitica",
-    "mp4": "videos/shorts/El barco que enfrenta a Argentina y Chile por Malvinas.mp4",
-    "miniatura": "videos/shorts/El barco que enfrenta a Argentina y Chile por Malvinas.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "Un submarino es básicamente una botella que se llena de agua 🫧 #Shorts",
-    "descripcion": "Tanques de lastre, aire comprimido y aletas: así sube y baja un submarino. ¿Te animarías a vivir meses ahí adentro? Te leo en los comentarios 👇 #Shorts #submarino #ciencia #tecnologia #geoquark",
-    "mp4": "videos/shorts/Un submarino es básicamente una botella que se llena de agua.mp4",
-    "miniatura": "videos/shorts/Un submarino es básicamente una botella que se llena de agua.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-17",
-    "titulo": "¿Hasta 20 años de cárcel por el petróleo de Malvinas? 🛢️ #Shorts",
-    "descripcion": "Diputados de Argentina ya lo votó y ahora va al Senado 👀 Abajo del mar hay más de 300 millones de barriles, a 2.700 metros: 40 Obeliscos apilados. ¿Sacarlo o frenarlo? Te leo en los comentarios 👇 #Shorts #Malvinas #Argentina #Petroleo #Geopolitica",
-    "mp4": "videos/shorts/Hasta 20 años de cárcel por el petróleo de Malvinas.mp4",
-    "miniatura": "videos/shorts/Hasta 20 años de cárcel por el petróleo de Malvinas.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-17",
-    "titulo": "¿Una IA resolvió el problema del millón de dólares? 🤖 #Shorts",
-    "descripcion": "167 años sin respuesta, 17 millones de líneas de código… y todavía nadie cobró el premio 👀 Es la hipótesis de Riemann, sobre los números primos. Si la resolvió una máquina, ¿quién merece el millón? Te leo en los comentarios 👇 #Shorts #InteligenciaArtificial #Matematica #Riemann #Ciencia\n\nVideo hecho con ayuda de IA (Claude, de Anthropic).",
-    "mp4": "videos/shorts/Una IA resolvió el problema del millón de dólares.mp4",
-    "miniatura": "videos/shorts/Una IA resolvió el problema del millón de dólares.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-17",
-    "titulo": "EE.UU. le paga alquiler a Cuba y nadie cobra los cheques 💸 #Shorts",
-    "descripcion": "US$ 4.085 al año por Guantánamo: como alquilar una cancha de fútbol por 25 centavos 👀 Y ahora el Pentágono planea mandar cientos de soldados más. ¿Hay que devolverla, sí o no? Te leo en los comentarios 👇 #Shorts #Guantanamo #Cuba #EstadosUnidos #Geopolitica",
-    "mp4": "videos/shorts/EEUU le paga alquiler a Cuba y nadie cobra los cheques.mp4",
-    "miniatura": "videos/shorts/EEUU le paga alquiler a Cuba y nadie cobra los cheques.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-18",
-    "titulo": "China bajó una \"vaca de mar\" a 7.742 metros de profundidad 🐄🌊 #Shorts",
-    "descripcion": "Es un robot de 6 toneladas que perfora roca donde el Aconcagua quedaría tapado por 781 metros de agua 👀 Y el mismo día, EE.UU. avanzó con un permiso para sacar metales del fondo del mar. ¿Sacarlos o no tocar nada? Te leo en los comentarios 👇 #Shorts #China #Oceano #Tecnologia #Ciencia",
-    "mp4": "videos/shorts/China bajó una vaca de mar a 7742 metros de profundidad.mp4",
-    "miniatura": "videos/shorts/China bajó una vaca de mar a 7742 metros de profundidad.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-18",
-    "titulo": "El río Amazonas se aleja de Colombia y apareció una isla 🐬🏝️ #Shorts",
-    "descripcion": "Hace 30 años, 3 de cada 10 litros pasaban del lado colombiano. Hoy, menos de 2 👀 Y en el medio está Santa Rosa, la isla que Colombia y Perú se discuten. Si el río se muda, ¿se muda la frontera? Te leo en los comentarios 👇 #Shorts #Amazonas #Colombia #Peru #Geopolitica",
-    "mp4": "videos/shorts/El río Amazonas se aleja de Colombia y apareció una isla.mp4",
-    "miniatura": "videos/shorts/El río Amazonas se aleja de Colombia y apareció una isla.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-18",
-    "titulo": "8.000 años acumulando tensión bajo Santiago de Chile 😳 #Shorts",
-    "descripcion": "Es la falla San Ramón: 50 km al pie de los Andes y más de 1,7 millones de personas cerca ⛰️ Soltaría unas 90 veces menos energía que el terremoto de 2010, pero está justo abajo de la ciudad. Nadie puede saber cuándo se va a mover.\n¿Vivirías ahí, sí o no? Te leo en los comentarios 👇\n#Shorts #Chile #Santiago #Terremoto #Ciencia",
-    "mp4": "videos/shorts/8000 años acumulando tensión bajo Santiago de Chile.mp4",
-    "miniatura": "videos/shorts/8000 años acumulando tensión bajo Santiago de Chile.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-18",
-    "titulo": "Bolivia tiene 6.000 marinos y 0 km de mar 🦙⚓ #Shorts",
-    "descripcion": "Su Armada acaba de cumplir 200 años y entrena en un lago, a 3.800 metros de altura 👀 Perdió la costa en la guerra con Chile que empezó en 1879, y Perú le prestó una playa… que hoy está abandonada.\n¿Bolivia debería tener su propio mar? Te leo en los comentarios 👇\n#Shorts #Bolivia #Chile #Peru #Geopolitica",
-    "mp4": "videos/shorts/Bolivia tiene 6000 marinos y cero kilómetros de mar.mp4",
-    "miniatura": "videos/shorts/Bolivia tiene 6000 marinos y cero kilómetros de mar.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-18",
-    "titulo": "Esta cámara en Chile ve una pelota de golf a 24 km 😳 #Shorts",
-    "descripcion": "Pesa 3 toneladas, y para ver una sola foto completa harían falta 400 televisores 📺 Ya encontró casi 50.000 asteroides nuevos… y un posible planeta enano más lejos que Plutón 👀\nSi encontrara uno que viene para acá, ¿querrías saberlo? Te leo en los comentarios 👇\n#Shorts #Chile #Espacio #Asteroides #Ciencia",
-    "mp4": "videos/shorts/Esta cámara en Chile ve una pelota de golf a 24 km.mp4",
-    "miniatura": "videos/shorts/Esta cámara en Chile ve una pelota de golf a 24 km.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-19",
-    "titulo": "El sobre secreto detrás de la pelea por el Esequibo ✉️ #Shorts",
-    "descripcion": "Dos tercios de Guyana están en disputa con Venezuela, y el reclamo revivió por un documento que su autor pidió publicar recién después de su muerte 👀 PARTE 1. La parte 2 (el petróleo y la Corte) sale mañana: suscribite para no perdértela.\n¿De quién es el Esequibo? Te leo en los comentarios 👇\n#Shorts #Esequibo #Venezuela #Guyana #Geopolitica",
-    "mp4": "videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.mp4",
-    "miniatura": "videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-19",
-    "titulo": "La frontera entre Argentina y Chile tiene un agujero 🧊 #Shorts",
-    "descripcion": "Son unos 65 km sobre un mar de hielo donde el límite nunca se trazó. Firmaron un acuerdo en 1998 y, 28 años después, sigue pendiente 👀 Ahora volvió la tensión.\n¿Vos dónde pondrías la línea? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto explicado.\n#Shorts #Argentina #Chile #Patagonia #Geopolitica",
-    "mp4": "videos/shorts/La frontera entre Argentina y Chile tiene un agujero.mp4",
-    "miniatura": "videos/shorts/La frontera entre Argentina y Chile tiene un agujero.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-19",
-    "titulo": "Una roca de 1 m² le da a Colombia un mar gigante 🦀 #Shorts",
-    "descripcion": "Se llama Quitasueño: es colombiana, pero la rodea el mar de Nicaragua 👀 Esta semana, Colombia rompió relaciones con Nicaragua, y la pelea por ese mar volvió.\n¿De quién debería ser? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto explicado.\n#Shorts #Colombia #Nicaragua #SanAndres #Geopolitica",
-    "mp4": "videos/shorts/Una roca de 1 m2 le da a Colombia un mar gigante.mp4",
-    "miniatura": "videos/shorts/Una roca de 1 m2 le da a Colombia un mar gigante.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-19",
-    "titulo": "La catarata que 2 países se peleaban quedó bajo el agua 🌊 #Shorts",
-    "descripcion": "Paraguay y Brasil se disputaban los Saltos del Guairá. En 14 días de 1982 los tapó el lago de Itaipú 👀 Y el 31 de diciembre vence el acuerdo por el precio de esa energía.\n¿Te parece justo el trato? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto explicado.\n#Shorts #Paraguay #Brasil #Itaipu #Geopolitica",
-    "mp4": "videos/shorts/La catarata que 2 países se peleaban quedó bajo el agua.mp4",
-    "miniatura": "videos/shorts/La catarata que 2 países se peleaban quedó bajo el agua.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-19",
-    "titulo": "China hizo un telescopio en Argentina… ¿por qué lo frenaron? 🔭 #Shorts",
-    "descripcion": "Está en San Juan, terminado al 90 % y parado hace un año y medio. ¿Y en la aduana? ¡Zapatillas y afeitadoras! 👟 En el Congreso de EE.UU. sospechan que sirva para espiar; China y la universidad dicen que es solo ciencia.\n¿Vos lo terminarías? Te leo en los comentarios 👇 Suscribite: mañana, la parte 2 del Esequibo.\n#Shorts #Argentina #China #Ciencia #Geopolitica",
-    "mp4": "videos/shorts/China hizo un telescopio en Argentina, por qué lo frenaron.mp4",
-    "miniatura": "videos/shorts/China hizo un telescopio en Argentina, por qué lo frenaron.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-20",
-    "titulo": "Le sugirieron a este país ceder un pedazo de su territorio 🛢️ #Shorts",
-    "descripcion": "Guyana saca casi 1 barril de petróleo por día por habitante, y Venezuela reclama 2/3 de su territorio: el Esequibo ✂️ Según Reuters, un funcionario de EE.UU. le sugirió ceder una parte; Washington aclaró que su postura no cambió. PARTE 2.\n¿Negociar o que decida la Corte? Te leo en los comentarios 👇 Suscribite: cuando haya fallo, sale la parte 3.\n#Shorts #Esequibo #Guyana #Venezuela #Geopolitica",
-    "mp4": "videos/shorts/Le sugirieron a este país ceder un pedazo de su territorio.mp4",
-    "miniatura": "videos/shorts/Le sugirieron a este país ceder un pedazo de su territorio.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-20",
-    "titulo": "Chile cava una zanja en la frontera… ¿y Perú también? 🚧 #Shorts",
-    "descripcion": "Hasta 3 metros de profundidad, 26 km listos y 16 más en camino 🦙 El Gobierno dice que funciona; sus críticos, que no frena la migración. Y acá ya hubo otra barrera: minas.\n¿Sirve o no sirve? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto nuevo.\n#Shorts #Chile #Peru #Bolivia #Geopolitica",
-    "mp4": "videos/shorts/Chile cava una zanja en la frontera y Perú también cavó una.mp4",
-    "miniatura": "videos/shorts/Chile cava una zanja en la frontera y Perú también cavó una.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-20",
-    "titulo": "Uruguay dice que esta tierra de Brasil es suya 👀 #Shorts",
-    "descripcion": "Es el Rincón de Artigas: 237 km², más grande que la ciudad de Buenos Aires 🇺🇾🇧🇷 Uruguay dice que en 1856 confundieron dos arroyos; Brasil responde que ese límite ya está cerrado. PARTE 1.\n¿De quién es? Te leo en los comentarios 👇 Suscribite: mañana, la parte 2, la isla donde vivió un solo hombre.\n#Shorts #Uruguay #Brasil #Fronteras #Geopolitica",
-    "mp4": "videos/shorts/Uruguay dice que esta tierra de Brasil es suya.mp4",
-    "miniatura": "videos/shorts/Uruguay dice que esta tierra de Brasil es suya.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-20",
-    "titulo": "Japón saca barro de 6.000 metros para no depender de China 🌊 #Shorts",
-    "descripcion": "Ese barro trae tierras raras: los metales de los imanes de autos eléctricos, celulares y misiles 🧲 China refina más del 90 % y, tras los dichos de Takaichi sobre Taiwán, le prohibió a Japón productos de uso militar. Un estudio dice que hay disprosio para 730 años… pero la meta es recién 2031.\n¿Le sale la jugada a Japón? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto nuevo.\n#Shorts #Japon #China #TierrasRaras #Geopolitica",
-    "mp4": "videos/shorts/Japón saca barro de 6000 metros para no depender de China.mp4",
-    "miniatura": "videos/shorts/Japón saca barro de 6000 metros para no depender de China.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-20",
-    "titulo": "Para ir a su propio sur, Chile pasa por Argentina 🚛 #Shorts",
-    "descripcion": "Chile no tiene ruta propia hasta Magallanes, y Argentina llega a Tierra del Fuego cruzando Chile y el estrecho en barcaza 🚛⛴️ En 2021, un corte dejó más de 600 camiones varados. ¿Conviene depender del vecino? Te leo en los comentarios 👇 #Shorts #Chile #Argentina #Patagonia #Geopolitica",
-    "mp4": "videos/shorts/Para ir a su propio sur, Chile pasa por Argentina.mp4",
-    "miniatura": "videos/shorts/Para ir a su propio sur, Chile pasa por Argentina.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-21",
-    "titulo": "China tiene una antena de 35 metros en la Patagonia 📡 #Shorts",
-    "descripcion": "En Neuquén, Argentina, una antena china de 35 metros ayudó a guiar a la primera nave que bajó en la cara oculta de la Luna 🌕 Argentina la usa solo el 10 % del tiempo y un informe del Congreso de EE.UU. denuncia que no hay supervisión. ¿Ciencia o espionaje? Te leo en los comentarios 👇 #Shorts #Argentina #China #Neuquen #Geopolitica",
-    "mp4": "videos/shorts/China tiene una antena de 35 metros en la Patagonia.mp4",
-    "miniatura": "videos/shorts/China tiene una antena de 35 metros en la Patagonia.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-21",
-    "titulo": "Chile ayudó en secreto a Inglaterra en Malvinas 🤫 #Shorts",
-    "descripcion": "En 1982 Chile era oficialmente neutral… pero un radar en Punta Arenas avisaba cuando despegaban los aviones argentinos 📡 Lo confirmaron un ex oficial británico y hasta Margaret Thatcher. ¿Traición o defensa propia? Te leo en los comentarios 👇 #Shorts #Malvinas #Chile #Argentina #Geopolitica",
-    "mp4": "videos/shorts/Chile ayudó en secreto a Inglaterra en Malvinas.mp4",
-    "miniatura": "videos/shorts/Chile ayudó en secreto a Inglaterra en Malvinas.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-21",
-    "titulo": "Uruguay dice que esta isla de Brasil es suya 🏝️ #Shorts",
-    "descripcion": "Ahí vivió un solo hombre durante más de 40 años 🏠 Un tratado de 1851 se la da a Brasil, pero Uruguay dice que está en el río equivocado. Parte 2 de la serie Uruguay–Brasil. ¿De quién es? Te leo en los comentarios 👇 #Shorts #Uruguay #Brasil #Fronteras #Geopolitica",
-    "mp4": "videos/shorts/Uruguay dice que esta isla de Brasil es suya.mp4",
-    "miniatura": "videos/shorts/Uruguay dice que esta isla de Brasil es suya.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "La patrulla argentina que en Chile llaman provocación 🧊 #Shorts",
-    "descripcion": "Gendarmería subió a redes una patrulla en Campo de Hielo Sur, en el tramo de frontera que se firmó en 1998 y nunca se trazó 🇦🇷🇨🇱 Un senador chileno pide una nota de protesta. ¿Rutina o provocación? Te leo en los comentarios 👇 Parte 2 (la parte 1: 'La frontera entre Argentina y Chile tiene un agujero'). #Shorts #Chile #Argentina #CampoDeHieloSur #Geopolitica",
-    "mp4": "videos/shorts/La patrulla argentina que en Chile llaman provocación.mp4",
-    "miniatura": "videos/shorts/La patrulla argentina que en Chile llaman provocación.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "China construyó un megapuerto en Perú y EE.UU. desconfía 🚢 #Shorts",
-    "descripcion": "Chancay costó US$ 1.300 millones y el 60 % es de la naviera estatal china Cosco 🇨🇳🇵🇪 Washington dice que \"la plata barata china cuesta soberanía\"; China lo llama difamación. Y el giro: los escáneres de la aduana los donó EE.UU. 👀 ¿Negocio o riesgo? Te leo en los comentarios 👇 #Shorts #Peru #China #Chancay #Geopolitica",
-    "mp4": "videos/shorts/China construyó un megapuerto en Perú y EEUU desconfía.mp4",
-    "miniatura": "videos/shorts/China construyó un megapuerto en Perú y EEUU desconfía.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Ecuador es dueño de 1 km² adentro de Perú 🇪🇨🇵🇪 #Shorts",
-    "descripcion": "Es Tiwintza: Ecuador es el dueño, pero el suelo y el aire siguen siendo de Perú 🤯 Y ahí había 852 minas. ¿Fue un buen trato? Te leo en los comentarios 👇 #Shorts #Ecuador #Peru #Fronteras #Geopolitica",
-    "mp4": "videos/shorts/Ecuador es dueño de 1 km2 adentro de Perú.mp4",
-    "miniatura": "videos/shorts/Ecuador es dueño de 1 km2 adentro de Perú.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Brasil amenaza con cortarle las tierras raras a EE.UU. ⛏️ #Shorts",
-    "descripcion": "Brasil tiene la 2.ª reserva de tierras raras del mundo y estudia frenarle las exportaciones a EE.UU. por los aranceles del 37,5 % 🧲 Pero la única mina que produce ya es de una empresa estadounidense. ¿Es buena jugada? Te leo en los comentarios 👇 #Shorts #Brasil #TierrasRaras #Geopolitica",
-    "mp4": "videos/shorts/Brasil amenaza con cortarle las tierras raras a EEUU.mp4",
-    "miniatura": "videos/shorts/Brasil amenaza con cortarle las tierras raras a EEUU.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Guatemala dice que medio Belice es suyo… por una carretera 🛣️ #Shorts",
-    "descripcion": "Un tratado de 1859 prometía una carretera que nunca se hizo, y Guatemala reclama más de 11.000 km² de Belice 🇬🇹🇧🇿 En febrero de 2027 se ven en La Haya. ¿Tratado o carretera? Te leo en los comentarios 👇 #Shorts #Guatemala #Belice #Geopolitica",
-    "mp4": "videos/shorts/Guatemala dice que medio Belice es suyo por una carretera.mp4",
-    "miniatura": "videos/shorts/Guatemala dice que medio Belice es suyo por una carretera.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-24",
-    "titulo": "El 99 % votó NO a una mina en Chile… y la aprobaron ⛏️ #Shorts",
-    "descripcion": "En Penco (Biobío) la consulta de 2022 dijo NO a la mina de tierras raras, pero el 30/11 el Comité de Ministros la confirmó 🗳️ Y el mineral iría sobre todo a EE.UU. ¿Pesa más el empleo o el NO? Te leo en los comentarios 👇 #Shorts #Chile #Penco #TierrasRaras #Geopolitica",
-    "mp4": "videos/shorts/El 99 por ciento votó NO a una mina en Chile y la aprobaron.mp4",
-    "miniatura": "videos/shorts/El 99 por ciento votó NO a una mina en Chile y la aprobaron.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-24",
-    "titulo": "Un barco viejo frenó una cumbre entre Argentina y Chile 🚢 #Shorts",
-    "descripcion": "El Danstar quiere ir a Malvinas sin pedirle permiso a Argentina… y por eso se cayó la cumbre de energía de Vaca Muerta ⛽ Encima, según Agenda Malvinas, tiene un embargo judicial. ¿Argentina exagera o tiene razón? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Malvinas #Geopolitica",
-    "mp4": "videos/shorts/Un barco viejo frenó una cumbre entre Argentina y Chile.mp4",
-    "miniatura": "videos/shorts/Un barco viejo frenó una cumbre entre Argentina y Chile.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-24",
-    "titulo": "EE.UU. manda marines a la base que le alquila a Cuba 🇨🇺 #Shorts",
-    "descripcion": "Guantánamo, parte 2: el Comando Sur confirmó ejercicios cerca de la base y, según el New York Times, llegan cientos de marines por un mes. El Pentágono dice que es rutina; Cuba denuncia más vuelos espía. ¿Rutina o algo más? Te leo en los comentarios 👇 #Shorts #Guantanamo #Cuba #EstadosUnidos #Geopolitica",
-    "mp4": "videos/shorts/EEUU manda marines a la base que le alquila a Cuba.mp4",
-    "miniatura": "videos/shorts/EEUU manda marines a la base que le alquila a Cuba.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-24",
-    "titulo": "Chile todavía tiene minas en su frontera 💣 #Shorts",
-    "descripcion": "Chile sacó casi 180.000 minas que enterró la dictadura de Pinochet… pero las antitanque siguen ahí, y en septiembre una camioneta voló en Arica, a 280 m de Perú. ¿Habría que sacarlas? Te leo en los comentarios 👇 Parte 1 de Fronteras minadas. #Shorts #Chile #Peru #Fronteras #Geopolitica",
-    "mp4": "videos/shorts/Chile todavía tiene minas en su frontera.mp4",
-    "miniatura": "videos/shorts/Chile todavía tiene minas en su frontera.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-24",
-    "titulo": "Google en Uruguay: el agua de 55.000 personas 💧 #Shorts",
-    "descripcion": "En plena sequía, con agua salada en las canillas de Montevideo, el plan original del centro de datos de Google pedía 7,6 millones de litros por día. Hubo protestas y cambió el diseño; se prendió el 17/12/2026. ¿Uruguay hizo bien en apretar a Google? Te leo en los comentarios 👇 #Shorts #Uruguay #Google #Agua #Tecnologia",
-    "mp4": "videos/shorts/Google en Uruguay el agua de 55.000 personas.mp4",
-    "miniatura": "videos/shorts/Google en Uruguay el agua de 55.000 personas.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-25",
-    "titulo": "Navidad de 1978: Argentina y Chile, a horas de la guerra 🎄⚓ #Shorts",
-    "descripcion": "Tres islas en el canal Beagle, un arbitraje que Argentina declaró nulo y una orden de invasión firmada el 15 de diciembre. El 22, con la flota en el mar… dio la vuelta. ¿Sabías que estuvieron tan cerca? Te leo en los comentarios 👇 Parte 1 de Beagle 1978. #Shorts #Argentina #Chile #Beagle #Historia",
-    "mp4": "videos/shorts/Navidad de 1978 Argentina y Chile a horas de la guerra.mp4",
-    "miniatura": "videos/shorts/Navidad de 1978 Argentina y Chile a horas de la guerra.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-25",
-    "titulo": "Ecuador y Perú firmaron la paz… y la frontera sigue minada 💣 #Shorts",
-    "descripcion": "La guerra del Cenepa (1995) dejó minas en plena selva. Ecuador ya destruyó 12.611, pero le quedan unas 1.713 y en 2025 no sacó ninguna; Perú tiene plazo hasta 2029. ¿30 años no alcanzan para limpiar una guerra? Te leo en los comentarios 👇 Parte 2 de Fronteras minadas. #Shorts #Ecuador #Peru #Geopolitica #Latinoamerica",
-    "mp4": "videos/shorts/Ecuador y Perú firmaron la paz y la frontera sigue minada.mp4",
-    "miniatura": "videos/shorts/Ecuador y Perú firmaron la paz y la frontera sigue minada.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-25",
-    "titulo": "Bolivia decía que este río NO era un río 🏞️⚖️ #Shorts",
-    "descripcion": "El Silala nace en Bolivia y baja al desierto de Atacama, en Chile. Bolivia decía que era agua canalizada, Chile la llevó a La Haya… y en 2022 un juez dijo que el fallo 'casi no decide nada'. ¿Río o canal? Te leo en los comentarios 👇 #Shorts #Bolivia #Chile #Silala #Geopolitica",
-    "mp4": "videos/shorts/Bolivia decía que este río NO era un río.mp4",
-    "miniatura": "videos/shorts/Bolivia decía que este río NO era un río.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-25",
-    "titulo": "Nicaragua entró a Costa Rica… ¿por Google Maps? 📍 #Shorts",
-    "descripcion": "En 2010 aparecieron militares nicaragüenses en Isla Portillos y el jefe del dragado dijo que Google Maps la marcaba como Nicaragua. Google admitió un error de hasta 2,7 km… y Costa Rica, que no tiene ejército, ganó en La Haya. ¿Error de Google o excusa? Te leo en los comentarios 👇 #Shorts #CostaRica #Nicaragua #Fronteras #Geopolitica",
-    "mp4": "videos/shorts/Nicaragua entró a Costa Rica por Google Maps.mp4",
-    "miniatura": "videos/shorts/Nicaragua entró a Costa Rica por Google Maps.jpg",
-    "prioridad": 1
-  },
-  {
-    "fecha": "2026-12-25",
-    "titulo": "Itaipú: vence el precio y Brasil ya fijó uno más bajo ⚡ #Shorts",
-    "descripcion": "El acuerdo de la represa de Paraguay y Brasil vence el 31/12 y no hay reemplazo. El regulador de Brasil ya fijó una tarifa provisoria 27,7 % más baja… y en 2022 pasó lo mismo. ¿Luz más barata o más plata para Paraguay? Te leo en los comentarios 👇 #Shorts #Paraguay #Brasil #Itaipu #Geopolitica",
-    "mp4": "videos/shorts/Itaipú vence el precio y Brasil ya fijó uno más bajo.mp4",
-    "miniatura": "videos/shorts/Itaipú vence el precio y Brasil ya fijó uno más bajo.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-26",
-    "titulo": "El 82 % de los argentinos votó que estas islas son de Chile 🗳️ #Shorts",
-    "descripcion": "Parte 2 de Beagle 1978: el papa frenó la guerra, la paz tardó 6 años y en 1984 Argentina votó SÍ al tratado. Chile se quedó con las islas, pero de 200 millas de mar le quedaron 12… y el Senado lo aprobó por UN voto. ¿Quién ganó más? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Beagle #Historia",
-    "mp4": "videos/shorts/El 82 por ciento de los argentinos votó que estas islas son de Chile.mp4",
-    "miniatura": "videos/shorts/El 82 por ciento de los argentinos votó que estas islas son de Chile.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-26",
-    "titulo": "Google quería sacarle 169 litros por segundo a Santiago 💧 #Shorts",
-    "descripcion": "Para enfriar computadoras, en una ciudad con más de 10 años de sequía 😳 Un tribunal lo frenó, Google cambió el plan… y ahora hay una denuncia en Quilicura. ¿Progreso o riesgo? Te leo en los comentarios 👇 Parte 1 de La sed de la IA. #Shorts #Chile #Google #Agua #IA",
-    "mp4": "videos/shorts/Google quería sacarle 169 litros por segundo a Santiago.mp4",
-    "miniatura": "videos/shorts/Google quería sacarle 169 litros por segundo a Santiago.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-26",
-    "titulo": "Chile protestó a Argentina por una caminata en el hielo ✉️🧊 #Shorts",
-    "descripcion": "Gendarmes argentinos patrullaron 4 días el Campo de Hielo Sur y Chile mandó una nota de protesta: dice que tenían que avisar por el \"espíritu\" del acuerdo de 1998… que no habla de patrullas 👀 ¿Chile exagera o había que avisar? Te leo en los comentarios 👇 #Shorts #Chile #Argentina #CampoDeHieloSur #Geopolitica",
-    "mp4": "videos/shorts/Chile protestó a Argentina por una caminata en el hielo.mp4",
-    "miniatura": "videos/shorts/Chile protestó a Argentina por una caminata en el hielo.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-26",
-    "titulo": "Brasil invitó a la vice argentina y dejó afuera a Milei 🎟️ #Shorts",
-    "descripcion": "Lula invitó a Villarruel, Cristina, Macri y Kicillof a su asunción del 5 de enero… pero no al presidente 🇧🇷🇦🇷 Antes hubo un «ladrón», un embajador que se fue y una «línea roja» en el Mercosur. ¿Villarruel tiene que ir, sí o no? Te leo en los comentarios 👇 #Shorts #Argentina #Brasil #Mercosur #Geopolitica",
-    "mp4": "videos/shorts/Brasil invitó a la vice argentina y dejó afuera a Milei.mp4",
-    "miniatura": "videos/shorts/Brasil invitó a la vice argentina y dejó afuera a Milei.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-26",
-    "titulo": "EE.UU. bloquea a Cuba… y es su principal proveedor 🇺🇸🇨🇺 #Shorts",
-    "descripcion": "Embargo desde 1962, pero en 2026 EE.UU. le vendió a Cuba US$ 1.307 millones: récord, sobre todo combustible ⛽ ¿Embargo o negocio? Te leo en los comentarios 👇 #Shorts #Cuba #EstadosUnidos #Geopolitica",
-    "mp4": "videos/shorts/EEUU bloquea a Cuba y es su principal proveedor.mp4",
-    "miniatura": "videos/shorts/EEUU bloquea a Cuba y es su principal proveedor.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-27",
-    "titulo": "La dueña de TikTok construye en Brasil… en una ciudad con sequía 💧 #Shorts",
-    "descripcion": "El permiso le autorizó 7 veces más agua de la que declaró, y al lado hay comunidades que viven de cisternas 🚚💧 Y el freno vino de EE.UU.: los chips. ¿Progreso o riesgo? Te leo en los comentarios 👇 #Shorts #Brasil #TikTok #Agua #IA",
-    "mp4": "videos/shorts/La dueña de TikTok construye en Brasil en una ciudad con sequía.mp4",
-    "miniatura": "videos/shorts/La dueña de TikTok construye en Brasil en una ciudad con sequía.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-27",
-    "titulo": "Londres a Malvinas en Navidad: seguirán siendo británicas 🎄 #Shorts",
-    "descripcion": "El primer ministro británico grabó un saludo para los isleños 🇬🇧 Londres se apoya en el referéndum de 2013 (1.513 a 3); la Argentina dice que es una disputa entre dos países y la ONU pide negociar desde 1965. ¿Deciden los isleños o los países? Te leo en los comentarios 👇 #Shorts #Malvinas #Argentina #ReinoUnido #Geopolitica",
-    "mp4": "videos/shorts/Londres a Malvinas en Navidad seguirán siendo británicas.mp4",
-    "miniatura": "videos/shorts/Londres a Malvinas en Navidad seguirán siendo británicas.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-27",
-    "titulo": "EE.UU. dice que los atacó y Colombia que los rescató 🚤 #Shorts",
-    "descripcion": "El Comando Sur dice que atacó una lancha narco cerca de Malpelo y que sobrevivieron 3 'narcoterroristas'. La Armada de Colombia habla de 3 pescadores náufragos por el mal tiempo, sin ningún ataque 🛟 ¿Ataque o rescate? Te leo en los comentarios 👇 #Shorts #Colombia #EstadosUnidos #Geopolitica",
-    "mp4": "videos/shorts/EEUU dice que los atacó y Colombia que los rescató.mp4",
-    "miniatura": "videos/shorts/EEUU dice que los atacó y Colombia que los rescató.jpg",
-    "prioridad": 2
-  },
-  {
-    "fecha": "2026-12-27",
-    "titulo": "Sudamérica eligió bando en el cielo: ¿Suecia o EE.UU.? ✈️ #Shorts",
-    "descripcion": "Brasil (52) y Colombia (17) eligieron los Gripen suecos; Argentina (24 usados de Dinamarca) y Perú (24 nuevos), los F-16 de EE.UU. ✈️ Y dividiendo los contratos, un Gripen nuevo de Brasil cuesta más que 10 F-16 usados de Argentina. ¿Vos cuál elegirías? Te leo en los comentarios 👇 #Shorts #Geopolitica #Brasil #Argentina #FuerzaAerea",
-    "mp4": "videos/shorts/Brasil y Colombia eligieron Suecia y Argentina y Perú EEUU.mp4",
-    "miniatura": "videos/shorts/Brasil y Colombia eligieron Suecia y Argentina y Perú EEUU.jpg",
-    "prioridad": 2
-  }
+ {
+  "fecha": "2026-12-14",
+  "titulo": "¿Por qué todos quieren Groenlandia? Radar, minerales y hielo #Shorts",
+  "descripcion": "Una isla de 57.000 habitantes puso en crisis a la OTAN 🧊 Misiles, tierras raras y rutas por el Ártico… y el giro de Groenlandia. ¿Quién debería decidir su futuro? Te leo en los comentarios 👇 #Shorts #Groenlandia #Geopolitica #OTAN",
+  "mp4": "videos/shorts/Por qué todos quieren Groenlandia, radar, minerales y hielo.mp4",
+  "miniatura": "videos/shorts/Por qué todos quieren Groenlandia, radar, minerales y hielo.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-14",
+  "titulo": "Por qué el Canal de Panamá se está quedando sin agua 💧 #Shorts",
+  "descripcion": "Cada barco gasta unos 190 millones de litros de agua dulce 🚢💧 Sequía récord, menos carga desde el 27/12 y un lago nuevo que obligaría a reubicar a 550 familias. ¿Vale la pena? Te leo en los comentarios 👇 #Shorts #CanalDePanama #Panama #Geopolitica",
+  "mp4": "videos/shorts/Por qué el Canal de Panamá se está quedando sin agua.mp4",
+  "miniatura": "videos/shorts/Por qué el Canal de Panamá se está quedando sin agua.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-14",
+  "titulo": "Si se derrite todo el hielo, el mar sube 65 metros 🌊 #Shorts",
+  "descripcion": "Buenos Aires, Uruguay y casi todo Paraguay bajo el agua… y el hielo del Polo Norte casi no cuenta 🧊 ¿Tu ciudad quedaría arriba o abajo del agua? Te leo en los comentarios 👇 #Shorts #Ciencia #QuePasariaSi #Antartida",
+  "mp4": "videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.mp4",
+  "miniatura": "videos/shorts/Si se derrite todo el hielo, el mar sube 65 metros.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-14",
+  "titulo": "¿Qué pasaría si hoy cayera el asteroide de los dinosaurios? ☄️ #Shorts",
+  "descripcion": "10 km de roca a 20 km por segundo, y cayó en México 🦕 El giro: ya sabemos desviarlos (DART lo probó y la sonda Hera fotografió el cráter). ¿Te preocupan los asteroides? Te leo en los comentarios 👇 #Shorts #Asteroide #Ciencia #QuePasariaSi",
+  "mp4": "videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.mp4",
+  "miniatura": "videos/shorts/Qué pasaría si hoy cayera el asteroide de los dinosaurios.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-14",
+  "titulo": "Por qué el río Paraná es tan importante para Sudamérica 🚢 #Shorts",
+  "descripcion": "Un convoy de barcazas lleva lo mismo que 1.200 camiones 🌾 Por este río sale el 80 % de lo que exporta Argentina y es la salida al mar de Paraguay y Bolivia. ¿Quién debería manejarlo? Te leo en los comentarios 👇 #Shorts #Hidrovia #RioParana #Geopolitica",
+  "mp4": "videos/shorts/Por qué el río Paraná es tan importante para Sudamérica.mp4",
+  "miniatura": "videos/shorts/Por qué el río Paraná es tan importante para Sudamérica.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-15",
+  "titulo": "China encendió un sol artificial por 5 horas y media ☀️ #Shorts",
+  "descripcion": "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia",
+  "mp4": "videos/shorts/China encendió un sol artificial por 5 horas y media.mp4",
+  "miniatura": "videos/shorts/China encendió un sol artificial por 5 horas y media.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-17",
+  "titulo": "¡Van a atrapar en el aire un cohete de 40 pisos! 🚀 #Shorts",
+  "descripcion": "Desde este domingo, Starship intenta algo que nadie logró: atrapar las DOS partes del cohete en la misma misión 🦾 En noviembre, una terminó en el mar. ¿Lo logran esta vez? Te leo en los comentarios 👇 #Shorts #Starship #Espacio #Ciencia",
+  "mp4": "videos/shorts/Van a atrapar en el aire un cohete de 40 pisos.mp4",
+  "miniatura": "videos/shorts/Van a atrapar en el aire un cohete de 40 pisos.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-17",
+  "titulo": "El barco que enfrenta a Argentina y Chile por Malvinas 🚢 #Shorts",
+  "descripcion": "Tiene 50 años, es más corto que una cancha de fútbol y todavía ni salió 👀 Argentina le exige permiso para ir a Malvinas; Chile dice que la navegación es libre. ¿Tiene que pedirlo, sí o no? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Malvinas #Geopolitica",
+  "mp4": "videos/shorts/El barco que enfrenta a Argentina y Chile por Malvinas.mp4",
+  "miniatura": "videos/shorts/El barco que enfrenta a Argentina y Chile por Malvinas.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-14",
+  "titulo": "Un submarino es básicamente una botella que se llena de agua 🫧 #Shorts",
+  "descripcion": "Tanques de lastre, aire comprimido y aletas: así sube y baja un submarino. ¿Te animarías a vivir meses ahí adentro? Te leo en los comentarios 👇 #Shorts #submarino #ciencia #tecnologia #geoquark",
+  "mp4": "videos/shorts/Un submarino es básicamente una botella que se llena de agua.mp4",
+  "miniatura": "videos/shorts/Un submarino es básicamente una botella que se llena de agua.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-17",
+  "titulo": "¿Hasta 20 años de cárcel por el petróleo de Malvinas? 🛢️ #Shorts",
+  "descripcion": "Diputados de Argentina ya lo votó y ahora va al Senado 👀 Abajo del mar hay más de 300 millones de barriles, a 2.700 metros: 40 Obeliscos apilados. ¿Sacarlo o frenarlo? Te leo en los comentarios 👇 #Shorts #Malvinas #Argentina #Petroleo #Geopolitica",
+  "mp4": "videos/shorts/Hasta 20 años de cárcel por el petróleo de Malvinas.mp4",
+  "miniatura": "videos/shorts/Hasta 20 años de cárcel por el petróleo de Malvinas.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-17",
+  "titulo": "¿Una IA resolvió el problema del millón de dólares? 🤖 #Shorts",
+  "descripcion": "167 años sin respuesta, 17 millones de líneas de código… y todavía nadie cobró el premio 👀 Es la hipótesis de Riemann, sobre los números primos. Si la resolvió una máquina, ¿quién merece el millón? Te leo en los comentarios 👇 #Shorts #InteligenciaArtificial #Matematica #Riemann #Ciencia\n\nVideo hecho con ayuda de IA (Claude, de Anthropic).",
+  "mp4": "videos/shorts/Una IA resolvió el problema del millón de dólares.mp4",
+  "miniatura": "videos/shorts/Una IA resolvió el problema del millón de dólares.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-17",
+  "titulo": "EE.UU. le paga alquiler a Cuba y nadie cobra los cheques 💸 #Shorts",
+  "descripcion": "US$ 4.085 al año por Guantánamo: como alquilar una cancha de fútbol por 25 centavos 👀 Y ahora el Pentágono planea mandar cientos de soldados más. ¿Hay que devolverla, sí o no? Te leo en los comentarios 👇 #Shorts #Guantanamo #Cuba #EstadosUnidos #Geopolitica",
+  "mp4": "videos/shorts/EEUU le paga alquiler a Cuba y nadie cobra los cheques.mp4",
+  "miniatura": "videos/shorts/EEUU le paga alquiler a Cuba y nadie cobra los cheques.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-18",
+  "titulo": "China bajó una \"vaca de mar\" a 7.742 metros de profundidad 🐄🌊 #Shorts",
+  "descripcion": "Es un robot de 6 toneladas que perfora roca donde el Aconcagua quedaría tapado por 781 metros de agua 👀 Y el mismo día, EE.UU. avanzó con un permiso para sacar metales del fondo del mar. ¿Sacarlos o no tocar nada? Te leo en los comentarios 👇 #Shorts #China #Oceano #Tecnologia #Ciencia",
+  "mp4": "videos/shorts/China bajó una vaca de mar a 7742 metros de profundidad.mp4",
+  "miniatura": "videos/shorts/China bajó una vaca de mar a 7742 metros de profundidad.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-18",
+  "titulo": "El río Amazonas se aleja de Colombia y apareció una isla 🐬🏝️ #Shorts",
+  "descripcion": "Hace 30 años, 3 de cada 10 litros pasaban del lado colombiano. Hoy, menos de 2 👀 Y en el medio está Santa Rosa, la isla que Colombia y Perú se discuten. Si el río se muda, ¿se muda la frontera? Te leo en los comentarios 👇 #Shorts #Amazonas #Colombia #Peru #Geopolitica",
+  "mp4": "videos/shorts/El río Amazonas se aleja de Colombia y apareció una isla.mp4",
+  "miniatura": "videos/shorts/El río Amazonas se aleja de Colombia y apareció una isla.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-18",
+  "titulo": "8.000 años acumulando tensión bajo Santiago de Chile 😳 #Shorts",
+  "descripcion": "Es la falla San Ramón: 50 km al pie de los Andes y más de 1,7 millones de personas cerca ⛰️ Soltaría unas 90 veces menos energía que el terremoto de 2010, pero está justo abajo de la ciudad. Nadie puede saber cuándo se va a mover.\n¿Vivirías ahí, sí o no? Te leo en los comentarios 👇\n#Shorts #Chile #Santiago #Terremoto #Ciencia",
+  "mp4": "videos/shorts/8000 años acumulando tensión bajo Santiago de Chile.mp4",
+  "miniatura": "videos/shorts/8000 años acumulando tensión bajo Santiago de Chile.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-18",
+  "titulo": "Bolivia tiene 6.000 marinos y 0 km de mar 🦙⚓ #Shorts",
+  "descripcion": "Su Armada acaba de cumplir 200 años y entrena en un lago, a 3.800 metros de altura 👀 Perdió la costa en la guerra con Chile que empezó en 1879, y Perú le prestó una playa… que hoy está abandonada.\n¿Bolivia debería tener su propio mar? Te leo en los comentarios 👇\n#Shorts #Bolivia #Chile #Peru #Geopolitica",
+  "mp4": "videos/shorts/Bolivia tiene 6000 marinos y cero kilómetros de mar.mp4",
+  "miniatura": "videos/shorts/Bolivia tiene 6000 marinos y cero kilómetros de mar.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-18",
+  "titulo": "Esta cámara en Chile ve una pelota de golf a 24 km 😳 #Shorts",
+  "descripcion": "Pesa 3 toneladas, y para ver una sola foto completa harían falta 400 televisores 📺 Ya encontró casi 50.000 asteroides nuevos… y un posible planeta enano más lejos que Plutón 👀\nSi encontrara uno que viene para acá, ¿querrías saberlo? Te leo en los comentarios 👇\n#Shorts #Chile #Espacio #Asteroides #Ciencia",
+  "mp4": "videos/shorts/Esta cámara en Chile ve una pelota de golf a 24 km.mp4",
+  "miniatura": "videos/shorts/Esta cámara en Chile ve una pelota de golf a 24 km.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-19",
+  "titulo": "El sobre secreto detrás de la pelea por el Esequibo ✉️ #Shorts",
+  "descripcion": "Dos tercios de Guyana están en disputa con Venezuela, y el reclamo revivió por un documento que su autor pidió publicar recién después de su muerte 👀 PARTE 1. La parte 2 (el petróleo y la Corte) sale mañana: suscribite para no perdértela.\n¿De quién es el Esequibo? Te leo en los comentarios 👇\n#Shorts #Esequibo #Venezuela #Guyana #Geopolitica",
+  "mp4": "videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.mp4",
+  "miniatura": "videos/shorts/El sobre secreto detrás de la pelea por el Esequibo.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-19",
+  "titulo": "La frontera entre Argentina y Chile tiene un agujero 🧊 #Shorts",
+  "descripcion": "Son unos 65 km sobre un mar de hielo donde el límite nunca se trazó. Firmaron un acuerdo en 1998 y, 28 años después, sigue pendiente 👀 Ahora volvió la tensión.\n¿Vos dónde pondrías la línea? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto explicado.\n#Shorts #Argentina #Chile #Patagonia #Geopolitica",
+  "mp4": "videos/shorts/La frontera entre Argentina y Chile tiene un agujero.mp4",
+  "miniatura": "videos/shorts/La frontera entre Argentina y Chile tiene un agujero.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-19",
+  "titulo": "Una roca de 1 m² le da a Colombia un mar gigante 🦀 #Shorts",
+  "descripcion": "Se llama Quitasueño: es colombiana, pero la rodea el mar de Nicaragua 👀 Esta semana, Colombia rompió relaciones con Nicaragua, y la pelea por ese mar volvió.\n¿De quién debería ser? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto explicado.\n#Shorts #Colombia #Nicaragua #SanAndres #Geopolitica",
+  "mp4": "videos/shorts/Una roca de 1 m2 le da a Colombia un mar gigante.mp4",
+  "miniatura": "videos/shorts/Una roca de 1 m2 le da a Colombia un mar gigante.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-19",
+  "titulo": "La catarata que 2 países se peleaban quedó bajo el agua 🌊 #Shorts",
+  "descripcion": "Paraguay y Brasil se disputaban los Saltos del Guairá. En 14 días de 1982 los tapó el lago de Itaipú 👀 Y el 31 de diciembre vence el acuerdo por el precio de esa energía.\n¿Te parece justo el trato? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto explicado.\n#Shorts #Paraguay #Brasil #Itaipu #Geopolitica",
+  "mp4": "videos/shorts/La catarata que 2 países se peleaban quedó bajo el agua.mp4",
+  "miniatura": "videos/shorts/La catarata que 2 países se peleaban quedó bajo el agua.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-19",
+  "titulo": "China hizo un telescopio en Argentina… ¿por qué lo frenaron? 🔭 #Shorts",
+  "descripcion": "Está en San Juan, terminado al 90 % y parado hace un año y medio. ¿Y en la aduana? ¡Zapatillas y afeitadoras! 👟 En el Congreso de EE.UU. sospechan que sirva para espiar; China y la universidad dicen que es solo ciencia.\n¿Vos lo terminarías? Te leo en los comentarios 👇 Suscribite: mañana, la parte 2 del Esequibo.\n#Shorts #Argentina #China #Ciencia #Geopolitica",
+  "mp4": "videos/shorts/China hizo un telescopio en Argentina, por qué lo frenaron.mp4",
+  "miniatura": "videos/shorts/China hizo un telescopio en Argentina, por qué lo frenaron.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-20",
+  "titulo": "Le sugirieron a este país ceder un pedazo de su territorio 🛢️ #Shorts",
+  "descripcion": "Guyana saca casi 1 barril de petróleo por día por habitante, y Venezuela reclama 2/3 de su territorio: el Esequibo ✂️ Según Reuters, un funcionario de EE.UU. le sugirió ceder una parte; Washington aclaró que su postura no cambió. PARTE 2.\n¿Negociar o que decida la Corte? Te leo en los comentarios 👇 Suscribite: cuando haya fallo, sale la parte 3.\n#Shorts #Esequibo #Guyana #Venezuela #Geopolitica",
+  "mp4": "videos/shorts/Le sugirieron a este país ceder un pedazo de su territorio.mp4",
+  "miniatura": "videos/shorts/Le sugirieron a este país ceder un pedazo de su territorio.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-20",
+  "titulo": "Chile cava una zanja en la frontera… ¿y Perú también? 🚧 #Shorts",
+  "descripcion": "Hasta 3 metros de profundidad, 26 km listos y 16 más en camino 🦙 El Gobierno dice que funciona; sus críticos, que no frena la migración. Y acá ya hubo otra barrera: minas.\n¿Sirve o no sirve? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto nuevo.\n#Shorts #Chile #Peru #Bolivia #Geopolitica",
+  "mp4": "videos/shorts/Chile cava una zanja en la frontera y Perú también cavó una.mp4",
+  "miniatura": "videos/shorts/Chile cava una zanja en la frontera y Perú también cavó una.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-20",
+  "titulo": "Uruguay dice que esta tierra de Brasil es suya 👀 #Shorts",
+  "descripcion": "Es el Rincón de Artigas: 237 km², más grande que la ciudad de Buenos Aires 🇺🇾🇧🇷 Uruguay dice que en 1856 confundieron dos arroyos; Brasil responde que ese límite ya está cerrado. PARTE 1.\n¿De quién es? Te leo en los comentarios 👇 Suscribite: mañana, la parte 2, la isla donde vivió un solo hombre.\n#Shorts #Uruguay #Brasil #Fronteras #Geopolitica",
+  "mp4": "videos/shorts/Uruguay dice que esta tierra de Brasil es suya.mp4",
+  "miniatura": "videos/shorts/Uruguay dice que esta tierra de Brasil es suya.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-20",
+  "titulo": "Japón saca barro de 6.000 metros para no depender de China 🌊 #Shorts",
+  "descripcion": "Ese barro trae tierras raras: los metales de los imanes de autos eléctricos, celulares y misiles 🧲 China refina más del 90 % y, tras los dichos de Takaichi sobre Taiwán, le prohibió a Japón productos de uso militar. Un estudio dice que hay disprosio para 730 años… pero la meta es recién 2031.\n¿Le sale la jugada a Japón? Te leo en los comentarios 👇 Suscribite: todos los días, un conflicto nuevo.\n#Shorts #Japon #China #TierrasRaras #Geopolitica",
+  "mp4": "videos/shorts/Japón saca barro de 6000 metros para no depender de China.mp4",
+  "miniatura": "videos/shorts/Japón saca barro de 6000 metros para no depender de China.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-20",
+  "titulo": "Para ir a su propio sur, Chile pasa por Argentina 🚛 #Shorts",
+  "descripcion": "Chile no tiene ruta propia hasta Magallanes, y Argentina llega a Tierra del Fuego cruzando Chile y el estrecho en barcaza 🚛⛴️ En 2021, un corte dejó más de 600 camiones varados. ¿Conviene depender del vecino? Te leo en los comentarios 👇 #Shorts #Chile #Argentina #Patagonia #Geopolitica",
+  "mp4": "videos/shorts/Para ir a su propio sur, Chile pasa por Argentina.mp4",
+  "miniatura": "videos/shorts/Para ir a su propio sur, Chile pasa por Argentina.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-21",
+  "titulo": "China tiene una antena de 35 metros en la Patagonia 📡 #Shorts",
+  "descripcion": "En Neuquén, Argentina, una antena china de 35 metros ayudó a guiar a la primera nave que bajó en la cara oculta de la Luna 🌕 Argentina la usa solo el 10 % del tiempo y un informe del Congreso de EE.UU. denuncia que no hay supervisión. ¿Ciencia o espionaje? Te leo en los comentarios 👇 #Shorts #Argentina #China #Neuquen #Geopolitica",
+  "mp4": "videos/shorts/China tiene una antena de 35 metros en la Patagonia.mp4",
+  "miniatura": "videos/shorts/China tiene una antena de 35 metros en la Patagonia.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-21",
+  "titulo": "Chile ayudó en secreto a Inglaterra en Malvinas 🤫 #Shorts",
+  "descripcion": "En 1982 Chile era oficialmente neutral… pero un radar en Punta Arenas avisaba cuando despegaban los aviones argentinos 📡 Lo confirmaron un ex oficial británico y hasta Margaret Thatcher. ¿Traición o defensa propia? Te leo en los comentarios 👇 #Shorts #Malvinas #Chile #Argentina #Geopolitica",
+  "mp4": "videos/shorts/Chile ayudó en secreto a Inglaterra en Malvinas.mp4",
+  "miniatura": "videos/shorts/Chile ayudó en secreto a Inglaterra en Malvinas.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-21",
+  "titulo": "Uruguay dice que esta isla de Brasil es suya 🏝️ #Shorts",
+  "descripcion": "Ahí vivió un solo hombre durante más de 40 años 🏠 Un tratado de 1851 se la da a Brasil, pero Uruguay dice que está en el río equivocado. Parte 2 de la serie Uruguay–Brasil. ¿De quién es? Te leo en los comentarios 👇 #Shorts #Uruguay #Brasil #Fronteras #Geopolitica",
+  "mp4": "videos/shorts/Uruguay dice que esta isla de Brasil es suya.mp4",
+  "miniatura": "videos/shorts/Uruguay dice que esta isla de Brasil es suya.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-23",
+  "titulo": "La patrulla argentina que en Chile llaman provocación 🧊 #Shorts",
+  "descripcion": "Gendarmería subió a redes una patrulla en Campo de Hielo Sur, en el tramo de frontera que se firmó en 1998 y nunca se trazó 🇦🇷🇨🇱 Un senador chileno pide una nota de protesta. ¿Rutina o provocación? Te leo en los comentarios 👇 Parte 2 (la parte 1: 'La frontera entre Argentina y Chile tiene un agujero'). #Shorts #Chile #Argentina #CampoDeHieloSur #Geopolitica",
+  "mp4": "videos/shorts/La patrulla argentina que en Chile llaman provocación.mp4",
+  "miniatura": "videos/shorts/La patrulla argentina que en Chile llaman provocación.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-23",
+  "titulo": "China construyó un megapuerto en Perú y EE.UU. desconfía 🚢 #Shorts",
+  "descripcion": "Chancay costó US$ 1.300 millones y el 60 % es de la naviera estatal china Cosco 🇨🇳🇵🇪 Washington dice que \"la plata barata china cuesta soberanía\"; China lo llama difamación. Y el giro: los escáneres de la aduana los donó EE.UU. 👀 ¿Negocio o riesgo? Te leo en los comentarios 👇 #Shorts #Peru #China #Chancay #Geopolitica",
+  "mp4": "videos/shorts/China construyó un megapuerto en Perú y EEUU desconfía.mp4",
+  "miniatura": "videos/shorts/China construyó un megapuerto en Perú y EEUU desconfía.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-23",
+  "titulo": "Ecuador es dueño de 1 km² adentro de Perú 🇪🇨🇵🇪 #Shorts",
+  "descripcion": "Es Tiwintza: Ecuador es el dueño, pero el suelo y el aire siguen siendo de Perú 🤯 Y ahí había 852 minas. ¿Fue un buen trato? Te leo en los comentarios 👇 #Shorts #Ecuador #Peru #Fronteras #Geopolitica",
+  "mp4": "videos/shorts/Ecuador es dueño de 1 km2 adentro de Perú.mp4",
+  "miniatura": "videos/shorts/Ecuador es dueño de 1 km2 adentro de Perú.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-23",
+  "titulo": "Brasil amenaza con cortarle las tierras raras a EE.UU. ⛏️ #Shorts",
+  "descripcion": "Brasil tiene la 2.ª reserva de tierras raras del mundo y estudia frenarle las exportaciones a EE.UU. por los aranceles del 37,5 % 🧲 Pero la única mina que produce ya es de una empresa estadounidense. ¿Es buena jugada? Te leo en los comentarios 👇 #Shorts #Brasil #TierrasRaras #Geopolitica",
+  "mp4": "videos/shorts/Brasil amenaza con cortarle las tierras raras a EEUU.mp4",
+  "miniatura": "videos/shorts/Brasil amenaza con cortarle las tierras raras a EEUU.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-23",
+  "titulo": "Guatemala dice que medio Belice es suyo… por una carretera 🛣️ #Shorts",
+  "descripcion": "Un tratado de 1859 prometía una carretera que nunca se hizo, y Guatemala reclama más de 11.000 km² de Belice 🇬🇹🇧🇿 En febrero de 2027 se ven en La Haya. ¿Tratado o carretera? Te leo en los comentarios 👇 #Shorts #Guatemala #Belice #Geopolitica",
+  "mp4": "videos/shorts/Guatemala dice que medio Belice es suyo por una carretera.mp4",
+  "miniatura": "videos/shorts/Guatemala dice que medio Belice es suyo por una carretera.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-24",
+  "titulo": "El 99 % votó NO a una mina en Chile… y la aprobaron ⛏️ #Shorts",
+  "descripcion": "En Penco (Biobío) la consulta de 2022 dijo NO a la mina de tierras raras, pero el 30/11 el Comité de Ministros la confirmó 🗳️ Y el mineral iría sobre todo a EE.UU. ¿Pesa más el empleo o el NO? Te leo en los comentarios 👇 #Shorts #Chile #Penco #TierrasRaras #Geopolitica",
+  "mp4": "videos/shorts/El 99 por ciento votó NO a una mina en Chile y la aprobaron.mp4",
+  "miniatura": "videos/shorts/El 99 por ciento votó NO a una mina en Chile y la aprobaron.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-24",
+  "titulo": "Un barco viejo frenó una cumbre entre Argentina y Chile 🚢 #Shorts",
+  "descripcion": "El Danstar quiere ir a Malvinas sin pedirle permiso a Argentina… y por eso se cayó la cumbre de energía de Vaca Muerta ⛽ Encima, según Agenda Malvinas, tiene un embargo judicial. ¿Argentina exagera o tiene razón? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Malvinas #Geopolitica",
+  "mp4": "videos/shorts/Un barco viejo frenó una cumbre entre Argentina y Chile.mp4",
+  "miniatura": "videos/shorts/Un barco viejo frenó una cumbre entre Argentina y Chile.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-24",
+  "titulo": "EE.UU. manda marines a la base que le alquila a Cuba 🇨🇺 #Shorts",
+  "descripcion": "Guantánamo, parte 2: el Comando Sur confirmó ejercicios cerca de la base y, según el New York Times, llegan cientos de marines por un mes. El Pentágono dice que es rutina; Cuba denuncia más vuelos espía. ¿Rutina o algo más? Te leo en los comentarios 👇 #Shorts #Guantanamo #Cuba #EstadosUnidos #Geopolitica",
+  "mp4": "videos/shorts/EEUU manda marines a la base que le alquila a Cuba.mp4",
+  "miniatura": "videos/shorts/EEUU manda marines a la base que le alquila a Cuba.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-24",
+  "titulo": "Chile todavía tiene minas en su frontera 💣 #Shorts",
+  "descripcion": "Chile sacó casi 180.000 minas que enterró la dictadura de Pinochet… pero las antitanque siguen ahí, y en septiembre una camioneta voló en Arica, a 280 m de Perú. ¿Habría que sacarlas? Te leo en los comentarios 👇 Parte 1 de Fronteras minadas. #Shorts #Chile #Peru #Fronteras #Geopolitica",
+  "mp4": "videos/shorts/Chile todavía tiene minas en su frontera.mp4",
+  "miniatura": "videos/shorts/Chile todavía tiene minas en su frontera.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-24",
+  "titulo": "Google en Uruguay: el agua de 55.000 personas 💧 #Shorts",
+  "descripcion": "En plena sequía, con agua salada en las canillas de Montevideo, el plan original del centro de datos de Google pedía 7,6 millones de litros por día. Hubo protestas y cambió el diseño; se prendió el 17/12/2026. ¿Uruguay hizo bien en apretar a Google? Te leo en los comentarios 👇 #Shorts #Uruguay #Google #Agua #Tecnologia",
+  "mp4": "videos/shorts/Google en Uruguay el agua de 55.000 personas.mp4",
+  "miniatura": "videos/shorts/Google en Uruguay el agua de 55.000 personas.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-25",
+  "titulo": "Navidad de 1978: Argentina y Chile, a horas de la guerra 🎄⚓ #Shorts",
+  "descripcion": "Tres islas en el canal Beagle, un arbitraje que Argentina declaró nulo y una orden de invasión firmada el 15 de diciembre. El 22, con la flota en el mar… dio la vuelta. ¿Sabías que estuvieron tan cerca? Te leo en los comentarios 👇 Parte 1 de Beagle 1978. #Shorts #Argentina #Chile #Beagle #Historia",
+  "mp4": "videos/shorts/Navidad de 1978 Argentina y Chile a horas de la guerra.mp4",
+  "miniatura": "videos/shorts/Navidad de 1978 Argentina y Chile a horas de la guerra.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-25",
+  "titulo": "Ecuador y Perú firmaron la paz… y la frontera sigue minada 💣 #Shorts",
+  "descripcion": "La guerra del Cenepa (1995) dejó minas en plena selva. Ecuador ya destruyó 12.611, pero le quedan unas 1.713 y en 2025 no sacó ninguna; Perú tiene plazo hasta 2029. ¿30 años no alcanzan para limpiar una guerra? Te leo en los comentarios 👇 Parte 2 de Fronteras minadas. #Shorts #Ecuador #Peru #Geopolitica #Latinoamerica",
+  "mp4": "videos/shorts/Ecuador y Perú firmaron la paz y la frontera sigue minada.mp4",
+  "miniatura": "videos/shorts/Ecuador y Perú firmaron la paz y la frontera sigue minada.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-25",
+  "titulo": "Bolivia decía que este río NO era un río 🏞️⚖️ #Shorts",
+  "descripcion": "El Silala nace en Bolivia y baja al desierto de Atacama, en Chile. Bolivia decía que era agua canalizada, Chile la llevó a La Haya… y en 2022 un juez dijo que el fallo 'casi no decide nada'. ¿Río o canal? Te leo en los comentarios 👇 #Shorts #Bolivia #Chile #Silala #Geopolitica",
+  "mp4": "videos/shorts/Bolivia decía que este río NO era un río.mp4",
+  "miniatura": "videos/shorts/Bolivia decía que este río NO era un río.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-25",
+  "titulo": "Nicaragua entró a Costa Rica… ¿por Google Maps? 📍 #Shorts",
+  "descripcion": "En 2010 aparecieron militares nicaragüenses en Isla Portillos y el jefe del dragado dijo que Google Maps la marcaba como Nicaragua. Google admitió un error de hasta 2,7 km… y Costa Rica, que no tiene ejército, ganó en La Haya. ¿Error de Google o excusa? Te leo en los comentarios 👇 #Shorts #CostaRica #Nicaragua #Fronteras #Geopolitica",
+  "mp4": "videos/shorts/Nicaragua entró a Costa Rica por Google Maps.mp4",
+  "miniatura": "videos/shorts/Nicaragua entró a Costa Rica por Google Maps.jpg",
+  "prioridad": 1
+ },
+ {
+  "fecha": "2026-12-25",
+  "titulo": "Itaipú: vence el precio y Brasil ya fijó uno más bajo ⚡ #Shorts",
+  "descripcion": "El acuerdo de la represa de Paraguay y Brasil vence el 31/12 y no hay reemplazo. El regulador de Brasil ya fijó una tarifa provisoria 27,7 % más baja… y en 2022 pasó lo mismo. ¿Luz más barata o más plata para Paraguay? Te leo en los comentarios 👇 #Shorts #Paraguay #Brasil #Itaipu #Geopolitica",
+  "mp4": "videos/shorts/Itaipú vence el precio y Brasil ya fijó uno más bajo.mp4",
+  "miniatura": "videos/shorts/Itaipú vence el precio y Brasil ya fijó uno más bajo.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-26",
+  "titulo": "El 82 % de los argentinos votó que estas islas son de Chile 🗳️ #Shorts",
+  "descripcion": "Parte 2 de Beagle 1978: el papa frenó la guerra, la paz tardó 6 años y en 1984 Argentina votó SÍ al tratado. Chile se quedó con las islas, pero de 200 millas de mar le quedaron 12… y el Senado lo aprobó por UN voto. ¿Quién ganó más? Te leo en los comentarios 👇 #Shorts #Argentina #Chile #Beagle #Historia",
+  "mp4": "videos/shorts/El 82 por ciento de los argentinos votó que estas islas son de Chile.mp4",
+  "miniatura": "videos/shorts/El 82 por ciento de los argentinos votó que estas islas son de Chile.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-26",
+  "titulo": "Google quería sacarle 169 litros por segundo a Santiago 💧 #Shorts",
+  "descripcion": "Para enfriar computadoras, en una ciudad con más de 10 años de sequía 😳 Un tribunal lo frenó, Google cambió el plan… y ahora hay una denuncia en Quilicura. ¿Progreso o riesgo? Te leo en los comentarios 👇 Parte 1 de La sed de la IA. #Shorts #Chile #Google #Agua #IA",
+  "mp4": "videos/shorts/Google quería sacarle 169 litros por segundo a Santiago.mp4",
+  "miniatura": "videos/shorts/Google quería sacarle 169 litros por segundo a Santiago.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-26",
+  "titulo": "Chile protestó a Argentina por una caminata en el hielo ✉️🧊 #Shorts",
+  "descripcion": "Gendarmes argentinos patrullaron 4 días el Campo de Hielo Sur y Chile mandó una nota de protesta: dice que tenían que avisar por el \"espíritu\" del acuerdo de 1998… que no habla de patrullas 👀 ¿Chile exagera o había que avisar? Te leo en los comentarios 👇 #Shorts #Chile #Argentina #CampoDeHieloSur #Geopolitica",
+  "mp4": "videos/shorts/Chile protestó a Argentina por una caminata en el hielo.mp4",
+  "miniatura": "videos/shorts/Chile protestó a Argentina por una caminata en el hielo.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-26",
+  "titulo": "Brasil invitó a la vice argentina y dejó afuera a Milei 🎟️ #Shorts",
+  "descripcion": "Lula invitó a Villarruel, Cristina, Macri y Kicillof a su asunción del 5 de enero… pero no al presidente 🇧🇷🇦🇷 Antes hubo un «ladrón», un embajador que se fue y una «línea roja» en el Mercosur. ¿Villarruel tiene que ir, sí o no? Te leo en los comentarios 👇 #Shorts #Argentina #Brasil #Mercosur #Geopolitica",
+  "mp4": "videos/shorts/Brasil invitó a la vice argentina y dejó afuera a Milei.mp4",
+  "miniatura": "videos/shorts/Brasil invitó a la vice argentina y dejó afuera a Milei.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-26",
+  "titulo": "EE.UU. bloquea a Cuba… y es su principal proveedor 🇺🇸🇨🇺 #Shorts",
+  "descripcion": "Embargo desde 1962, pero en 2026 EE.UU. le vendió a Cuba US$ 1.307 millones: récord, sobre todo combustible ⛽ ¿Embargo o negocio? Te leo en los comentarios 👇 #Shorts #Cuba #EstadosUnidos #Geopolitica",
+  "mp4": "videos/shorts/EEUU bloquea a Cuba y es su principal proveedor.mp4",
+  "miniatura": "videos/shorts/EEUU bloquea a Cuba y es su principal proveedor.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-27",
+  "titulo": "La dueña de TikTok construye en Brasil… en una ciudad con sequía 💧 #Shorts",
+  "descripcion": "El permiso le autorizó 7 veces más agua de la que declaró, y al lado hay comunidades que viven de cisternas 🚚💧 Y el freno vino de EE.UU.: los chips. ¿Progreso o riesgo? Te leo en los comentarios 👇 #Shorts #Brasil #TikTok #Agua #IA",
+  "mp4": "videos/shorts/La dueña de TikTok construye en Brasil en una ciudad con sequía.mp4",
+  "miniatura": "videos/shorts/La dueña de TikTok construye en Brasil en una ciudad con sequía.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-27",
+  "titulo": "Londres a Malvinas en Navidad: seguirán siendo británicas 🎄 #Shorts",
+  "descripcion": "El primer ministro británico grabó un saludo para los isleños 🇬🇧 Londres se apoya en el referéndum de 2013 (1.513 a 3); la Argentina dice que es una disputa entre dos países y la ONU pide negociar desde 1965. ¿Deciden los isleños o los países? Te leo en los comentarios 👇 #Shorts #Malvinas #Argentina #ReinoUnido #Geopolitica",
+  "mp4": "videos/shorts/Londres a Malvinas en Navidad seguirán siendo británicas.mp4",
+  "miniatura": "videos/shorts/Londres a Malvinas en Navidad seguirán siendo británicas.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-27",
+  "titulo": "EE.UU. dice que los atacó y Colombia que los rescató 🚤 #Shorts",
+  "descripcion": "El Comando Sur dice que atacó una lancha narco cerca de Malpelo y que sobrevivieron 3 'narcoterroristas'. La Armada de Colombia habla de 3 pescadores náufragos por el mal tiempo, sin ningún ataque 🛟 ¿Ataque o rescate? Te leo en los comentarios 👇 #Shorts #Colombia #EstadosUnidos #Geopolitica",
+  "mp4": "videos/shorts/EEUU dice que los atacó y Colombia que los rescató.mp4",
+  "miniatura": "videos/shorts/EEUU dice que los atacó y Colombia que los rescató.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-27",
+  "titulo": "Sudamérica eligió bando en el cielo: ¿Suecia o EE.UU.? ✈️ #Shorts",
+  "descripcion": "Brasil (52) y Colombia (17) eligieron los Gripen suecos; Argentina (24 usados de Dinamarca) y Perú (24 nuevos), los F-16 de EE.UU. ✈️ Y dividiendo los contratos, un Gripen nuevo de Brasil cuesta más que 10 F-16 usados de Argentina. ¿Vos cuál elegirías? Te leo en los comentarios 👇 #Shorts #Geopolitica #Brasil #Argentina #FuerzaAerea",
+  "mp4": "videos/shorts/Brasil y Colombia eligieron Suecia y Argentina y Perú EEUU.mp4",
+  "miniatura": "videos/shorts/Brasil y Colombia eligieron Suecia y Argentina y Perú EEUU.jpg",
+  "prioridad": 2
+ },
+ {
+  "fecha": "2026-12-27",
+  "titulo": "300 barcos extranjeros esperan al borde del mar argentino 🦑 #Shorts",
+  "descripcion": "En Navidad, más de 330 pesqueros extranjeros esperaban en la milla 200 a que abra el calamar, el 8 de enero 🦑 Del otro lado empieza alta mar, donde la Argentina no tiene control. ¿Hay que controlar más allá de la milla 200? Te leo en los comentarios 👇 #Shorts #Argentina #MarArgentino #Geopolitica #China",
+  "mp4": "videos/shorts/300 barcos extranjeros esperan al borde del mar argentino.mp4",
+  "miniatura": "videos/shorts/300 barcos extranjeros esperan al borde del mar argentino.jpg",
+  "prioridad": 2
+ }
 ]
