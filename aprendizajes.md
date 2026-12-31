@@ -693,3 +693,11 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - prev.py/stills: en vertical el cartel tapa del 13 % al 28 % de la pantalla: un personaje "arriba del agua" queda tapado → ponerlo bajo el cartel (35 %+). Carteles 3D altos (ITAGUAÍ) chocan con la etiqueta de serie: no poner texto 3D arriba.
 - Guion de 115 palabras = 45,7 s: la duración ideal.
 - Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 3 vueltas, 3D 4,7 min con 3 procesos, patch 3 tramos 6 min, render ~5 min, final 1 min.
+
+## 31/12 18:41 — Red espacial china en Latinoamérica (video suelto)
+- Elección con datos (IG al 31/12 ~19 h): Perú F-16 parte 2 iba 1.734 en 8 h (defensa entre vecinos sigue arriba), Submarinos parte 1 692 en 2,5 h, Itaipú parte 2 solo 146 en 5 h (¿Año Nuevo? ¿segunda parte sin novedad visual?). Los 3 del día eran geopolítica → este fue el de ciencia/tecnología, pero con conflicto (China vs. EE.UU.) y en Latinoamérica, con noticia de 2 días (informe del Pentágono del 29/12) y un número de récord (99 lanzamientos).
+- Investigación en ~7 lecturas; el informe del Pentágono no nombra sitios ni cantidades → el "11 sitios en 5 países" se atribuye al comité de la Cámara (feb. 2026) y el mapa dice "UBICACIONES ILUSTRATIVAS". En Chile se agregó el motivo oficial de la cancelación para no decir que fue solo por EE.UU.
+- Nuevo: eagle() con binoculares (EE.UU. que mira, sirve para cualquier tema de vigilancia), grilla de 99 cohetes que despegan en ola (número hecho imagen), haz de puntos rojo/verde entre antena y satélite/Luna (seguimiento vs. ciencia), sello CANCELADO que cae.
+- Bugs: un nombre de lista (ADV) pisó un tiempo del guion con el mismo nombre → no reusar nombres de X para listas; los materiales de ExtrudeGeometry con [top, lado] son arrays (aplanarlos antes de cambiar colores).
+- prev.py/stills atraparon: carteles 3D con texto (CERRO VENTARRONES) chocan con subtítulos o con el cartel de arriba → mejor el nombre del lugar en una etiqueta 2D; etiquetas a y=610 cuando el objeto importante está en el 60–75 %.
+- Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 3 vueltas, 3D 5,5 min con 3 procesos, patch 2 tramos ×2 (≈4 min), render ~6 min, final 1 min. 47,3 s con ~110 palabras.
