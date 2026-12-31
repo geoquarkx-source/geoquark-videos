@@ -26,6 +26,8 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (✅ 31/12 PARTE 2 de "Cazas de Sudamérica": Perú 24 F-16 Block 70 y la «piconería» de Chile) Parte 3 posible: el reemplazo de los F-5 de Chile (F-16 o F-35, Infodefensa 28/12/2026) o la 3.ª tanda de F-16 argentinos. Reusar perucl.js.
+- Malvinas 2026 parte 2 y La sed de la IA parte 3: NO hacerlas (las partes anteriores quedaron en 552 y 177 vistas en IG).
 - (✅ 27/12 video suelto: +300 pesqueros extranjeros en la milla 200 antes del calamar) Parte 2 posible desde el 8/1/2027 (apertura de la temporada: cruces, detenciones, capturas). Reusar milla.js.
 - (✅ 27/12 video suelto: Gripen suecos (Brasil 52, Colombia 17) vs. F-16 de EE.UU. (Argentina 24 usados, Perú 24 nuevos)) Parte 2 posible: Chile y su flota de F-16 (verificar), o la tercera tanda de F-16 argentinos (1.er semestre 2027). Reusar cazas.js.
 - (26/12, noticia) Asalto a un puesto de la policía de Perú en la frontera con Brasil (San Fernando, Loreto, Nochebuena: 10 fusiles HK G3 y 3.000 municiones; La República/RPP): posible reel de fronteras.

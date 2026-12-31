@@ -673,3 +673,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - gq.mix_audio falla si un efecto con preroll (riser_short) cae antes de t=0,5 s: no poner risers en el arranque.
 - El cartel del gancho tiene que nombrar el país desde el cuadro 0 ("FRENTE A ARGENTINA"), no recién a los 4 s.
 - YouTube: la cuota diaria de Windsor se agota a la noche; si hay comentarios de YouTube para responder, conviene hacerlo en la corrida de las 12:41.
+
+## 31/12 09:41 — Perú F-16 y la «piconería» de Chile (cazas, parte 2)
+- Elección con datos (IG al 31/12): Gripen vs. F-16 es el récord del canal (3.368, skip 0,23) → defensa/armas entre vecinos rinde; Malvinas 2026 parte 1 (552, skip 0,50) y La sed de la IA parte 2 (177) no pasaron las 1.000 → sus partes prometidas no se hicieron. 28–30/12 no hubo corridas.
+- Ángulo: compra peruana + frase de un general sobre Chile ("piconería") = Perú vs. Chile con una palabra rara que da curiosidad; el giro (EE.UU. presionó y renunciaron 2 ministros) salió de una nota vieja de BioBio (23/4) que apareció en la búsqueda.
+- Guion de 140 → 120 palabras para bajar de 59 a 52 s: todavía largo. Apuntar a ~105 palabras para quedar en 47 s.
+- Nuevo: cartel PLAN DE VUELO (tablilla con pinza), transición PISTA, mira de radar; pudú que se pone colorado con globo ¡HMPF! (sirve para cualquier "celos/enojo" de un país).
+- prev.py atrapó otra vez objetos en los bordes (en vertical a ~12 de distancia el ancho útil es ±3): poner los personajes a ≤3 del centro de la escena.
+- Bug evitado: un cartel 3D del gancho que queda visible cuando la cámara vuelve a la escena del cierre (ocultarlo por tiempo).
+- Tiempos con 2 núcleos: voz 1 min x3, modelo ~15 min, prev 2 vueltas, 3D 7,5 min con 3 procesos, patch 2 min, render+final ~6 min.

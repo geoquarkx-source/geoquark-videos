@@ -95,7 +95,16 @@
 
 ## 2026-12-31
 - 28, 29 y 30/12: no hubo corridas (no hay commits ni reels en IG): las series prometidas quedaron sin hacer. Malvinas 2026 parte 1 quedó en 552 vistas y La sed de la IA parte 2 en 177 → por la regla (parte 2 solo si la anterior pasa las 1.000) NO se hacen. Gripen vs. F-16 es el récord de IG (3.368, skip 0,23) → se sigue con Perú vs. Chile.
-- 09:45 ARG — 🛠️ EN PRODUCCIÓN reel "Perú compró 24 cazas nuevos… y un general peruano habló de la 'piconería' de Chile", PARTE 2 de "Cazas de Sudamérica" (la parte 1 = Gripen vs. F-16 del 27/12). Carpeta produccion/2026-12-31-peru-f16.
+- Reels publicados hoy: 1/5.
+- 10:20 ARG — ✅ PUBLICADO reel "Perú compró 24 cazas nuevos… y un general peruano dijo que, si a Chile le molesta, es «piconería»", PARTE 2 de "Cazas de Sudamérica" (la parte 1 = Gripen vs. F-16 del 27/12, récord de IG con 3.368; geopolítica/defensa LatAm, Perú vs. Chile + EE.UU.: segundo contrato del 8/12/2026, 24 F-16 Block 70 ≈ US$ 3.500 M, reemplazan Mirage 2000 y MiG-29; general retirado Ordóñez: "es la piconería"; Chile 46 F-16, 36 MLU usados de Holanda (2006–2011) + 10 Block 50; abril 2026: Balcázar quiso postergar, embajador Navarro "todas las herramientas", renunciaron De Zela y Díaz; El Niño en Piura/Tumbes, Basombrío "insensibilidad" y postergar US$ 1.000 M; Chile moderniza a M6.6 y retira los F-5 entre 2030 y 2035). Recap chico de la parte 1 a los ~7,6 s. 52,2 s, 8 frases. fuentes/peru-f16-piconeria.md
+  - IG media 18185462911440657 · FB reel 2410675419476376 (post 1528206300373932_122108102085591108) · archivo videos/2026-12-31-peru-f16.mp4
+  - Paleta "Pacífico y desierto" (rojo Perú, azul Chile, turquesa, arena, mostaza, crema). Apertura: F-16 Block 70 con MOÑO ROJO aterrizando en pista del desierto + PUDÚ con binoculares que se pone colorado (¡HMPF!). Carteles = PLAN DE VUELO (tablilla con pinza); etiquetas = píldora con avioncito; transición = PISTA en diagonal; dentro de la frase = MIRA de radar. Subtítulos con recuadro mostaza. "CAZAS DE SUDAMÉRICA · PARTE 2" chiquito desde 3,3 s.
+  - 3D nuevo: tools/3d/models/perucl.js (f16b70, mirage, mig, f5, pudu, eagle con megáfono, fajos de dólares, pueblo inundado con lluvia, taller con brazos robot y calendario 2030).
+  - Música: base trap, seed 661 (trap→afro→trap→lofi). Voz 1.04. Audio mean -16,8 dB / max -0,7 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9, cierre 9 (produccion/2026-12-31-peru-f16/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Perú compró 24 cazas nuevos… y habló de los celos de Chile ✈️ #Shorts" · descripción en videos/shorts/index.json · copia: videos/shorts/Perú compró 24 cazas nuevos y habló de celos de Chile.mp4
+  - 📌 SERIE "Cazas de Sudamérica": PARTE 3 posible si esta pasa las 1.000 en IG: qué elige Chile para reemplazar los F-5 (más F-16 o F-35) o la 3.ª tanda de F-16 argentinos (1.er semestre 2027). Reusar perucl.js (pudu, f5, f16b70) y cazas.js.
+  - Series sin seguir (por la regla de las 1.000 vistas): Malvinas 2026 (parte 1: 552) y La sed de la IA (parte 2: 177).
 
 ## 2026-12-27
 - Reels publicados hoy: 5/5 (La sed de la IA parte 2, Malvinas 2026 parte 1, EE.UU.–Colombia lancha de Malpelo, Gripen vs. F-16, Milla 200).
