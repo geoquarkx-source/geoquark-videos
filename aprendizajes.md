@@ -684,3 +684,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Tiempos con 2 núcleos: voz 1 min x3, modelo ~15 min, prev 2 vueltas, 3D 7,5 min con 3 procesos, patch 2 min, render+final ~6 min.
 
 - 31/12 (corrida 12:41): Itaipú parte 2 con gancho de fecha ("desde mañana… sin precio") y apertura de Año Nuevo (fuegos artificiales instanciados en la escena 3D, almanaque que pasa a 1 ENERO). Novedad de formato: dato "giro" con cuenta de la factura (baja el precio pero sube la factura por +90 % de potencia). Medir contra la parte 1 (1.297). Ojo en comentarios: una respuesta de YouTube se escribió con un dato sin verificar y se reemplazó; responder solo con datos que estén en fuentes/.
+
+## 31/12 15:41 — Argentina sin submarinos y la oferta de Brasil (submarinos, parte 1)
+- Elección con datos (IG al 31/12): Perú F-16 parte 2 iba 1.488 en ~5 h y Gripen vs. F-16 es el récord (3.380): defensa entre vecinos del Cono Sur rinde → serie nueva de defensa (submarinos) con Argentina vs. Brasil y un número de contraste fuerte (0 vs. 4 + uno nuclear).
+- Honestidad en pantalla: "AUTORIZAR NO ES COMPRAR" y "PROPUESTA DE JUNIO 2026 · NO HAY ACUERDO" para no exagerar lo que dicen las fuentes.
+- ARA San Juan (44 muertos) mostrado con respeto: boya-memorial y 44 farolitos, sin mostrar el hundimiento.
+- Nuevo: diorama del mar en corte (agua translúcida con objetos adentro) + silueta punteada = "lo que falta"; cartel PANTALLA DE SONAR, transición PING DE SONAR.
+- prev.py/stills: en vertical el cartel tapa del 13 % al 28 % de la pantalla: un personaje "arriba del agua" queda tapado → ponerlo bajo el cartel (35 %+). Carteles 3D altos (ITAGUAÍ) chocan con la etiqueta de serie: no poner texto 3D arriba.
+- Guion de 115 palabras = 45,7 s: la duración ideal.
+- Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 3 vueltas, 3D 4,7 min con 3 procesos, patch 3 tramos 6 min, render ~5 min, final 1 min.

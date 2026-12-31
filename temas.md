@@ -26,6 +26,7 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (✅ 31/12 PARTE 1 de "Submarinos de Sudamérica": Argentina 0 submarinos, US$ 2.300 M autorizados, Brasil ofreció fabricarlos) PROMETIDA la PARTE 2 (1/1/2027): el submarino nuclear de Brasil por dentro. Parte 3 posible: qué elige Argentina (Scorpène o 209NG) o Chile/Perú y sus submarinos. Reusar submarinos.js.
 - (✅ 31/12 PARTE 2 de "Itaipú": 2027 arranca sin precio; 12,76 vs 19,28; cada uno paga lo que cree; potencia +90 %) PROMETIDA la PARTE 3: cómo termina la negociación de enero (tarifa definitiva, Anexo C). Reusar itaipu3.js.
 - (✅ 31/12 PARTE 2 de "Cazas de Sudamérica": Perú 24 F-16 Block 70 y la «piconería» de Chile) Parte 3 posible: el reemplazo de los F-5 de Chile (F-16 o F-35, Infodefensa 28/12/2026) o la 3.ª tanda de F-16 argentinos. Reusar perucl.js.
 - Malvinas 2026 parte 2 y La sed de la IA parte 3: NO hacerlas (las partes anteriores quedaron en 552 y 177 vistas en IG).
