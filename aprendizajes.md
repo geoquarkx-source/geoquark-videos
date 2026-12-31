@@ -682,3 +682,5 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - prev.py atrapó otra vez objetos en los bordes (en vertical a ~12 de distancia el ancho útil es ±3): poner los personajes a ≤3 del centro de la escena.
 - Bug evitado: un cartel 3D del gancho que queda visible cuando la cámara vuelve a la escena del cierre (ocultarlo por tiempo).
 - Tiempos con 2 núcleos: voz 1 min x3, modelo ~15 min, prev 2 vueltas, 3D 7,5 min con 3 procesos, patch 2 min, render+final ~6 min.
+
+- 31/12 (corrida 12:41): Itaipú parte 2 con gancho de fecha ("desde mañana… sin precio") y apertura de Año Nuevo (fuegos artificiales instanciados en la escena 3D, almanaque que pasa a 1 ENERO). Novedad de formato: dato "giro" con cuenta de la factura (baja el precio pero sube la factura por +90 % de potencia). Medir contra la parte 1 (1.297). Ojo en comentarios: una respuesta de YouTube se escribió con un dato sin verificar y se reemplazó; responder solo con datos que estén en fuentes/.
