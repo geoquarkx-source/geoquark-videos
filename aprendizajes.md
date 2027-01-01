@@ -715,3 +715,12 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Nuevo: BARRAS DE CONTROL como transición, PANEL DE REACTOR como cartel, tortuga que carga el submarino = "se atrasó" (sirve para cualquier proyecto demorado), chanchito que se vacía = "falta de plata".
 - Bug: texturas apiladas de almanaque: la de adelante tiene que ser la PRIMERA (z invertido), si no se ve el último año desde el principio.
 - Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 3 vueltas, 3D 5,3 min con 3 procesos, patch 1 tramo 1 min, render ~3,5 min, final 1 min. Total ~35 min desde que empezó la corrida.
+
+## 01/01 12:41 — Un año sin Maduro (PARTE 1, serie nueva)
+- Elección con datos (IG al 1/1): defensa entre vecinos arriba (Gripen 2.917 de alcance, Perú F-16 1.892, Submarinos 1 1.236, Submarino nuclear 1.147 en 3 h); Cuba de Nochevieja quedó en 180. Ya había un reel de defensa hoy → geopolítica de actualidad con "contra" clarísimo (EE.UU. vs. Venezuela) y paradoja de una frase ("se lo llevó preso… y reconoció a su vice"), en el día que EFE publicó la cronología del aniversario (3/1). Medir contra los de Cono Sur: Venezuela no es Cono Sur, pero es la noticia más grande del año en la región.
+- Serie pensada para 2 días seguidos con el aniversario en el medio (parte 2 = petróleo, mañana).
+- Investigación en ~6 lecturas: EFE (cronología), La Gaceta (plazo constitucional y elecciones), Wikipedia (2026 in Venezuela). Descartadas las cifras de presos (tres números distintos) y de muertos de los terremotos (920 vs. 6.509): ni una de esas va en un reel hasta confirmarlas con otra fuente.
+- Personajes reales como aves inventadas: turpial (ave nacional) con banda tricolor = gobierno; turpial con gorra blanca = oposición; el preso es un muñeco genérico con banda dentro de una jaula colgada de un helicóptero (la acción del cartel se ve desde el cuadro 0).
+- prev.py atrapó: helicóptero tapado por el cartel (en vertical, lo que cuelga tiene que estar entre el 30 y el 60 % de la pantalla), textos 3D detrás de columnas (poner el cartel delante, z mayor), globos que se salen por el borde con cámara cerrada (x ≤ 1 a 9 de distancia).
+- Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 2 vueltas, 3D 6,3 min con 3 procesos, patch 1 tramo ~1 min, render ~4,5 min, final 1 min. Publicado a los ~85 min de empezar.
+
