@@ -94,7 +94,17 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2027-01-01
-- Corrida 18:41: reel (sin comentarios en esta franja). 🛠️ EN PRODUCCIÓN desde 18:55 ARG: "El Cristiano", el cañón paraguayo hecho con campanas de iglesias que Brasil tiene en Río (Brasil–Paraguay, video suelto).
+- Corrida 18:41: reel (sin comentarios en esta franja).
+- Reels publicados hoy: 4/5.
+- 19:43 ARG — ✅ PUBLICADO reel "Brasil tiene hace más de 150 años un cañón de Paraguay… hecho con campanas de iglesias", video suelto (geopolítica Cono Sur, Brasil–Paraguay: El Cristiano, ~12 t, fundido en 1867 con bronce de campanas de iglesias; tomado en la Guerra de la Triple Alianza; Museo Histórico Nacional de Río; Paraguay lo pidió en 2013 y Brasil dijo que no; julio 2026, Lula: "un buen día Paraguay resolvió invadir Brasil" → Paraguay convocó al embajador; 4/12/2026 en Montevideo, según Alliana, Lula se comprometió a articular la restitución; tombado por el Iphan desde 1998, trámite iniciado en 2010 sin terminar). 46,5 s, 7 frases, ~120 palabras. fuentes/cristiano-canon.md
+  - IG media 18134309725878606 (thumb_offset 1200) · FB reel 1702124708592020 (post 1528206300373932_122108515785591108) · archivo videos/2027-01-01-cristiano.mp4
+  - Paleta "bronce y campanario" (bronce, verdín, azul colonial, rojo Paraguay, verde Brasil, amarillo, crema cal). Apertura: patio del museo en Río con el cañón GRANDE desde el cuadro 0, campanas que caen y se funden en el caño, tucán (Brasil) arriba y pájaro campana (Paraguay) "¡ES NUESTRO!". Carteles = PLACA DE BRONCE colgada de cadenas que se hamaca; etiquetas = píldora con CAMPANITA; transición = CAMPANADA (anillos concéntricos); dentro de la frase = ONDAS DE CAMPANADA. Subtítulos con recuadro verdín.
+  - 3D nuevo: tools/3d/models/cristiano.js (cañón con cureña y ruedas que giran; campanas; 12 autitos; muralla de Humaitá con soldaditos; Museo Histórico Nacional con morros y palmeras + carta y sello NO; atril; teléfono de la cancillería; mesa del Mercosur con moño de regalo; vitrina con cadenas, candado y placa PATRIMONIO 1998; pila de papeles, almanaque 2010→2027, telaraña; sube y baja). Reusables: cannon()/canRoll(), bell(), campana() (pájaro campana), toucan() con banda, toyCar(), soldier(), phone(), palm(), sugar(), ding().
+  - Música: base afro, seed 741 (afro→synthwave→afro→lofi). Voz 1.04. Audio mean -16,7 dB / max -0,8 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9, cierre 9 (produccion/2027-01-01-cristiano/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Brasil tiene un cañón de Paraguay hecho con campanas 🔔 #Shorts" · descripción en videos/shorts/index.json · copia: videos/shorts/Brasil tiene un cañón de Paraguay hecho con campanas de iglesias.mp4
+  - Serie posible "Trofeos de guerra" si pasa las 1.000: el día que se devuelva (o si el Iphan lo destomba), u otros reclamos (cañón Presidente López, archivos). Reusar cristiano.js.
+  - Próximo reel no antes de las 20:45 ARG (franja normal 21:41).
 - Corrida 09:41: reel (sin comentarios en esta franja).
 - Reels publicados hoy: 3/5.
 - Corrida 15:41: reel (sin comentarios en esta franja).
