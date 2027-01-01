@@ -724,3 +724,10 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - prev.py atrapó: helicóptero tapado por el cartel (en vertical, lo que cuelga tiene que estar entre el 30 y el 60 % de la pantalla), textos 3D detrás de columnas (poner el cartel delante, z mayor), globos que se salen por el borde con cámara cerrada (x ≤ 1 a 9 de distancia).
 - Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 2 vueltas, 3D 6,3 min con 3 procesos, patch 1 tramo ~1 min, render ~4,5 min, final 1 min. Publicado a los ~85 min de empezar.
 
+
+## 01/01 15:41 — Ley de chips EE.UU.–China (video suelto)
+- Elección con datos (IG al 1/1 ~16 h): Perú F-16 2.247, Submarino nuclear 1.519, Submarinos 1 1.459, Red china 1.194; Venezuela parte 1 solo 357 en 3 h (skip 0,34) → fuera del Cono Sur rinde menos aunque sea noticia grande. Con 2 de geopolítica hoy, este fue el de tecnología con conflicto (EE.UU. vs. China) y noticia del día exacto (la ley entra en vigor el 1/1 sin firma del presidente = paradoja de una frase). Medir contra Red china (1.194).
+- Investigación en ~5 lecturas: Infobae 31/12 (contenido de la ley), teleSUR 24/12 (331–0, respuesta china, 69 %), Univision 27/12 (cita de Trump a NBC, segunda fuente de la fecha). Se descartó la cita "no es necesaria" (una sola fuente, vía CBS) y se usó la de NBC, confirmada.
+- Nuevo: panda = China (personaje reusable), barrera de estacionamiento como "prohibido", hemiciclo de 331 bancas que se prenden (número hecho imagen), escáner de aeropuerto = contrabando, fila de 10 imanes con 7 rojos = porcentaje.
+- prev.py atrapó: en vertical el ancho visible a 11 de distancia es ±2,9 → personajes a ±4 quedan afuera (poner todo dentro de ±2,5 o alejar la cámara); toros dorados en fila se leen como "888"; sellos grandes tapan el nombre de la caja (sello chico en la esquina); dos filas de objetos iguales se tapan (cámara alta).
+- Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 4 vueltas, 3D 5 min ×2 (se re-renderizó completo tras cambiar cámaras), render ~5 min, final 1 min.
