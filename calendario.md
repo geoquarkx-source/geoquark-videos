@@ -96,6 +96,8 @@
 ## 2027-01-01
 - Corrida 09:41: reel (sin comentarios en esta franja).
 - Reels publicados hoy: 2/5.
+- Corrida 15:41: reel (sin comentarios en esta franja).
+- 15:55 ARG — 🛠️ EN PRODUCCIÓN reel "Desde hoy, EE.UU. prohíbe venderle a China los mejores chips de IA… sin la firma de Trump" (tecnología + conflicto EE.UU.–China, video suelto; ley S. 6088 en vigor el 1/1/2027). Carpeta produccion/2027-01-01-chips.
 - Corrida 12:41: comentarios (1 IG + 1 YouTube respondidos; no había más nuevos) + reel.
 - 13:07 ARG — ✅ PUBLICADO reel "EE.UU. se llevó preso a Maduro hace un año… y hoy gobierna su vicepresidenta", PARTE 1 de la serie nueva "Un año sin Maduro" (geopolítica de actualidad, EE.UU.–Venezuela; aniversario el 3/1: EFE publicó la cronología hoy). Datos: 3/1/2026 bombardeos en Caracas, Maduro y Cilia Flores presos en Nueva York; se declaró inocente, juicio 14/6/2027; juró Delcy Rodríguez (5/1); marzo: relaciones (rotas desde 2019), embajada de EE.UU. y reconocimiento como jefa de Estado; art. 234: 90 días + 90, plazo vencido en julio, el TSJ nunca declaró la falta absoluta, sin fecha de elecciones; gobierno "habrá elecciones" vs. Machado "votar en 2027" (Rubio: ideal 2027). 40,7 s, 7 frases, ~110 palabras. fuentes/venezuela-un-ano.md
   - IG media 17982320916156090 (thumb_offset 1200) · FB reel 1538130201510571 (post 1528206300373932_122108445135591108) · archivo videos/2027-01-01-venezuela.mp4
