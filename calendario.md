@@ -94,6 +94,7 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2027-01-01
+- Corrida 18:41: reel (sin comentarios en esta franja). 🛠️ EN PRODUCCIÓN desde 18:55 ARG: "El Cristiano", el cañón paraguayo hecho con campanas de iglesias que Brasil tiene en Río (Brasil–Paraguay, video suelto).
 - Corrida 09:41: reel (sin comentarios en esta franja).
 - Reels publicados hoy: 3/5.
 - Corrida 15:41: reel (sin comentarios en esta franja).
