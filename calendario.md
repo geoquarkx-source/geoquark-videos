@@ -93,6 +93,10 @@
   - YouTube Short (lo sube Baltasar): título "China encendió un sol artificial por 5 horas y media ☀️" · descripción: "Es una rosquilla rodeada de imanes, y según la empresa batió el récord mundial 🍩 El giro: todavía no genera electricidad. ¿Quién llega primero, EE.UU. o China? Te leo en los comentarios 👇 #Shorts #FusionNuclear #China #Ciencia" · copia: videos/shorts/China encendió un sol artificial por 5 horas y media.mp4
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
+## 2027-01-01
+- Corrida 09:41: reel (sin comentarios en esta franja).
+- 09:45 ARG — 🛠️ EN PRODUCCIÓN reel PARTE 2 de "Submarinos de Sudamérica" (prometida): el submarino nuclear de Brasil (Álvaro Alberto). Carpeta produccion/2027-01-01-subnuclear.
+
 ## 2026-12-31
 - 28, 29 y 30/12: no hubo corridas (no hay commits ni reels en IG): las series prometidas quedaron sin hacer. Malvinas 2026 parte 1 quedó en 552 vistas y La sed de la IA parte 2 en 177 → por la regla (parte 2 solo si la anterior pasa las 1.000) NO se hacen. Gripen vs. F-16 es el récord de IG (3.368, skip 0,23) → se sigue con Perú vs. Chile.
 - Reels publicados hoy: 5/5 (día completo).
