@@ -95,7 +95,16 @@
 
 ## 2027-01-01
 - Corrida 09:41: reel (sin comentarios en esta franja).
-- 09:45 ARG — 🛠️ EN PRODUCCIÓN reel PARTE 2 de "Submarinos de Sudamérica" (prometida): el submarino nuclear de Brasil (Álvaro Alberto). Carpeta produccion/2027-01-01-subnuclear.
+- Reels publicados hoy: 1/5.
+- 10:12 ARG — ✅ PUBLICADO reel "Brasil está fabricando un submarino nuclear… el primero de un país sin bomba atómica", PARTE 2 de "Submarinos de Sudamérica" (prometida; la parte 1 iba 1.266 en IG el 31/12 a las 22 h). Datos: SNCA Álvaro Alberto, ~100 tripulantes, botadura 2038 (JC 15/12); 6 países los fabrican y todos tienen armas nucleares, uranio al 19 % vs. +90 % para armas, OIEA inspecciona (FAPESP ago. 2025); Francia ayuda con casco/construcción, no con la planta nuclear; prototipo de 48 MWt en Aramar (Sociedade Militar nov. 2026); 100 m / ~6.000 t (diseño, Wikipedia); atrasos por falta de recursos, presión de potencias como EE.UU. según Sociedade Militar, 97 % del comercio exterior por mar (20/12). Recap chico de la parte 1 a los 8,3–10,2 s. 45,3 s, 8 frases, ~115 palabras. fuentes/submarinos-parte2-nuclear-brasil.md
+  - IG media 18117026363350951 (thumb_offset 1200) · FB reel 1866669245461951 (post 1528206300373932_122108397933591108) · archivo videos/2027-01-01-subnuclear.mp4
+  - Paleta "Cherenkov" (azul abismo, azul Cherenkov, verde Brasil, amarillo, grafito, blanco). Apertura: abismo con rayos de luz, submarino nuclear con ventana y reactor azul que late + tucán con casco; bomba tachada en "sin bomba". Carteles = PANEL DE REACTOR (franja de peligro, medidor de aguja, borde que late; baja desde arriba); etiquetas = píldora con ÁTOMO; transición = BARRAS DE CONTROL; dentro de la frase = RESPLANDOR Cherenkov. Subtítulos con recuadro azul. "SUBMARINOS DE SUDAMÉRICA · PARTE 2" chiquito desde 3,3 s.
+  - 3D nuevo: tools/3d/models/subnuclear.js (abismo; cancha de 105 m con submarino de 100 m a escala, cinta métrica y pesa 6.000 t; mar en corte con común que sube a cargar + batería y nuclear abajo con almanaque de meses; taller con reactor BR, candado y grúa FR con anillo de casco; tres tubos de uranio a escala 0,7/19/90 con bomba tachada; playa con tortuga que lleva el submarino, chanchito que se vacía y almanaque 2027→2038; mar de Brasil con barcos, escudo BR y águila con binoculares en boya). Reusables: nsub(), bombX(), battery(), turtle(), piggy().
+  - Música: base lofi, seed 711 (lofi→synthwave→lofi→trap). Voz 1.04. Audio mean -17,2 dB / max -0,8 dB.
+  - Calidad (vuelta 2): gancho 8, legibilidad 8, movimiento 8, variedad 9, ilustrativo 9, sonido 8, exactitud 9, cierre 9 (produccion/2027-01-01-subnuclear/critica.md).
+  - YouTube Short (lo sube Baltasar): título "Brasil fabrica un submarino nuclear… sin tener bomba atómica ☢️ #Shorts" · descripción en videos/shorts/index.json · copia: videos/shorts/Brasil fabrica un submarino nuclear sin tener bomba atómica.mp4
+  - Serie "Submarinos de Sudamérica": parte 3 posible si esta pasa las 1.000 en IG (Chile/Perú: submarinos Scorpène chilenos o la decisión argentina Scorpène vs. 209NG cuando se elija). Reusar submarinos.js y subnuclear.js.
+  - Próximo reel no antes de las 11:05 ARG (franja normal 12:41).
 
 ## 2026-12-31
 - 28, 29 y 30/12: no hubo corridas (no hay commits ni reels en IG): las series prometidas quedaron sin hacer. Malvinas 2026 parte 1 quedó en 552 vistas y La sed de la IA parte 2 en 177 → por la regla (parte 2 solo si la anterior pasa las 1.000) NO se hacen. Gripen vs. F-16 es el récord de IG (3.368, skip 0,23) → se sigue con Perú vs. Chile.

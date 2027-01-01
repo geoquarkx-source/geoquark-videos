@@ -708,3 +708,10 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Nuevo: cable de teléfono entre dos personajes como metáfora de "hablan / no negocian" (TubeGeometry rehecha cada cuadro entre las posiciones de mundo de los tubos); F-35 de juguete; bombas en fila + boom() reutilizable; cartel CABLE URGENTE.
 - prev.py atrapó: personajes en los bordes (otra vez: ±1,5 a 14 de distancia), jets que cruzaban antes de que cayeran las bombas (el vuelo tiene que durar lo que dura la frase), hojas de almanaque espejadas al girar 180° (girar 90° y ocultar).
 - Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 2 vueltas, 3D 5 min con 3 procesos, patch 1 tramo 1 min, render ~4 min, final 1 min. Todo en ~80 min desde que empezó la corrida.
+
+## 01/01 09:41 — Submarino nuclear de Brasil (submarinos, parte 2)
+- Parte 2 prometida, hecha aunque no había stats nuevas (parte 1: 1.266 en 3 h). Gancho con paradoja ("nuclear… sin bomba atómica") y número de escala (100 m = cancha).
+- Honestidad: datos de diseño en condicional ("pesaría", "podría quedarse meses"); la "presión de EE.UU." atribuida a medios brasileños; tubos de uranio a escala real (el de 0,7 % casi no se ve, y eso es el punto).
+- Nuevo: BARRAS DE CONTROL como transición, PANEL DE REACTOR como cartel, tortuga que carga el submarino = "se atrasó" (sirve para cualquier proyecto demorado), chanchito que se vacía = "falta de plata".
+- Bug: texturas apiladas de almanaque: la de adelante tiene que ser la PRIMERA (z invertido), si no se ve el último año desde el principio.
+- Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 3 vueltas, 3D 5,3 min con 3 procesos, patch 1 tramo 1 min, render ~3,5 min, final 1 min. Total ~35 min desde que empezó la corrida.
