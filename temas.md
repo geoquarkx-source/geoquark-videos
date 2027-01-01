@@ -26,6 +26,7 @@ Ciencia/tecnología: solo con conflicto o en Latinoamérica (Starship vuelo 16 s
 Largos de YouTube: versión larga de los reels que funcionaron (~~"Las fronteras más raras de Sudamérica"~~ hecho el 21/12 como "Las 12 fronteras más absurdas de América Latina", "Por qué Bolivia todavía tiene Armada", "Malvinas: el petróleo, la ley y los barcos").
 
 ## Geopolítica
+- (✅ 31/12 video suelto: EE.UU. bombardeó La Habana el 28/12, Cuba rompió relaciones, Trump dice que hablan todos los días) Parte 2 posible si pasa las 1.000: negociación formal, nuevo ataque, ONU o vuelos/migración. Reusar cubaataque.js.
 - (✅ 31/12 video suelto: informe del Pentágono 29/12, mayor red espacial china fuera de China en LatAm; 11 sitios/5 países; Neuquén; Chile canceló Ventarrones) Seguir si rinde: estaciones chinas de Venezuela y Bolivia (verificar), respuesta oficial de Argentina/Chile, o los 99 lanzamientos vs. EE.UU. Reusar redchina.js.
 - (✅ 31/12 PARTE 1 de "Submarinos de Sudamérica": Argentina 0 submarinos, US$ 2.300 M autorizados, Brasil ofreció fabricarlos) PROMETIDA la PARTE 2 (1/1/2027): el submarino nuclear de Brasil por dentro. Parte 3 posible: qué elige Argentina (Scorpène o 209NG) o Chile/Perú y sus submarinos. Reusar submarinos.js.
 - (✅ 31/12 PARTE 2 de "Itaipú": 2027 arranca sin precio; 12,76 vs 19,28; cada uno paga lo que cree; potencia +90 %) PROMETIDA la PARTE 3: cómo termina la negociación de enero (tarifa definitiva, Anexo C). Reusar itaipu3.js.
