@@ -738,3 +738,8 @@ Datos de Windsor (IG y FB sin caché; YouTube Analytics solo trae días hasta el
 - Nuevo: pájaro campana (ave nacional de Paraguay) como personaje de Paraguay, tucán con banda verde = Brasil; campanas que se funden en el cañón (la acción del cartel desde el cuadro 0); placa de bronce con cadenas como cartel.
 - prev/stills atraparon: globos 3D a y>3,5 chocan con la placa de arriba; carteles 3D con texto (MONTEVIDEO, CANCILLERÍA) a la altura de las etiquetas de abajo → no poner texto 3D en el 65–75 % de la pantalla; texto sobre fachadas con columnas: ponerlo delante de todo (z) o en el frontón.
 - Tiempos con 2 núcleos: voz 1 min, modelo nuevo ~15 min, prev 2 vueltas, 3D 6 min con 3 procesos, patch 2 tramos ~5 min, render ~4 min, final 1 min. Publicado a los ~62 min de empezar.
+
+## 01/01/2027 21:41 — Chile F-35 (Cazas parte 3)
+- Defensa en Sudamérica sigue arriba en IG (Gripen 3.452, Perú F-16 2.290, submarino nuclear 1.563, submarinos AR 1.481) frente a chips EE.UU.–China (281) y Cuba (250): se eligió seguir la serie de cazas con Chile como protagonista.
+- En vertical, un avión de perfil no entra entero: ponerlo a 3/4 mirando a cámara y apuntar la cámara al avión (no al centro del decorado). Un medio cilindro como techo de hangar quedó delante de todo: revisar siempre el primer preview de cada decorado.
+- Cuando no hay contrato ni noticia dura, el cartel del gancho igual puede ser una acción atribuida ("SE PREPARA", dicho por la FACh) y aclarar en pantalla "no hay compra firmada".
