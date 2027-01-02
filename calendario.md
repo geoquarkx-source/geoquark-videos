@@ -94,6 +94,7 @@
 - 09:51 ARG — 📧 Mail de Shorts del 15/12 enviado a Baltasar (6 videos, todos los reels del 14/12; ninguno figuraba en YouTube según Windsor): Groenlandia 19:00 · Canal de Panamá 13:00 · Río Paraná/Hidrovía 20:00 · Asteroide 21:00 · Deshielo 12:00 · Submarino 16:00 (18:00 libre por el largo The Line). Los reels que se publiquen hoy van en el mail del 16/12.
 
 ## 2027-01-01
+- Corrida 21:41: comentarios (3 YouTube respondidos; total hoy 5) + reel. EN PRODUCCIÓN desde 21:50: "Cazas de Sudamérica" PARTE 3 (Chile y el reemplazo de los F-5 / flotas del Cono Sur).
 - Corrida 18:41: reel (sin comentarios en esta franja).
 - Reels publicados hoy: 4/5.
 - 19:43 ARG — ✅ PUBLICADO reel "Brasil tiene hace más de 150 años un cañón de Paraguay… hecho con campanas de iglesias", video suelto (geopolítica Cono Sur, Brasil–Paraguay: El Cristiano, ~12 t, fundido en 1867 con bronce de campanas de iglesias; tomado en la Guerra de la Triple Alianza; Museo Histórico Nacional de Río; Paraguay lo pidió en 2013 y Brasil dijo que no; julio 2026, Lula: "un buen día Paraguay resolvió invadir Brasil" → Paraguay convocó al embajador; 4/12/2026 en Montevideo, según Alliana, Lula se comprometió a articular la restitución; tombado por el Iphan desde 1998, trámite iniciado en 2010 sin terminar). 46,5 s, 7 frases, ~120 palabras. fuentes/cristiano-canon.md
