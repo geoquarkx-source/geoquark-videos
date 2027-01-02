@@ -209,10 +209,10 @@ export function build(T, scene, cam, p, K) {
       const bv = t - P.invis; jA.visible = !(bv > 0 && bv < 1.0 && Math.floor(bv * 9) % 2 === 1);
       dishA.userData.h.rotation.y = t * 2.2; swA.rotation.z = -t * 3.2; popS(qA, t, P.radar, 1);
       const hd = puA.userData.hd; hd.rotation.z = t > P.radar ? .15 * Math.sin((t - P.radar) * 6) : 0; hd.rotation.y = .2 * Math.sin(t * 1.5);
-      popS(bubA, t, P.radar + .15, .9); bubA.position.set(-1.8, 3.2 + .1 * Math.sin(t * 3), 3.2); bubA.lookAt(cam.position);
+      popS(bubA, t, P.radar + .15, .7); bubA.position.set(-2.0, 3.3 + .1 * Math.sin(t * 3), 3.0); bubA.lookAt(cam.position); if (t > P.prim - .1) bubA.visible = false;
       popS(medA, t, P.prim, 1); medA.position.set(jA.position.x + .3, jA.position.y + 2.0, 1.3); medA.rotation.y = .3 * Math.sin(t * 2); }
     if (B.visible) { jetsB.forEach((j, i) => { const v = t - P.f5 - i * .06; j.visible = v > 0; j.position.y = .45 + Math.max(0, 5 * (1 - cl(v / .35))) + .08 * land(v - .35); });
-      popS(cakeB, t, P.n1976, 1); flB.forEach((f, i) => f.scale.set(.7, 1.2 + .4 * Math.sin(t * 17 + i), .7)); popS(calB, t, P.lleg, 1);
+      popS(cakeB, t, P.n1976, 1.35); flB.forEach((f, i) => f.scale.set(.7, 1.2 + .4 * Math.sin(t * 17 + i), .7)); popS(calB, t, P.lleg, 1);
       pgB.forEach((p, i) => { p.rotation.z = .12 * Math.sin(t * 6 + i); p.position.x = -3.8 + i * 1.1 + ((t * .5) % 3); }); }
     if (C.visible) { popS(jPe, t, P.peru, .62); popS(jAr, t, P.arg, .62); jPe.rotation.y = .5 + .15 * Math.sin(t); jAr.rotation.y = Math.PI - .5 - .15 * Math.sin(t);
       popS(ghC, t, P.fach, .85); ghC.rotation.y = t * .8; ghC.position.y = 2.9 + .15 * Math.sin(t * 2); popS(q5C, t, P.quinta, 1); q5C.lookAt(cam.position);

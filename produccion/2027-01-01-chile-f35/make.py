@@ -121,7 +121,7 @@ def over0(ctx, t):
 def over1(ctx, t):
     a = S[1]
     if t < LLEG - .2: slab(ctx, t, a + .02, "SUS CAZAS MÁS VIEJOS:", "F-5 TIGRE", 58, 136, side="cl")
-    elif t < CUID - .2: slab(ctx, t, LLEG - .2, "LLEGARON EN", f"{counter(2026, 1976, N1976 - .4, N1976 + .5, t) if t > N1976 - .4 else 2026}", 62, 150, still=True, c2=AMB, side="cl")
+    elif t < CUID - .2: slab(ctx, t, LLEG - .2, "LLEGARON EN", (f"{counter(2026, 1976, N1976 - .4, N1976 + .5, t)}" if t > N1976 - .4 else "…"), 62, 150, still=True, c2=AMB, side="cl")
     else: slab(ctx, t, CUID - .2, "CUIDAN EL EXTREMO SUR", "PUNTA ARENAS", 56, 124, still=True, c2=ICE, side="cl")
     poptag(ctx, t, F5 + .5, "UNA DOCENA EN SERVICIO", 540, 1330, 42, SNOW, b=N1976 + .4)
     poptag(ctx, t, N1976 + .5, "¡50 AÑOS! · RETIRO: 2030–2035", 540, 1330, 42, AMB)
